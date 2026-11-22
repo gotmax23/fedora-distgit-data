@@ -44627,9 +44627,9 @@
             "fedora": "orphan"
         },
         "golang-github-apparentlymart-textseg-13": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-apparentlymart-textseg-15": {
             "admin": "orphan",
@@ -45767,9 +45767,9 @@
             "fedora": "orphan"
         },
         "golang-github-cli-crypto": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-cli-gh": {
             "admin": "orphan",
@@ -48202,9 +48202,9 @@
             "fedora": "orphan"
         },
         "golang-github-google-cmp": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-google-containerregistry": {
             "admin": "orphan",
@@ -49707,9 +49707,9 @@
             "fedora": "orphan"
         },
         "golang-github-jedib0t-pretty": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-jedib0t-pretty-6": {
             "admin": "orphan",
@@ -50062,9 +50062,9 @@
             "fedora": "orphan"
         },
         "golang-github-k0kubun-ansi": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-kalafut-imohash": {
             "admin": "dcavalca",
@@ -50432,9 +50432,9 @@
             "fedora": "eclipseo"
         },
         "golang-github-leodido-urn": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-leonelquinteros-gotext": {
             "admin": "qulogic",
@@ -51372,9 +51372,9 @@
             "fedora": "orphan"
         },
         "golang-github-mitchellh-colorstring": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-mitchellh-copystructure": {
             "admin": "alexsaezm",
@@ -52887,9 +52887,9 @@
             "fedora": "orphan"
         },
         "golang-github-prometheus": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-prometheus-alertmanager": {
             "admin": "alexsaezm",
@@ -54242,9 +54242,9 @@
             "fedora": "orphan"
         },
         "golang-github-sql-driver-mysql": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-sqshq-sampler": {
             "admin": "orphan",
@@ -171068,8 +171068,8 @@
         },
         "rust-ashpd": {
             "admin": "decathorpe",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-ashpd0.11": {
             "admin": "orphan",

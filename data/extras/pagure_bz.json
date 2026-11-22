@@ -624,6 +624,7 @@
             "yselkowitz"
         ],
         "coolreader": [
+            "@flatpak-sig",
             "yselkowitz"
         ],
         "cosmic-edit": [
@@ -28653,6 +28654,7 @@
             "qulogic"
         ],
         "ghc-fedora-krb": [
+            "@haskell-lang-sig",
             "petersen"
         ],
         "ghc-fedora-releases": [
@@ -34341,7 +34343,7 @@
         ],
         "golang-github-apparentlymart-textseg-13": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-apparentlymart-textseg-15": [
             "@go-sig",
@@ -35212,7 +35214,7 @@
         ],
         "golang-github-cli-crypto": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-cli-gh": [
             "@go-sig",
@@ -37049,7 +37051,7 @@
             "@epel-packagers-sig",
             "@go-sig",
             "jchaloup",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-google-containerregistry": [
             "orphan"
@@ -38173,7 +38175,7 @@
         ],
         "golang-github-jedib0t-pretty": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-jedib0t-pretty-6": [
             "@go-sig",
@@ -38456,7 +38458,7 @@
         ],
         "golang-github-k0kubun-ansi": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-kalafut-imohash": [
             "@go-sig",
@@ -38739,7 +38741,7 @@
         ],
         "golang-github-leodido-urn": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-leonelquinteros-gotext": [
             "@go-sig",
@@ -39456,7 +39458,7 @@
         ],
         "golang-github-mitchellh-colorstring": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-mitchellh-copystructure": [
             "@go-sig",
@@ -40649,7 +40651,7 @@
         "golang-github-prometheus": [
             "@go-sig",
             "iwaim",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-prometheus-alertmanager": [
             "@go-sig",
@@ -41681,7 +41683,7 @@
         ],
         "golang-github-sql-driver-mysql": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-sqshq-sampler": [
             "@go-sig",
@@ -70508,7 +70510,8 @@
             "tdawson"
         ],
         "needrestart": [
-            "duck"
+            "duck",
+            "martin-von-reichenberg"
         ],
         "neethi": [
             "java-sig",
