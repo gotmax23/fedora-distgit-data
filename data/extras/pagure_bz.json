@@ -62217,6 +62217,9 @@
             "jrische",
             "ovasik"
         ],
+        "linuxpods": [
+            "explor3universe"
+        ],
         "linuxptp": [
             "mlichvar"
         ],
@@ -102317,7 +102320,7 @@
             "orphan"
         ],
         "portmidi": [
-            "orphan",
+            "suve",
             "xavierb"
         ],
         "portpub": [
@@ -102928,6 +102931,9 @@
         "prometheus": [
             "@go-sig",
             "mikelo2"
+        ],
+        "prometheus-exporter-exporter": [
+            "ahaupt"
         ],
         "prometheus-jmx-exporter": [
             "orphan"
@@ -133315,6 +133321,9 @@
             "@rust-sig",
             "ueno"
         ],
+        "rust-compression-core": [
+            "decathorpe"
+        ],
         "rust-comrak": [
             "@rust-sig",
             "decathorpe"
@@ -145377,6 +145386,9 @@
         "rust-rsa": [
             "@rust-sig",
             "pbrobinson"
+        ],
+        "rust-rsa0.9": [
+            "music"
         ],
         "rust-rsconf": [
             "@rust-sig",
@@ -165367,6 +165379,9 @@
             "orphan"
         ],
         "xrootd-s3-http": [
+            "ellert"
+        ],
+        "xrootd5": [
             "ellert"
         ],
         "xrotor": [

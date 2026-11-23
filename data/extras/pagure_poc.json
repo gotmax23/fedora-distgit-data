@@ -80511,6 +80511,11 @@
             "epel": "jrische",
             "fedora": "jrische"
         },
+        "linuxpods": {
+            "admin": "explor3universe",
+            "epel": "explor3universe",
+            "fedora": "explor3universe"
+        },
         "linuxptp": {
             "admin": "mlichvar",
             "epel": "mlichvar",
@@ -133187,9 +133192,9 @@
             "fedora": "orphan"
         },
         "portmidi": {
-            "admin": "orphan",
+            "admin": "suve",
             "epel": "xavierb",
-            "fedora": "orphan"
+            "fedora": "suve"
         },
         "portpub": {
             "admin": "orphan",
@@ -134000,6 +134005,11 @@
             "admin": "mikelo2",
             "epel": "mikelo2",
             "fedora": "mikelo2"
+        },
+        "prometheus-exporter-exporter": {
+            "admin": "ahaupt",
+            "epel": "ahaupt",
+            "fedora": "ahaupt"
         },
         "prometheus-jmx-exporter": {
             "admin": "orphan",
@@ -173806,6 +173816,11 @@
             "epel": "ueno",
             "fedora": "ueno"
         },
+        "rust-compression-core": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-comrak": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -184018,13 +184033,13 @@
         },
         "rust-nettle": {
             "admin": "decathorpe",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-nettle-sys": {
             "admin": "decathorpe",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-new_debug_unreachable": {
             "admin": "decathorpe",
@@ -189000,6 +189015,11 @@
             "admin": "pbrobinson",
             "epel": "pbrobinson",
             "fedora": "pbrobinson"
+        },
+        "rust-rsa0.9": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
         },
         "rust-rsconf": {
             "admin": "ngompa",
@@ -215392,6 +215412,11 @@
             "fedora": "orphan"
         },
         "xrootd-s3-http": {
+            "admin": "ellert",
+            "epel": "ellert",
+            "fedora": "ellert"
+        },
+        "xrootd5": {
             "admin": "ellert",
             "epel": "ellert",
             "fedora": "ellert"
