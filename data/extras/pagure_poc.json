@@ -24726,6 +24726,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "dr_wav": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "drabt": {
             "admin": "orphan",
             "epel": "orphan",
@@ -44507,9 +44512,9 @@
             "fedora": "orphan"
         },
         "golang-github-andybalholm-brotli": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-andybalholm-cascadia": {
             "admin": "athoscr",
@@ -45387,9 +45392,9 @@
             "fedora": "orphan"
         },
         "golang-github-bugsnag-panicwrap": {
-            "admin": "alexsaezm",
+            "admin": "orphan",
             "epel": "jchaloup",
-            "fedora": "alexsaezm"
+            "fedora": "orphan"
         },
         "golang-github-burntsushi-graphics": {
             "admin": "orphan",
@@ -45917,9 +45922,9 @@
             "fedora": "orphan"
         },
         "golang-github-cockroachdb-logtags": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-cockroachdb-pebble": {
             "admin": "orphan",
@@ -45927,9 +45932,9 @@
             "fedora": "orphan"
         },
         "golang-github-cockroachdb-redact": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-cockroachdb-returncheck": {
             "admin": "orphan",
@@ -46167,9 +46172,9 @@
             "fedora": "eclipseo"
         },
         "golang-github-coreos-iptables": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-coreos-log": {
             "admin": "orphan",
@@ -46402,9 +46407,9 @@
             "fedora": "alexsaezm"
         },
         "golang-github-d2g-dhcp4server": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-d2g-hardwareaddr": {
             "admin": "gotmax23",
@@ -46692,9 +46697,9 @@
             "fedora": "orphan"
         },
         "golang-github-dimchansky-utfbom": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-direnv-dotenv": {
             "admin": "logic",
@@ -47032,9 +47037,9 @@
             "fedora": "orphan"
         },
         "golang-github-edsrzf-mmap": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-edsrzf-mmap-go": {
             "admin": "orphan",
@@ -47227,9 +47232,9 @@
             "fedora": "orphan"
         },
         "golang-github-errors": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-etcd-io-gofail": {
             "admin": "alexsaezm",
@@ -47477,9 +47482,9 @@
             "fedora": "orphan"
         },
         "golang-github-form3tech-oss-jwt": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-fortytw2-leaktest": {
             "admin": "athoscr",
@@ -48137,9 +48142,9 @@
             "fedora": "eclipseo"
         },
         "golang-github-gomodule-redigo": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-gonum-blas": {
             "admin": "orphan",
@@ -48177,9 +48182,9 @@
             "fedora": "mikep"
         },
         "golang-github-google-btree": {
-            "admin": "alexsaezm",
+            "admin": "orphan",
             "epel": "jchaloup",
-            "fedora": "alexsaezm"
+            "fedora": "orphan"
         },
         "golang-github-google-cel": {
             "admin": "orphan",
@@ -48472,9 +48477,9 @@
             "fedora": "orphan"
         },
         "golang-github-gorilla-schema": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-gorilla-securecookie": {
             "admin": "orphan",
@@ -48877,9 +48882,9 @@
             "fedora": "orphan"
         },
         "golang-github-hashicorp-memdb": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-hashicorp-msgpack": {
             "admin": "orphan",
@@ -49122,9 +49127,9 @@
             "fedora": "@go-sig"
         },
         "golang-github-hydrogen18-memlistener": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-hydrogen18-stoppablelistener": {
             "admin": "orphan",
@@ -50042,9 +50047,9 @@
             "fedora": "orphan"
         },
         "golang-github-jwt-4": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-jwt-5": {
             "admin": "mikep",
@@ -50182,9 +50187,9 @@
             "fedora": "orphan"
         },
         "golang-github-kit-log": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-kjk-lzmadec": {
             "admin": "fale",
@@ -50877,9 +50882,9 @@
             "fedora": "fale"
         },
         "golang-github-martini": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-martini-contrib-auth": {
             "admin": "eclipseo",
@@ -51377,9 +51382,9 @@
             "fedora": "orphan"
         },
         "golang-github-mitchellh-copystructure": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-mitchellh-go-homedir": {
             "admin": "orphan",
@@ -51527,9 +51532,9 @@
             "fedora": "orphan"
         },
         "golang-github-mohae-deepcopy": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-monochromegane-gitignore": {
             "admin": "eclipseo",
@@ -51842,9 +51847,9 @@
             "fedora": "jdoss"
         },
         "golang-github-networkplumbing-nft": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-neurosnap-sentences": {
             "admin": "orphan",
@@ -52142,9 +52147,9 @@
             "fedora": "orphan"
         },
         "golang-github-openapi-jsonreference": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-openapi-loads": {
             "admin": "orphan",
@@ -52202,9 +52207,9 @@
             "fedora": "orphan"
         },
         "golang-github-opencontainers-selinux": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-opencontainers-specs": {
             "admin": "orphan",
@@ -52602,9 +52607,9 @@
             "fedora": "orphan"
         },
         "golang-github-pingcap-errors": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-pion-randutil": {
             "admin": "renich",
@@ -52692,9 +52697,9 @@
             "fedora": "orphan"
         },
         "golang-github-playground-validator-10": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-pmezard-difflib": {
             "admin": "orphan",
@@ -52907,9 +52912,9 @@
             "fedora": "orphan"
         },
         "golang-github-prometheus-client-model": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-prometheus-client_golang": {
             "admin": "orphan",
@@ -53272,19 +53277,19 @@
             "fedora": "orphan"
         },
         "golang-github-revel-config": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-revel-log15": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-revel-pathtree": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-rexray-gocsi": {
             "admin": "orphan",
@@ -53377,9 +53382,9 @@
             "fedora": "orphan"
         },
         "golang-github-rogpeppe-fastuuid": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-rogpeppe-internal": {
             "admin": "dcavalca",
@@ -53492,9 +53497,9 @@
             "fedora": "orphan"
         },
         "golang-github-safchain-ethtool": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-sagikazarmark-crypt": {
             "admin": "orphan",
@@ -54067,9 +54072,9 @@
             "fedora": "orphan"
         },
         "golang-github-smartystreets-goconvey": {
-            "admin": "alexsaezm",
+            "admin": "orphan",
             "epel": "jchaloup",
-            "fedora": "alexsaezm"
+            "fedora": "orphan"
         },
         "golang-github-smartystreets-gunit": {
             "admin": "orphan",
@@ -54312,9 +54317,9 @@
             "fedora": "orphan"
         },
         "golang-github-stoewer-strcase": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-stomp": {
             "admin": "eclipseo",
@@ -54337,9 +54342,9 @@
             "fedora": "logic"
         },
         "golang-github-streadway-handy": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-stretchr-objx": {
             "admin": "orphan",
@@ -54382,9 +54387,9 @@
             "fedora": "orphan"
         },
         "golang-github-syndtr-gocapability": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-syndtr-goleveldb": {
             "admin": "orphan",
@@ -54752,9 +54757,9 @@
             "fedora": "orphan"
         },
         "golang-github-transparency-dev-merkle": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-tscholl2-siec": {
             "admin": "dcavalca",
@@ -54772,9 +54777,9 @@
             "fedora": "orphan"
         },
         "golang-github-twinj-uuid": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-twitchtv-twirp": {
             "admin": "orphan",
@@ -54927,9 +54932,9 @@
             "fedora": "eclipseo"
         },
         "golang-github-valyala-fasttemplate": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-valyala-tcplisten": {
             "admin": "orphan",
@@ -55027,9 +55032,9 @@
             "fedora": "orphan"
         },
         "golang-github-vividcortex-gohistogram": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-vividcortex-mysqlerr": {
             "admin": "saluki",
@@ -55242,9 +55247,9 @@
             "fedora": "orphan"
         },
         "golang-github-xeipuuv-gojsonreference": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-xeipuuv-gojsonschema": {
             "admin": "orphan",
@@ -55252,9 +55257,9 @@
             "fedora": "orphan"
         },
         "golang-github-xeonx-timeago": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-xhit-str2duration": {
             "admin": "orphan",
@@ -55477,9 +55482,9 @@
             "fedora": "orphan"
         },
         "golang-github-yvasiyarov-newrelic-platform": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-yvasiyarov-newrelic_platform_go": {
             "admin": "orphan",
@@ -55557,9 +55562,9 @@
             "fedora": "orphan"
         },
         "golang-github-zeebo-pcg": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-zeebo-xxh3": {
             "admin": "orphan",
@@ -55622,9 +55627,9 @@
             "fedora": "orphan"
         },
         "golang-github-zookeeper-zk": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-zyedidia-clipboard": {
             "admin": "orphan",
@@ -55937,9 +55942,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-gcfg-1": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-go-check-check": {
             "admin": "orphan",
@@ -56012,9 +56017,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-jcmturner-rpc-1": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-ldap-2": {
             "admin": "eclipseo",
@@ -56062,9 +56067,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-natefinch-lumberjack-2": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-neurosnap-sentences-1": {
             "admin": "mikep",
@@ -56132,9 +56137,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-redis-6": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-resty-1": {
             "admin": "orphan",
@@ -56167,9 +56172,9 @@
             "fedora": "fale"
         },
         "golang-gopkg-russross-blackfriday-1": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-russross-blackfriday-2": {
             "admin": "orphan",
@@ -56247,9 +56252,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-tomb-2": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-tylerb-graceful-1": {
             "admin": "orphan",
@@ -56272,9 +56277,9 @@
             "fedora": "orphan"
         },
         "golang-gopkg-vmihailenco-msgpack-2": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-gopkg-warnings": {
             "admin": "orphan",
@@ -56987,9 +56992,9 @@
             "fedora": "orphan"
         },
         "golang-sigs-k8s-yaml": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-software-sslmate-src-pkcs12": {
             "admin": "eclipseo",
@@ -57187,9 +57192,9 @@
             "fedora": "fuller"
         },
         "golang-x-oauth2": {
-            "admin": "alexsaezm",
-            "epel": "alexsaezm",
-            "fedora": "alexsaezm"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-x-perf": {
             "admin": "alexsaezm",
@@ -88990,6 +88995,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "modulejail": {
+            "admin": "jforbes",
+            "epel": "jforbes",
+            "fedora": "jforbes"
         },
         "modulemaker-maven-plugin": {
             "admin": "mkoncek",
@@ -144292,9 +144302,9 @@
             "fedora": "ankursinha"
         },
         "python-graphene": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-graphene-sqlalchemy": {
             "admin": "orphan",
@@ -144312,9 +144322,9 @@
             "fedora": "stevetraylen"
         },
         "python-graphql-relay": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-graphql-server": {
             "admin": "orphan",
@@ -182871,6 +182881,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-lock_api0.4": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-lockfree": {
             "admin": "orphan",
             "epel": "orphan",
@@ -185466,6 +185481,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-parking_lot0.12": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-parking_lot_core": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -185475,6 +185495,11 @@
             "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-parking_lot_core0.9": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
         },
         "rust-parse-size": {
             "admin": "blinxen",
@@ -188426,6 +188451,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-ref-swap": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-reference-counted-singleton": {
             "admin": "salimma",
             "epel": "@rust-sig",
@@ -190047,6 +190077,11 @@
             "fedora": "decathorpe"
         },
         "rust-sequoia-chameleon-gnupg": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
+        "rust-sequoia-cryptoki": {
             "admin": "decathorpe",
             "epel": "decathorpe",
             "fedora": "decathorpe"
@@ -192056,6 +192091,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-tame-index0.26": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-tap": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -192092,6 +192132,11 @@
             "fedora": "@rust-sig"
         },
         "rust-target-triple": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-target-tuple": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -194501,6 +194546,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-utf_types": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-uu_arch": {
             "admin": "salimma",
             "epel": "@rust-sig",
@@ -196530,6 +196580,11 @@
             "admin": "asn",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-zlink-zruntime": {
+            "admin": "asn",
+            "epel": "asn",
+            "fedora": "asn"
         },
         "rust-zmij": {
             "admin": "decathorpe",
@@ -203960,6 +204015,11 @@
             "admin": "tasleson",
             "epel": "tasleson",
             "fedora": "tasleson"
+        },
+        "tarpm": {
+            "admin": "dcantrell",
+            "epel": "dcantrell",
+            "fedora": "dcantrell"
         },
         "tart": {
             "admin": "petersen",
