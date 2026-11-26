@@ -3246,6 +3246,9 @@
         "CheMPS2": [
             "jussilehtola"
         ],
+        "ChiPass": [
+            "xc-34"
+        ],
         "ClanLib": [
             "jwrdegoede"
         ],
@@ -23550,8 +23553,7 @@
             "orphan"
         ],
         "geoipupdate": [
-            "orphan",
-            "pghmcfc"
+            "mikelo2"
         ],
         "geolatte-geom": [
             "orphan"
@@ -55738,6 +55740,11 @@
             "jwrdegoede",
             "mschorm"
         ],
+        "mddm": [
+            "ngompa",
+            "sfaulken",
+            "jgrulich"
+        ],
         "mdds": [
             "dtardon"
         ],
@@ -58542,7 +58549,6 @@
             "orphan"
         ],
         "mod_authnz_external": [
-            "orphan",
             "robert"
         ],
         "mod_authnz_pam": [
@@ -68034,7 +68040,8 @@
             "aekoroglu"
         ],
         "onedrive": [
-            "zsun"
+            "zsun",
+            "thomasfedb"
         ],
         "oneko": [
             "spot"
@@ -70283,7 +70290,7 @@
             "jjelen"
         ],
         "pcsc-perl": [
-            "orphan"
+            "ppisar"
         ],
         "pcsc-tools": [
             "ngompa",
@@ -71028,7 +71035,7 @@
             "eclipseo"
         ],
         "perl-Authen-Radius": [
-            "orphan",
+            "eseyman",
             "pghmcfc"
         ],
         "perl-Authen-SASL": [
@@ -71430,7 +71437,7 @@
             "ppisar"
         ],
         "perl-CGI-Session": [
-            "orphan"
+            "eseyman"
         ],
         "perl-CGI-Session-Driver-memcached": [
             "orphan"
@@ -72183,7 +72190,7 @@
             "steve"
         ],
         "perl-Class-Std": [
-            "orphan",
+            "pghmcfc",
             "kni"
         ],
         "perl-Class-Std-Fast": [
@@ -72567,7 +72574,7 @@
             "cra"
         ],
         "perl-Crypt-Blowfish": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-Crypt-Blowfish_PP": [
             "leamas"
@@ -72576,7 +72583,7 @@
             "jplesnik"
         ],
         "perl-Crypt-CBC": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-Crypt-CipherSaber": [
             "xavierb"
@@ -72964,7 +72971,6 @@
             "ppisar"
         ],
         "perl-DBM-Deep": [
-            "orphan",
             "pghmcfc"
         ],
         "perl-DB_File": [
@@ -73113,7 +73119,6 @@
             "jplesnik"
         ],
         "perl-Data-HexDump": [
-            "orphan",
             "pghmcfc"
         ],
         "perl-Data-HexDump-XXD": [
@@ -73173,7 +73178,6 @@
             "eseyman"
         ],
         "perl-Data-Password": [
-            "orphan",
             "xavierb"
         ],
         "perl-Data-Password-zxcvbn": [
@@ -74708,7 +74712,7 @@
             "mspacek"
         ],
         "perl-FileHandle-Fmode": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-FileHandle-Unget": [
             "pghmcfc"
@@ -75207,7 +75211,7 @@
             "eseyman"
         ],
         "perl-HTML-CalendarMonthSimple": [
-            "orphan",
+            "eseyman",
             "xavierb"
         ],
         "perl-HTML-DOMbo": [
@@ -76495,7 +76499,6 @@
             "ppisar"
         ],
         "perl-LockFile-Simple": [
-            "orphan",
             "pghmcfc"
         ],
         "perl-Log-Agent": [
@@ -76640,7 +76643,7 @@
             "perl-sig"
         ],
         "perl-MD5": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-MDV-Packdrakeng": [
             "jplesnik",
@@ -78412,7 +78415,7 @@
             "xavierb"
         ],
         "perl-NetAddr-IP": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-NetPacket": [
             "ppisar"
@@ -79439,7 +79442,7 @@
             "eseyman"
         ],
         "perl-Proc-ProcessTable": [
-            "orphan"
+            "eseyman"
         ],
         "perl-Proc-Queue": [
             "jplesnik"
@@ -80377,7 +80380,7 @@
             "kni"
         ],
         "perl-Sys-SigAction": [
-            "orphan",
+            "pghmcfc",
             "ppisar"
         ],
         "perl-Sys-Statistics-Linux": [
@@ -81557,7 +81560,7 @@
             "pghmcfc"
         ],
         "perl-Text-Iconv": [
-            "orphan",
+            "eseyman",
             "robert"
         ],
         "perl-Text-JSCalendar": [
@@ -81756,7 +81759,7 @@
             "jplesnik"
         ],
         "perl-Text-vCard": [
-            "orphan"
+            "eseyman"
         ],
         "perl-Text-vFile-asData": [
             "xavierb",
@@ -82514,10 +82517,10 @@
             "jplesnik"
         ],
         "perl-XML-Filter-BufferText": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-XML-Filter-XInclude": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-XML-Generator": [
             "mspacek",
@@ -82644,7 +82647,7 @@
             "ppisar"
         ],
         "perl-XML-SAX-Writer": [
-            "orphan"
+            "pghmcfc"
         ],
         "perl-XML-SemanticDiff": [
             "pghmcfc"
@@ -91338,7 +91341,7 @@
             "salimma"
         ],
         "python-authlib": [
-            "orphan",
+            "msuchy",
             "chihlee",
             "tdawson",
             "dkirwan"
@@ -106913,7 +106916,6 @@
             "orphan"
         ],
         "pyzor": [
-            "orphan",
             "robert",
             "tibbs"
         ],
@@ -115469,6 +115471,9 @@
         "rust-crc2": [
             "orphan"
         ],
+        "rust-crc24": [
+            "larvitz"
+        ],
         "rust-crc32c": [
             "pbrobinson"
         ],
@@ -119615,7 +119620,7 @@
             "salimma"
         ],
         "rust-intrusive-collections": [
-            "orphan"
+            "music"
         ],
         "rust-invalidstring": [
             "decathorpe"
@@ -119997,7 +120002,7 @@
             "kalev"
         ],
         "rust-k256": [
-            "orphan"
+            "decathorpe"
         ],
         "rust-k8s-openapi": [
             "decathorpe"
@@ -123479,7 +123484,7 @@
             "music"
         ],
         "rust-pyo3-log": [
-            "orphan"
+            "decathorpe"
         ],
         "rust-pyo3-macros": [
             "decathorpe"
@@ -123639,7 +123644,7 @@
             "decathorpe"
         ],
         "rust-pythonize": [
-            "orphan"
+            "decathorpe"
         ],
         "rust-pythonize0.27": [
             "decathorpe"
@@ -127560,7 +127565,7 @@
             "kraxel"
         ],
         "rust-ulid": [
-            "orphan"
+            "decathorpe"
         ],
         "rust-uluru": [
             "blinxen"
@@ -128571,7 +128576,7 @@
             "salimma"
         ],
         "rust-wayland-egl": [
-            "orphan"
+            "decathorpe"
         ],
         "rust-wayland-protocols": [
             "salimma"
@@ -133998,7 +134003,8 @@
             "mlombard"
         ],
         "targetcli": [
-            "mlombard"
+            "mlombard",
+            "mhoyer"
         ],
         "targetd": [
             "tasleson"

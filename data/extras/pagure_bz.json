@@ -3957,6 +3957,9 @@
             "jussilehtola",
             "talcite"
         ],
+        "ChiPass": [
+            "xc-34"
+        ],
         "ClanLib": [
             "jwrdegoede"
         ],
@@ -24605,6 +24608,7 @@
         "flatpak-rpm-macros": [
             "amigadave",
             "kalev",
+            "lpavan",
             "otaylor",
             "tpopela",
             "yselkowitz"
@@ -27134,7 +27138,7 @@
         "geoipupdate": [
             "@go-sig",
             "ammdispose",
-            "orphan",
+            "mikelo2",
             "pghmcfc",
             "philipp"
         ],
@@ -65087,6 +65091,14 @@
             "jwrdegoede",
             "mschorm"
         ],
+        "mddm": [
+            "@budgie-sig",
+            "@kde-sig",
+            "@lxqt-sig",
+            "jgrulich",
+            "ngompa",
+            "sfaulken"
+        ],
         "mdds": [
             "dtardon"
         ],
@@ -68148,7 +68160,6 @@
             "orphan"
         ],
         "mod_authnz_external": [
-            "orphan",
             "philipp",
             "pwouters",
             "robert"
@@ -78543,6 +78554,7 @@
             "smani"
         ],
         "omping": [
+            "aring",
             "honzaf"
         ],
         "ompl": [
@@ -78578,6 +78590,7 @@
             "kwizart"
         ],
         "onedrive": [
+            "thomasfedb",
             "zsun"
         ],
         "oneko": [
@@ -81109,8 +81122,8 @@
         ],
         "pcsc-perl": [
             "@crypto-team",
-            "orphan",
             "perl-sig",
+            "ppisar",
             "tmraz"
         ],
         "pcsc-tools": [
@@ -81967,8 +81980,8 @@
             "eclipseo"
         ],
         "perl-Authen-Radius": [
+            "eseyman",
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -82459,7 +82472,6 @@
         ],
         "perl-CGI-Session": [
             "ixs",
-            "orphan",
             "perl-sig"
         ],
         "perl-CGI-Session-Driver-memcached": [
@@ -83336,8 +83348,8 @@
         "perl-Class-Std": [
             "ixs",
             "kni",
-            "orphan",
-            "perl-sig"
+            "perl-sig",
+            "pghmcfc"
         ],
         "perl-Class-Std-Fast": [
             "dwrobel",
@@ -83773,7 +83785,6 @@
         ],
         "perl-Crypt-Blowfish": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -83787,7 +83798,6 @@
         ],
         "perl-Crypt-CBC": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -84268,7 +84278,6 @@
         ],
         "perl-DBM-Deep": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -84439,7 +84448,6 @@
         ],
         "perl-Data-HexDump": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -84512,7 +84520,6 @@
         ],
         "perl-Data-Password": [
             "ixs",
-            "orphan",
             "perl-sig",
             "xavierb"
         ],
@@ -86305,7 +86312,6 @@
         ],
         "perl-FileHandle-Fmode": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -86900,8 +86906,8 @@
             "perl-sig"
         ],
         "perl-HTML-CalendarMonthSimple": [
+            "eseyman",
             "ixs",
-            "orphan",
             "perl-sig",
             "xavierb"
         ],
@@ -88416,7 +88422,6 @@
         ],
         "perl-LockFile-Simple": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -88585,8 +88590,8 @@
         ],
         "perl-MD5": [
             "ixs",
-            "orphan",
-            "perl-sig"
+            "perl-sig",
+            "pghmcfc"
         ],
         "perl-MDV-Packdrakeng": [
             "jplesnik",
@@ -90616,8 +90621,8 @@
         ],
         "perl-NetAddr-IP": [
             "ixs",
-            "orphan",
             "perl-sig",
+            "pghmcfc",
             "xavierb"
         ],
         "perl-NetPacket": [
@@ -91786,7 +91791,6 @@
         "perl-Proc-ProcessTable": [
             "eseyman",
             "ixs",
-            "orphan",
             "perl-sig"
         ],
         "perl-Proc-Queue": [
@@ -92911,8 +92915,8 @@
         ],
         "perl-Sys-SigAction": [
             "ixs",
-            "orphan",
             "perl-sig",
+            "pghmcfc",
             "ppisar"
         ],
         "perl-Sys-Statistics-Linux": [
@@ -94290,8 +94294,8 @@
             "pghmcfc"
         ],
         "perl-Text-Iconv": [
+            "eseyman",
             "ixs",
-            "orphan",
             "perl-sig",
             "robert"
         ],
@@ -94507,7 +94511,7 @@
             "perl-sig"
         ],
         "perl-Text-vCard": [
-            "orphan",
+            "eseyman",
             "perl-sig",
             "philipp"
         ],
@@ -95401,14 +95405,13 @@
         ],
         "perl-XML-Filter-BufferText": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
         "perl-XML-Filter-XInclude": [
             "ixs",
-            "orphan",
-            "perl-sig"
+            "perl-sig",
+            "pghmcfc"
         ],
         "perl-XML-Generator": [
             "jplesnik",
@@ -95544,7 +95547,6 @@
         ],
         "perl-XML-SAX-Writer": [
             "ixs",
-            "orphan",
             "perl-sig",
             "pghmcfc"
         ],
@@ -102561,6 +102563,7 @@
             "mikelo2"
         ],
         "prometheus-exporter-exporter": [
+            "@go-sig",
             "ahaupt"
         ],
         "prometheus-jmx-exporter": [
@@ -105013,7 +105016,7 @@
             "@python-packagers-sig",
             "chihlee",
             "dkirwan",
-            "orphan"
+            "msuchy"
         ],
         "python-authres": [
             "@epel-packagers-sig",
@@ -123024,7 +123027,6 @@
         ],
         "pyzor": [
             "ixs",
-            "orphan",
             "robert",
             "tibbs"
         ],
@@ -133119,6 +133121,9 @@
         "rust-crc2": [
             "orphan"
         ],
+        "rust-crc24": [
+            "larvitz"
+        ],
         "rust-crc32c": [
             "@rust-sig",
             "pbrobinson"
@@ -138509,7 +138514,7 @@
         ],
         "rust-intrusive-collections": [
             "@rust-sig",
-            "orphan"
+            "music"
         ],
         "rust-invalidstring": [
             "@rust-sig",
@@ -139004,7 +139009,7 @@
         ],
         "rust-k256": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-k8s-openapi": [
             "@rust-sig",
@@ -141542,6 +141547,7 @@
             "asn"
         ],
         "rust-opendal-http-transport-reqwest": [
+            "@rust-sig",
             "asn"
         ],
         "rust-opendal-layer-concurrent-limit": [
@@ -143503,8 +143509,8 @@
         ],
         "rust-pyo3-log": [
             "@rust-sig",
-            "jwass3",
-            "orphan"
+            "decathorpe",
+            "jwass3"
         ],
         "rust-pyo3-macros": [
             "@rust-sig",
@@ -143714,7 +143720,7 @@
         ],
         "rust-pythonize": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-pythonize0.27": [
             "@rust-sig",
@@ -148795,7 +148801,7 @@
         ],
         "rust-ulid": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-uluru": [
             "@rust-sig",
@@ -150098,7 +150104,7 @@
         ],
         "rust-wayland-egl": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-wayland-protocols": [
             "@rust-sig",
@@ -153864,6 +153870,7 @@
             "smani"
         ],
         "spausedd": [
+            "aring",
             "fabbione",
             "honzaf"
         ],
@@ -156342,6 +156349,7 @@
         ],
         "targetcli": [
             "mcoleman",
+            "mhoyer",
             "mlombard"
         ],
         "targetd": [
