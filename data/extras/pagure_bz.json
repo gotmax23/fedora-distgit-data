@@ -15977,6 +15977,7 @@
             "music"
         ],
         "cr2rpm": [
+            "@crystal-sig",
             "renich"
         ],
         "crack": [
@@ -16389,12 +16390,14 @@
             "farchord"
         ],
         "crystal-lang": [
+            "@crystal-sig",
             "renich"
         ],
         "crystal-project": [
             "orphan"
         ],
         "crystal-rpm-macros": [
+            "@crystal-sig",
             "renich"
         ],
         "crystal-stacker": [
@@ -33359,6 +33362,9 @@
         "goffice08": [
             "orphan"
         ],
+        "gofumpt": [
+            "mikelo2"
+        ],
         "gogextract": [
             "dcavalca"
         ],
@@ -47111,7 +47117,7 @@
             "pnemade"
         ],
         "hunspell-ka": [
-            "orphan"
+            "pnemade"
         ],
         "hunspell-kk": [
             "pnemade"
@@ -61650,7 +61656,6 @@
             "jujens"
         ],
         "libzdnn": [
-            "orphan",
             "sharkcz"
         ],
         "libzeitgeist": [
@@ -61888,6 +61893,9 @@
         ],
         "linux-driver-management": [
             "orphan"
+        ],
+        "linux-entra-sso": [
+            "bluca"
         ],
         "linux-firmware": [
             "dwmw2",
@@ -76138,6 +76146,9 @@
         "nodejs-vinyl": [
             "orphan"
         ],
+        "nodejs-vite": [
+            "gordonmessmer"
+        ],
         "nodejs-vlq": [
             "orphan"
         ],
@@ -76813,7 +76824,7 @@
         ],
         "nushell": [
             "@rust-sig",
-            "salimma"
+            "orphan"
         ],
         "nuspell": [
             "petersen",
@@ -115112,7 +115123,7 @@
         ],
         "python-prometheus_client": [
             "@python-packagers-sig",
-            "orphan",
+            "filiperosset",
             "romaingeissler1a"
         ],
         "python-promise": [
@@ -119124,6 +119135,9 @@
         ],
         "python-sqlamp": [
             "orphan"
+        ],
+        "python-sqlfluff": [
+            "trix"
         ],
         "python-sqlglot": [
             "jonathanspw",
@@ -133122,6 +133136,7 @@
             "orphan"
         ],
         "rust-crc24": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-crc32c": [
@@ -140564,6 +140579,10 @@
         "rust-minimp3-sys": [
             "orphan"
         ],
+        "rust-miniquad": [
+            "@rust-sig",
+            "jsteffan"
+        ],
         "rust-miniz-sys": [
             "orphan"
         ],
@@ -141555,6 +141574,10 @@
             "asn"
         ],
         "rust-opendal-layer-logging": [
+            "@rust-sig",
+            "asn"
+        ],
+        "rust-opendal-layer-retry": [
             "@rust-sig",
             "asn"
         ],
@@ -147164,7 +147187,7 @@
         ],
         "rust-syslog": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-system-deps": [
             "@rust-sig",
@@ -152345,6 +152368,7 @@
             "tdawson"
         ],
         "shards": [
+            "@crystal-sig",
             "renich"
         ],
         "share-like-connect": [
@@ -154506,6 +154530,7 @@
             "wolfy"
         ],
         "sso-mib": [
+            "bluca",
             "zbyszek"
         ],
         "sssd": [
@@ -160116,7 +160141,7 @@
         ],
         "uutils-coreutils": [
             "@rust-sig",
-            "salimma"
+            "orphan"
         ],
         "uv": [
             "@python-packagers-sig",
@@ -160745,6 +160770,7 @@
             "vondruch"
         ],
         "vim-crystal": [
+            "@crystal-sig",
             "renich"
         ],
         "vim-ctrlp": [
@@ -162483,6 +162509,7 @@
             "orphan"
         ],
         "wprof": [
+            "dcavalca",
             "salimma"
         ],
         "wput": [

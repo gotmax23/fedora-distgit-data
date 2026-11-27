@@ -20603,8 +20603,8 @@
         },
         "cr2rpm": {
             "admin": "renich",
-            "epel": "renich",
-            "fedora": "renich"
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "crack": {
             "admin": "orphan",
@@ -21113,8 +21113,8 @@
         },
         "crystal-lang": {
             "admin": "renich",
-            "epel": "renich",
-            "fedora": "renich"
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "crystal-project": {
             "admin": "orphan",
@@ -21123,8 +21123,8 @@
         },
         "crystal-rpm-macros": {
             "admin": "renich",
-            "epel": "renich",
-            "fedora": "renich"
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "crystal-stacker": {
             "admin": "jwrdegoede",
@@ -26573,8 +26573,8 @@
         },
         "ebook-tools": {
             "admin": "siosm",
-            "epel": "siosm",
-            "fedora": "siosm"
+            "epel": "@kde-sig",
+            "fedora": "@kde-sig"
         },
         "ebtables": {
             "admin": "spot",
@@ -43550,6 +43550,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "gofumpt": {
+            "admin": "mikelo2",
+            "epel": "mikelo2",
+            "fedora": "mikelo2"
         },
         "gogextract": {
             "admin": "dcavalca",
@@ -61622,9 +61627,9 @@
             "fedora": "pnemade"
         },
         "hunspell-ka": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "pnemade",
+            "epel": "pnemade",
+            "fedora": "pnemade"
         },
         "hunspell-kk": {
             "admin": "pnemade",
@@ -68028,7 +68033,7 @@
         },
         "k3b": {
             "admin": "siosm",
-            "epel": "siosm",
+            "epel": "@kde-sig",
             "fedora": "@kde-sig"
         },
         "k3b-ape": {
@@ -80117,9 +80122,9 @@
             "fedora": "jujens"
         },
         "libzdnn": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "sharkcz",
+            "epel": "sharkcz",
+            "fedora": "sharkcz"
         },
         "libzeitgeist": {
             "admin": "mtasaka",
@@ -80450,6 +80455,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "linux-entra-sso": {
+            "admin": "bluca",
+            "epel": "bluca",
+            "fedora": "bluca"
         },
         "linux-firmware": {
             "admin": "pbrobinson",
@@ -100416,6 +100426,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "nodejs-vite": {
+            "admin": "gordonmessmer",
+            "epel": "gordonmessmer",
+            "fedora": "gordonmessmer"
+        },
         "nodejs-vlq": {
             "admin": "orphan",
             "epel": "orphan",
@@ -101377,9 +101392,9 @@
             "fedora": "orphan"
         },
         "nushell": {
-            "admin": "salimma",
-            "epel": "salimma",
-            "fedora": "salimma"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "nuspell": {
             "admin": "pnemade",
@@ -132313,8 +132328,8 @@
         },
         "plasma-welcome": {
             "admin": "siosm",
-            "epel": "siosm",
-            "fedora": "siosm"
+            "epel": "@kde-sig",
+            "fedora": "@kde-sig"
         },
         "plasma-welcome-app": {
             "admin": "orphan",
@@ -150522,9 +150537,9 @@
             "fedora": "orphan"
         },
         "python-prometheus_client": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-promise": {
             "admin": "orphan",
@@ -155730,6 +155745,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-sqlfluff": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
         },
         "python-sqlglot": {
             "admin": "jonathanspw",
@@ -183651,6 +183671,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-miniquad": {
+            "admin": "jsteffan",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-miniz-sys": {
             "admin": "orphan",
             "epel": "@rust-sig",
@@ -184906,6 +184931,11 @@
             "epel": "asn",
             "fedora": "asn"
         },
+        "rust-opendal-layer-retry": {
+            "admin": "asn",
+            "epel": "asn",
+            "fedora": "asn"
+        },
         "rust-opendal-layer-timeout": {
             "admin": "asn",
             "epel": "asn",
@@ -184923,8 +184953,8 @@
         },
         "rust-openpgp-cert-d": {
             "admin": "decathorpe",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-openssh-keys": {
             "admin": "siosm",
@@ -192017,9 +192047,9 @@
             "fedora": "@rust-sig"
         },
         "rust-syslog": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-system-deps": {
             "admin": "decathorpe",
@@ -198648,8 +198678,8 @@
         },
         "shards": {
             "admin": "renich",
-            "epel": "renich",
-            "fedora": "renich"
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "share-like-connect": {
             "admin": "orphan",
@@ -209222,9 +209252,9 @@
             "fedora": "jonathanspw"
         },
         "uutils-coreutils": {
-            "admin": "salimma",
-            "epel": "salimma",
-            "fedora": "salimma"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "uv": {
             "admin": "music",
@@ -210088,8 +210118,8 @@
         },
         "vim-crystal": {
             "admin": "renich",
-            "epel": "renich",
-            "fedora": "renich"
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "vim-ctrlp": {
             "admin": "orphan",
