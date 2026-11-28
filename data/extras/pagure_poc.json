@@ -45727,9 +45727,9 @@
             "fedora": "orphan"
         },
         "golang-github-chzyer-readline": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-chzyer-test": {
             "admin": "orphan",
@@ -84520,6 +84520,11 @@
             "admin": "ngompa",
             "epel": "ngompa",
             "fedora": "ngompa"
+        },
+        "mddm-config": {
+            "admin": "sfaulken",
+            "epel": "sfaulken",
+            "fedora": "sfaulken"
         },
         "mdds": {
             "admin": "dtardon",
@@ -150776,6 +150781,11 @@
             "epel": "@rhel-lightspeed",
             "fedora": "@rhel-lightspeed"
         },
+        "python-py-key-value-aio": {
+            "admin": "chihlee",
+            "epel": "chihlee",
+            "fedora": "chihlee"
+        },
         "python-py-tes": {
             "admin": "orphan",
             "epel": "orphan",
@@ -156726,6 +156736,11 @@
             "epel": "@certbot-sig",
             "fedora": "@certbot-sig"
         },
+        "python-tlds": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-tlslite": {
             "admin": "orphan",
             "epel": "orphan",
@@ -161112,9 +161127,9 @@
             "fedora": "gcabiddu"
         },
         "qatzip": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "vladis",
+            "epel": "vladis",
+            "fedora": "vladis"
         },
         "qbe": {
             "admin": "fnux",
@@ -186141,6 +186156,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-ping": {
+            "admin": "supakeen",
+            "epel": "supakeen",
+            "fedora": "supakeen"
+        },
         "rust-pipe": {
             "admin": "jlebon",
             "epel": "@rust-sig",
@@ -188732,6 +188752,11 @@
             "fedora": "music"
         },
         "rust-reqsign-huaweicloud-obs": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-openstack-keystone": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"

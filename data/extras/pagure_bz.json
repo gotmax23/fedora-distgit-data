@@ -11982,7 +11982,8 @@
         ],
         "bpfman": [
             "@rust-sig",
-            "dmellado"
+            "dmellado",
+            "mariofer"
         ],
         "bpfmon": [
             "bbonev1"
@@ -35000,7 +35001,7 @@
         ],
         "golang-github-chzyer-readline": [
             "@go-sig",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-chzyer-test": [
             "@go-sig",
@@ -65104,6 +65105,10 @@
             "@kde-sig",
             "@lxqt-sig",
             "jgrulich",
+            "ngompa",
+            "sfaulken"
+        ],
+        "mddm-config": [
             "ngompa",
             "sfaulken"
         ],
@@ -115311,6 +115316,9 @@
             "@rhel-lightspeed",
             "carlwgeorge"
         ],
+        "python-py-key-value-aio": [
+            "chihlee"
+        ],
         "python-py-tes": [
             "orphan"
         ],
@@ -119868,6 +119876,9 @@
             "nb",
             "turboben"
         ],
+        "python-tlds": [
+            "msuchy"
+        ],
         "python-tlslite": [
             "orphan"
         ],
@@ -123121,7 +123132,6 @@
         "qatzip": [
             "aekoroglu",
             "music",
-            "orphan",
             "vladis",
             "xinghong",
             "yogaraj",
@@ -142528,6 +142538,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-ping": [
+            "supakeen"
+        ],
         "rust-pipe": [
             "@rust-sig",
             "dustymabe",
@@ -144575,6 +144588,10 @@
             "music"
         ],
         "rust-reqsign-huaweicloud-obs": [
+            "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-openstack-keystone": [
             "@rust-sig",
             "music"
         ],
