@@ -124071,6 +124071,11 @@
             "epel": "ppisar",
             "fedora": "ppisar"
         },
+        "perl-ZMQ-FFI": {
+            "admin": "jorti",
+            "epel": "jorti",
+            "fedora": "jorti"
+        },
         "perl-ZMQ-LibZMQ2": {
             "admin": "orphan",
             "epel": "orphan",
@@ -142182,9 +142187,9 @@
             "fedora": "aviso"
         },
         "python-enrich": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "terjeros",
+            "epel": "terjeros",
+            "fedora": "terjeros"
         },
         "python-enthought-sphinx-theme": {
             "admin": "orion",
@@ -172235,6 +172240,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-bitfields-impl": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-bitflags": {
             "admin": "decathorpe",

@@ -33364,6 +33364,7 @@
             "orphan"
         ],
         "gofumpt": [
+            "@go-sig",
             "mikelo2"
         ],
         "gogextract": [
@@ -95737,6 +95738,9 @@
             "perl-sig",
             "ppisar"
         ],
+        "perl-ZMQ-FFI": [
+            "jorti"
+        ],
         "perl-ZMQ-LibZMQ2": [
             "orphan"
         ],
@@ -108672,7 +108676,7 @@
             "aviso"
         ],
         "python-enrich": [
-            "orphan"
+            "terjeros"
         ],
         "python-enthought-sphinx-theme": [
             "orion"
@@ -110707,7 +110711,6 @@
             "@python-packagers-sig",
             "carlwgeorge",
             "frantisekz",
-            "limb",
             "music"
         ],
         "python-httpx-aiohttp": [
@@ -131492,6 +131495,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-bitfields-impl": [
+            "larvitz"
+        ],
         "rust-bitflags": [
             "@rust-sig",
             "decathorpe"
@@ -134910,7 +134916,6 @@
             "@rust-sig",
             "germano",
             "richardm",
-            "tautropfli",
             "terjeros"
         ],
         "rust-faccess": [
@@ -142539,6 +142544,7 @@
             "decathorpe"
         ],
         "rust-ping": [
+            "@rust-sig",
             "supakeen"
         ],
         "rust-pipe": [
