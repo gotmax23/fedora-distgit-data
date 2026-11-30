@@ -137322,9 +137322,9 @@
             "fedora": "music"
         },
         "python-asyncssh": {
-            "admin": "gsauthof",
-            "epel": "gsauthof",
-            "fedora": "gsauthof"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "python-asyncstdlib": {
             "admin": "neurowinter",
@@ -142385,6 +142385,11 @@
             "admin": "acme",
             "epel": "acme",
             "fedora": "acme"
+        },
+        "python-eval-type-backport": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-evalidate": {
             "admin": "orion",
@@ -152856,6 +152861,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "python-python-sbom": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "python-python-ulid": {
             "admin": "music",
             "epel": "music",
@@ -158285,6 +158295,11 @@
             "admin": "orphan",
             "epel": "pjp",
             "fedora": "orphan"
+        },
+        "python-webauthn": {
+            "admin": "smani",
+            "epel": "smani",
+            "fedora": "smani"
         },
         "python-webcolors": {
             "admin": "romaingeissler1a",
@@ -172818,8 +172833,8 @@
         },
         "rust-caf": {
             "admin": "jsteffan",
-            "epel": "jsteffan",
-            "fedora": "jsteffan"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-cairo-rs": {
             "admin": "decathorpe",
@@ -185757,7 +185772,7 @@
             "fedora": "@rust-sig"
         },
         "rust-pcap-file": {
-            "admin": "orphan",
+            "admin": "filiperosset",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -186846,6 +186861,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-proc-macro2-diagnostics0.10": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-proc-maps": {
             "admin": "dcavalca",
             "epel": "@rust-sig",
@@ -187775,6 +187795,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-qrcode-generator": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
         },
         "rust-qrcodegen": {
             "admin": "salimma",
@@ -198626,6 +198651,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "sgi-fonts": {
+            "admin": "dcavalca",
+            "epel": "dcavalca",
+            "fedora": "dcavalca"
+        },
         "sgmanager": {
             "admin": "orphan",
             "epel": "orphan",
@@ -200802,7 +200832,7 @@
             "fedora": "orphan"
         },
         "spec-version-maven-plugin": {
-            "admin": "orphan",
+            "admin": "filiperosset",
             "epel": "salimma",
             "fedora": "jjames"
         },

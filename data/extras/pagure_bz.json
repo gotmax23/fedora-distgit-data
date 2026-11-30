@@ -8313,6 +8313,7 @@
             "orion"
         ],
         "ansible-collection-community-postgresql": [
+            "fedepell",
             "gotmax23"
         ],
         "ansible-collection-community-rabbitmq": [
@@ -14468,7 +14469,6 @@
             "orphan"
         ],
         "cnmatrix": [
-            "@xr-sig",
             "slaanesh"
         ],
         "cntlm": [
@@ -39778,17 +39778,14 @@
         ],
         "golang-github-nvidia-container-toolkit": [
             "@go-sig",
-            "jsteffan",
             "orphan"
         ],
         "golang-github-nvidia-nvlib": [
             "@go-sig",
-            "jsteffan",
             "rishi"
         ],
         "golang-github-nvidia-nvml": [
             "@go-sig",
-            "jsteffan",
             "rishi"
         ],
         "golang-github-nvveen-gotty": [
@@ -43646,7 +43643,6 @@
         ],
         "golang-tags-cncf-container-device-interface": [
             "@go-sig",
-            "jsteffan",
             "rishi"
         ],
         "golang-tinygo-x-llvm": [
@@ -104976,9 +104972,9 @@
             "music"
         ],
         "python-asyncssh": [
-            "gsauthof",
             "kkeithle",
-            "ktdreyer"
+            "ktdreyer",
+            "orphan"
         ],
         "python-asyncstdlib": [
             "neurowinter"
@@ -108817,6 +108813,9 @@
             "@python-packagers-sig",
             "acme",
             "cstratak"
+        ],
+        "python-eval-type-backport": [
+            "msuchy"
         ],
         "python-evalidate": [
             "orion"
@@ -116882,6 +116881,10 @@
             "@python-packagers-sig",
             "music"
         ],
+        "python-python-sbom": [
+            "@python-packagers-sig",
+            "music"
+        ],
         "python-python-ulid": [
             "@python-packagers-sig",
             "gotmax23",
@@ -121093,6 +121096,9 @@
         ],
         "python-webassets": [
             "orphan"
+        ],
+        "python-webauthn": [
+            "smani"
         ],
         "python-webcolors": [
             "@infra-sig",
@@ -131496,6 +131502,7 @@
             "decathorpe"
         ],
         "rust-bitfields-impl": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-bitflags": [
@@ -142220,7 +142227,7 @@
             "@rust-sig",
             "amorenoz",
             "atenart",
-            "orphan"
+            "filiperosset"
         ],
         "rust-pcg-mwc": [
             "@rust-sig",
@@ -143081,6 +143088,9 @@
             "@rust-sig",
             "wojnilowicz"
         ],
+        "rust-proc-macro2-diagnostics0.10": [
+            "decathorpe"
+        ],
         "rust-proc-maps": [
             "@rust-sig",
             "dcavalca"
@@ -143817,6 +143827,10 @@
         ],
         "rust-qrcode": [
             "orphan"
+        ],
+        "rust-qrcode-generator": [
+            "@rust-sig",
+            "rathann"
         ],
         "rust-qrcodegen": [
             "@rust-sig",
@@ -151628,7 +151642,6 @@
             "dcavalca"
         ],
         "sciplot0.2": [
-            "@xr-sig",
             "slaanesh"
         ],
         "scipy": [
@@ -152322,6 +152335,9 @@
         ],
         "sgabios": [
             "orphan"
+        ],
+        "sgi-fonts": [
+            "dcavalca"
         ],
         "sgmanager": [
             "orphan"
@@ -153944,8 +153960,8 @@
         ],
         "spec-version-maven-plugin": [
             "@epel-packagers-sig",
-            "java-sig",
-            "orphan"
+            "filiperosset",
+            "java-sig"
         ],
         "spec2nii": [
             "@neuro-sig",

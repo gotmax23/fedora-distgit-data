@@ -6890,7 +6890,8 @@
             "gotmax23"
         ],
         "ansible-collection-community-postgresql": [
-            "gotmax23"
+            "gotmax23",
+            "fedepell"
         ],
         "ansible-collection-community-rabbitmq": [
             "kevin",
@@ -33868,16 +33869,13 @@
             "orphan"
         ],
         "golang-github-nvidia-container-toolkit": [
-            "orphan",
-            "jsteffan"
+            "orphan"
         ],
         "golang-github-nvidia-nvlib": [
-            "rishi",
-            "jsteffan"
+            "rishi"
         ],
         "golang-github-nvidia-nvml": [
-            "rishi",
-            "jsteffan"
+            "rishi"
         ],
         "golang-github-nvveen-gotty": [
             "orphan"
@@ -36991,8 +36989,7 @@
             "orphan"
         ],
         "golang-tags-cncf-container-device-interface": [
-            "rishi",
-            "jsteffan"
+            "rishi"
         ],
         "golang-tinygo-x-llvm": [
             "qulogic"
@@ -91310,7 +91307,7 @@
             "music"
         ],
         "python-asyncssh": [
-            "gsauthof"
+            "orphan"
         ],
         "python-asyncstdlib": [
             "neurowinter"
@@ -94626,6 +94623,9 @@
         "python-ethtool": [
             "acme",
             "cstratak"
+        ],
+        "python-eval-type-backport": [
+            "msuchy"
         ],
         "python-evalidate": [
             "orion"
@@ -101526,6 +101526,9 @@
         "python-python-multipart": [
             "music"
         ],
+        "python-python-sbom": [
+            "music"
+        ],
         "python-python-ulid": [
             "music",
             "gotmax23"
@@ -105155,6 +105158,9 @@
         ],
         "python-webassets": [
             "orphan"
+        ],
+        "python-webauthn": [
+            "smani"
         ],
         "python-webcolors": [
             "romaingeissler1a",
@@ -122485,7 +122491,7 @@
             "decathorpe"
         ],
         "rust-pcap-file": [
-            "orphan",
+            "filiperosset",
             "atenart",
             "amorenoz"
         ],
@@ -123155,6 +123161,9 @@
         "rust-proc-macro2-diagnostics": [
             "wojnilowicz"
         ],
+        "rust-proc-macro2-diagnostics0.10": [
+            "decathorpe"
+        ],
         "rust-proc-maps": [
             "dcavalca"
         ],
@@ -123723,6 +123732,9 @@
         ],
         "rust-qrcode": [
             "orphan"
+        ],
+        "rust-qrcode-generator": [
+            "rathann"
         ],
         "rust-qrcodegen": [
             "salimma"
@@ -130429,6 +130441,9 @@
         "sgabios": [
             "orphan"
         ],
+        "sgi-fonts": [
+            "dcavalca"
+        ],
         "sgmanager": [
             "orphan"
         ],
@@ -131859,7 +131874,7 @@
             "orphan"
         ],
         "spec-version-maven-plugin": [
-            "orphan"
+            "filiperosset"
         ],
         "spec2nii": [
             "music"
