@@ -21925,7 +21925,6 @@
             "gecko-maint",
             "mclasen",
             "rstrode",
-            "tpopela",
             "xhorak"
         ],
         "epiphany-extensions": [
@@ -28312,6 +28311,7 @@
             "petersen"
         ],
         "ghc-derive": [
+            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -28667,6 +28667,7 @@
             "petersen"
         ],
         "ghc-gtk2hs": [
+            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -29091,6 +29092,7 @@
             "petersen"
         ],
         "ghc-ltk": [
+            "@haskell-lang-sig",
             "narasim",
             "orphan"
         ],
@@ -29248,6 +29250,7 @@
             "dshea"
         ],
         "ghc-neither": [
+            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -29383,6 +29386,7 @@
             "petersen"
         ],
         "ghc-paths": [
+            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -29465,6 +29469,7 @@
             "petersen"
         ],
         "ghc-process-leksah": [
+            "@haskell-lang-sig",
             "narasim",
             "orphan",
             "petersen"
@@ -29554,6 +29559,7 @@
             "petersen"
         ],
         "ghc-regexpr": [
+            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -29995,6 +30001,7 @@
             "petersen"
         ],
         "ghc-time": [
+            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -30032,6 +30039,7 @@
             "qulogic"
         ],
         "ghc-transformers": [
+            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -30659,6 +30667,7 @@
             "besser82",
             "jkreuzer",
             "jonathanspw",
+            "lzaoral",
             "opohorel",
             "pstodulk"
         ],
@@ -32284,7 +32293,7 @@
             "yaneti"
         ],
         "gnome-monitor-config": [
-            "mystro256"
+            "orphan"
         ],
         "gnome-mount": [
             "orphan"
@@ -63555,6 +63564,9 @@
             "orphan",
             "pali"
         ],
+        "mango": [
+            "damiand"
+        ],
         "mangohud": [
             "atim",
             "febley"
@@ -80103,7 +80115,7 @@
             "orion"
         ],
         "pam-ssh-auth-info": [
-            "orphan"
+            "ahaupt"
         ],
         "pam-u2f": [
             "gtb",
@@ -97205,6 +97217,9 @@
         "php-idn": [
             "orphan"
         ],
+        "php-iliaal-phpser": [
+            "remi"
+        ],
         "php-interfasys-lognormalizer": [
             "orphan"
         ],
@@ -101351,6 +101366,9 @@
         ],
         "podman-compose": [
             "limb"
+        ],
+        "podman-desktop": [
+            "gordonmessmer"
         ],
         "podman-tui": [
             "@go-sig",
@@ -107086,7 +107104,6 @@
             "@python-packagers-sig",
             "ignatenkobrain",
             "knivnia",
-            "limb",
             "mattia",
             "pjp"
         ],
@@ -107297,7 +107314,7 @@
             "orphan"
         ],
         "python-dicttoxml": [
-            "orphan"
+            "filiperosset"
         ],
         "python-didl-lite": [
             "orphan"
@@ -115405,7 +115422,7 @@
             "orphan"
         ],
         "python-pylero": [
-            "orphan"
+            "filiperosset"
         ],
         "python-pylev": [
             "@python-packagers-sig",
@@ -119924,7 +119941,7 @@
             "salimma"
         ],
         "python-types-mock": [
-            "orphan"
+            "dreua"
         ],
         "python-types-paramiko": [
             "fed500"
@@ -130926,6 +130943,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-bitfields": [
+            "@rust-sig",
+            "larvitz"
+        ],
         "rust-bitfields-impl": [
             "@rust-sig",
             "larvitz"
@@ -131173,6 +131194,10 @@
         ],
         "rust-buf_redux": [
             "orphan"
+        ],
+        "rust-buffer-redux": [
+            "@rust-sig",
+            "larvitz"
         ],
         "rust-buffered-reader": [
             "@rust-sig",
@@ -131519,6 +131544,10 @@
         "rust-captur": [
             "@rust-sig",
             "bgilbert"
+        ],
+        "rust-card-backend": [
+            "@rust-sig",
+            "decathorpe"
         ],
         "rust-cargo": [
             "@rust-sig",
@@ -134361,6 +134390,7 @@
             "orphan"
         ],
         "rust-fedora-coreos-pinger": [
+            "@rust-sig",
             "orphan",
             "siosm"
         ],
@@ -137805,6 +137835,10 @@
         "rust-isal-sys": [
             "orphan"
         ],
+        "rust-iso7816-tlv": [
+            "@rust-sig",
+            "decathorpe"
+        ],
         "rust-iso8601": [
             "@rust-sig",
             "decathorpe"
@@ -141148,6 +141182,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-pcsc-sys": [
+            "@rust-sig",
+            "decathorpe"
+        ],
         "rust-pear": [
             "@rust-sig",
             "wojnilowicz"
@@ -143355,6 +143393,10 @@
         "rust-rental-impl": [
             "orphan"
         ],
+        "rust-replace_with": [
+            "@rust-sig",
+            "larvitz"
+        ],
         "rust-reqsign": [
             "@rust-sig",
             "music"
@@ -144352,6 +144394,7 @@
             "salimma"
         ],
         "rust-sd": [
+            "@rust-sig",
             "germano",
             "orphan"
         ],
@@ -144461,6 +144504,10 @@
         "rust-send_wrapper": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-sendfd": [
+            "@rust-sig",
+            "dmellado"
         ],
         "rust-seq-macro": [
             "@rust-sig",
@@ -145460,6 +145507,7 @@
             "decathorpe"
         ],
         "rust-srpm-macros": [
+            "@rust-sig",
             "ignatenkobrain",
             "orphan"
         ],
@@ -145497,6 +145545,10 @@
             "@rust-sig",
             "sundaram123krishnan"
         ],
+        "rust-sshkeys": [
+            "@rust-sig",
+            "larvitz"
+        ],
         "rust-sspi": [
             "@rust-sig",
             "elmarco"
@@ -145524,6 +145576,7 @@
             "orphan"
         ],
         "rust-starship": [
+            "@rust-sig",
             "netmask",
             "orphan"
         ],
@@ -145582,6 +145635,7 @@
             "dcavalca"
         ],
         "rust-stratisd_proc_macros": [
+            "@rust-sig",
             "mulhern",
             "orphan"
         ],
@@ -147720,6 +147774,7 @@
             "orphan"
         ],
         "rust-unidecode": [
+            "@rust-sig",
             "brianmcarey",
             "orphan"
         ],

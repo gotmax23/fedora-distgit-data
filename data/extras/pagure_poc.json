@@ -42212,9 +42212,9 @@
             "fedora": "mclasen"
         },
         "gnome-monitor-config": {
-            "admin": "mystro256",
-            "epel": "mystro256",
-            "fedora": "mystro256"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "gnome-mount": {
             "admin": "orphan",
@@ -83056,6 +83056,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "mango": {
+            "admin": "damiand",
+            "epel": "damiand",
+            "fedora": "damiand"
+        },
         "mangohud": {
             "admin": "atim",
             "epel": "orphan",
@@ -106237,9 +106242,9 @@
             "fedora": "farchord"
         },
         "pam-ssh-auth-info": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "ahaupt",
+            "epel": "ahaupt",
+            "fedora": "ahaupt"
         },
         "pam-u2f": {
             "admin": "gtb",
@@ -126731,6 +126736,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "php-iliaal-phpser": {
+            "admin": "remi",
+            "epel": "remi",
+            "fedora": "remi"
+        },
         "php-interfasys-lognormalizer": {
             "admin": "orphan",
             "epel": "orphan",
@@ -132900,6 +132910,11 @@
             "admin": "limb",
             "epel": "limb",
             "fedora": "limb"
+        },
+        "podman-desktop": {
+            "admin": "gordonmessmer",
+            "epel": "gordonmessmer",
+            "fedora": "gordonmessmer"
         },
         "podman-tui": {
             "admin": "navidys",
@@ -140887,9 +140902,9 @@
             "fedora": "orphan"
         },
         "python-dicttoxml": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-didl-lite": {
             "admin": "orphan",
@@ -151577,9 +151592,9 @@
             "fedora": "orphan"
         },
         "python-pylero": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-pylev": {
             "admin": "thrnciar",
@@ -157477,9 +157492,9 @@
             "fedora": "salimma"
         },
         "python-types-mock": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "dreua",
+            "epel": "dreua",
+            "fedora": "dreua"
         },
         "python-types-paramiko": {
             "admin": "fed500",
@@ -172281,6 +172296,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-bitfields": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-bitfields-impl": {
             "admin": "larvitz",
             "epel": "larvitz",
@@ -172605,6 +172625,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-buffer-redux": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-buffered-reader": {
             "admin": "decathorpe",
@@ -173068,6 +173093,11 @@
         },
         "rust-captur": {
             "admin": "bgilbert",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-card-backend": {
+            "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -181456,6 +181486,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-iso7816-tlv": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-iso8601": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -185846,6 +185881,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-pcsc-sys": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-pear": {
             "admin": "wojnilowicz",
             "epel": "@rust-sig",
@@ -186748,8 +186788,8 @@
         },
         "rust-prettyplease0.2": {
             "admin": "decathorpe",
-            "epel": "decathorpe",
-            "fedora": "decathorpe"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-prettytable-rs": {
             "admin": "eclipseo",
@@ -188786,6 +188826,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-replace_with": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-reqsign": {
             "admin": "music",
             "epel": "music",
@@ -190231,6 +190276,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-sendfd": {
+            "admin": "dmellado",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-seq-macro": {
             "admin": "jsteffan",
             "epel": "@rust-sig",
@@ -191550,6 +191600,11 @@
             "admin": "sundaram123krishnan",
             "epel": "sundaram123krishnan",
             "fedora": "sundaram123krishnan"
+        },
+        "rust-sshkeys": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-sspi": {
             "admin": "elmarco",

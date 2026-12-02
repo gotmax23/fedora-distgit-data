@@ -26228,6 +26228,7 @@
         ],
         "git": [
             "jonathanspw",
+            "lzaoral",
             "opohorel",
             "pstodulk",
             "besser82"
@@ -27654,7 +27655,7 @@
             "yaneti"
         ],
         "gnome-monitor-config": [
-            "mystro256"
+            "orphan"
         ],
         "gnome-mount": [
             "orphan"
@@ -54538,6 +54539,9 @@
         "manedit": [
             "orphan"
         ],
+        "mango": [
+            "damiand"
+        ],
         "mangohud": [
             "atim"
         ],
@@ -69455,7 +69459,7 @@
             "orion"
         ],
         "pam-ssh-auth-info": [
-            "orphan"
+            "ahaupt"
         ],
         "pam-u2f": [
             "gtb",
@@ -84253,6 +84257,9 @@
         "php-idn": [
             "orphan"
         ],
+        "php-iliaal-phpser": [
+            "remi"
+        ],
         "php-interfasys-lognormalizer": [
             "orphan"
         ],
@@ -88086,6 +88093,9 @@
         ],
         "podman-compose": [
             "limb"
+        ],
+        "podman-desktop": [
+            "gordonmessmer"
         ],
         "podman-tui": [
             "navidys"
@@ -93102,7 +93112,6 @@
         ],
         "python-dateutil": [
             "mattia",
-            "limb",
             "pjp"
         ],
         "python-dateutil15": [
@@ -93291,7 +93300,7 @@
             "orphan"
         ],
         "python-dicttoxml": [
-            "orphan"
+            "filiperosset"
         ],
         "python-didl-lite": [
             "orphan"
@@ -100320,7 +100329,7 @@
             "orphan"
         ],
         "python-pylero": [
-            "orphan"
+            "filiperosset"
         ],
         "python-pylev": [
             "thrnciar"
@@ -104213,7 +104222,7 @@
             "ngompa"
         ],
         "python-types-mock": [
-            "orphan"
+            "dreua"
         ],
         "python-types-paramiko": [
             "fed500"
@@ -113812,6 +113821,9 @@
         "rust-bitfield0.15": [
             "decathorpe"
         ],
+        "rust-bitfields": [
+            "larvitz"
+        ],
         "rust-bitfields-impl": [
             "larvitz"
         ],
@@ -114008,6 +114020,9 @@
         ],
         "rust-buf_redux": [
             "orphan"
+        ],
+        "rust-buffer-redux": [
+            "larvitz"
         ],
         "rust-buffered-reader": [
             "decathorpe"
@@ -114293,6 +114308,9 @@
         ],
         "rust-captur": [
             "bgilbert"
+        ],
+        "rust-card-backend": [
+            "decathorpe"
         ],
         "rust-cargo": [
             "decathorpe"
@@ -119383,6 +119401,9 @@
         "rust-isal-sys": [
             "orphan"
         ],
+        "rust-iso7816-tlv": [
+            "decathorpe"
+        ],
         "rust-iso8601": [
             "decathorpe"
         ],
@@ -122070,6 +122091,9 @@
         "rust-pcre2-sys": [
             "decathorpe"
         ],
+        "rust-pcsc-sys": [
+            "decathorpe"
+        ],
         "rust-pear": [
             "wojnilowicz"
         ],
@@ -123860,6 +123884,9 @@
         "rust-rental-impl": [
             "orphan"
         ],
+        "rust-replace_with": [
+            "larvitz"
+        ],
         "rust-reqsign": [
             "music"
         ],
@@ -124737,6 +124764,9 @@
         "rust-send_wrapper": [
             "decathorpe"
         ],
+        "rust-sendfd": [
+            "dmellado"
+        ],
         "rust-seq-macro": [
             "jsteffan"
         ],
@@ -125542,6 +125572,9 @@
         ],
         "rust-ssh2": [
             "sundaram123krishnan"
+        ],
+        "rust-sshkeys": [
+            "larvitz"
         ],
         "rust-sspi": [
             "elmarco"
