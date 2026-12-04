@@ -7547,6 +7547,13 @@
         "agenda": [
             "music"
         ],
+        "agent-skills": [
+            "@ai-packagers-sig",
+            "cverna",
+            "jflory7",
+            "lbarczio",
+            "ttomecek"
+        ],
         "aget": [
             "orphan"
         ],
@@ -8926,7 +8933,8 @@
         ],
         "appstream-data": [
             "djasa",
-            "rhughes"
+            "rhughes",
+            "yselkowitz"
         ],
         "appstream-generator": [
             "ngompa"
@@ -10519,6 +10527,7 @@
             "orphan"
         ],
         "azure-protected-vm-secrets": [
+            "aashishjha",
             "jcline"
         ],
         "azure-vm-utils": [
@@ -10711,8 +10720,8 @@
         "barcode": [
             "ixs",
             "ndim",
-            "orphan",
-            "robert"
+            "robert",
+            "yselkowitz"
         ],
         "bareftp": [
             "orphan"
@@ -27559,7 +27568,7 @@
         ],
         "ghc-IntervalMap": [
             "@haskell-lang-sig",
-            "orphan"
+            "petersen"
         ],
         "ghc-JuicyPixels": [
             "@haskell-lang-sig",
@@ -28080,7 +28089,7 @@
         ],
         "ghc-config-schema": [
             "@haskell-lang-sig",
-            "orphan"
+            "petersen"
         ],
         "ghc-config-value": [
             "@haskell-lang-sig",
@@ -36571,8 +36580,8 @@
         ],
         "golang-github-godbus-dbus": [
             "@go-sig",
-            "jchaloup",
-            "orphan"
+            "gbcox",
+            "jchaloup"
         ],
         "golang-github-gofiber-fiber-2": [
             "@go-sig",
@@ -45915,7 +45924,7 @@
         ],
         "hevea": [
             "ixs",
-            "orphan",
+            "jjames",
             "rjones"
         ],
         "hex-a-hop": [
@@ -46122,6 +46131,10 @@
             "trix"
         ],
         "hipfft7.2": [
+            "@rocm-packagers-sig",
+            "trix"
+        ],
+        "hipfile": [
             "@rocm-packagers-sig",
             "trix"
         ],
@@ -47301,7 +47314,7 @@
             "pnemade"
         ],
         "hyprcursor": [
-            "orphan"
+            "filiperosset"
         ],
         "hypre": [
             "fuller",
@@ -47319,7 +47332,7 @@
             "orphan"
         ],
         "hyprland-protocols": [
-            "orphan"
+            "filiperosset"
         ],
         "hyprlang": [
             "bytehackr"
@@ -47337,10 +47350,10 @@
             "orphan"
         ],
         "hyprutils": [
-            "orphan"
+            "filiperosset"
         ],
         "hyprwayland-scanner": [
-            "orphan"
+            "filiperosset"
         ],
         "hystrix": [
             "orphan"
@@ -56802,7 +56815,7 @@
         ],
         "libdaemon": [
             "lennart",
-            "orphan"
+            "suve"
         ],
         "libdap": [
             "@scitech_sig",
@@ -57005,7 +57018,9 @@
             "salimma"
         ],
         "libdnf5-plugins-rhsm": [
-            "jhnidek"
+            "csnyder",
+            "jhnidek",
+            "mhorky"
         ],
         "libdockapp": [
             "sham1"
@@ -58697,6 +58712,7 @@
             "orphan"
         ],
         "libmemcached-awesome": [
+            "mosvald",
             "remi"
         ],
         "libmetal": [
@@ -58955,7 +58971,7 @@
         ],
         "libndp": [
             "jirka",
-            "orphan"
+            "suve"
         ],
         "libnemesi": [
             "kwizart",
@@ -61720,6 +61736,7 @@
         ],
         "llama-cpp": [
             "@rocm-packagers-sig",
+            "aekoroglu",
             "man2dev",
             "trix"
         ],
@@ -78161,6 +78178,7 @@
         "ollama": [
             "@go-sig",
             "@rocm-packagers-sig",
+            "aekoroglu",
             "trix",
             "xanderlent"
         ],
@@ -82710,7 +82728,13 @@
         "perl-Chemistry-File-XYZ": [
             "rathann"
         ],
+        "perl-Chemistry-FormulaPattern": [
+            "rathann"
+        ],
         "perl-Chemistry-Isotope": [
+            "rathann"
+        ],
+        "perl-Chemistry-MacroMol": [
             "rathann"
         ],
         "perl-Chemistry-Mol": [
@@ -102776,7 +102800,6 @@
             "dcavalca"
         ],
         "pwauth": [
-            "orphan",
             "philipp",
             "pwouters",
             "robert"
@@ -105088,6 +105111,9 @@
             "@python-packagers-sig",
             "jcline"
         ],
+        "python-azure-mgmt-recoveryservicesbackup-passivestamp": [
+            "jcline"
+        ],
         "python-azure-mgmt-redhatopenshift": [
             "@python-packagers-sig",
             "jcline"
@@ -105202,7 +105228,6 @@
             "orphan"
         ],
         "python-azure-storage-blob": [
-            "orphan",
             "pwouters",
             "rominf",
             "supakeen"
@@ -105794,7 +105819,7 @@
             "pbrobinson"
         ],
         "python-canonicaljson": [
-            "orphan"
+            "limb"
         ],
         "python-capturer": [
             "cottsay"
@@ -106522,6 +106547,9 @@
         ],
         "python-compressed-rtf": [
             "orphan"
+        ],
+        "python-compressed-tensors": [
+            "trix"
         ],
         "python-compyte": [
             "orphan"
@@ -110449,7 +110477,7 @@
         ],
         "python-ijson": [
             "@python-packagers-sig",
-            "orphan"
+            "limb"
         ],
         "python-imagecodecs": [
             "orion"
@@ -110483,7 +110511,7 @@
         ],
         "python-immutabledict": [
             "@python-packagers-sig",
-            "orphan"
+            "limb"
         ],
         "python-immutables": [
             "@python-packagers-sig",
@@ -111299,7 +111327,7 @@
         "python-kerberos": [
             "abbra",
             "carlwgeorge",
-            "orphan"
+            "filiperosset"
         ],
         "python-keyczar": [
             "orphan"
@@ -112122,7 +112150,7 @@
         ],
         "python-matrix-common": [
             "@python-packagers-sig",
-            "orphan"
+            "limb"
         ],
         "python-matrix-nio": [
             "orphan"
@@ -112469,7 +112497,7 @@
             "raphgro"
         ],
         "python-mockito": [
-            "orphan"
+            "filiperosset"
         ],
         "python-modargs": [
             "orphan"
@@ -117281,8 +117309,8 @@
         ],
         "python-rpdb": [
             "bowlofeggs",
-            "jcline",
-            "orphan"
+            "filiperosset",
+            "jcline"
         ],
         "python-rpds-py": [
             "@python-packagers-sig",
@@ -120132,7 +120160,7 @@
             "qulogic"
         ],
         "python-unix-ar": [
-            "orphan"
+            "mikep"
         ],
         "python-unpaddedbase64": [
             "aekoroglu",
@@ -124993,6 +125021,7 @@
         ],
         "rhc": [
             "@go-sig",
+            "jhnidek",
             "mhorky"
         ],
         "rhdb-utils": [
@@ -130542,7 +130571,8 @@
         ],
         "rust-average": [
             "@rust-sig",
-            "lecris"
+            "lecris",
+            "orphan"
         ],
         "rust-avif-parse": [
             "@rust-sig",
@@ -134546,7 +134576,7 @@
         ],
         "rust-float-ord": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "rust-float16": [
             "@rust-sig",
@@ -134637,6 +134667,10 @@
         "rust-foreign-types0.3": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-fork": [
+            "@rust-sig",
+            "dmellado"
         ],
         "rust-form_urlencoded": [
             "@rust-sig",
@@ -144624,7 +144658,7 @@
         ],
         "rust-serde-big-array": [
             "@rust-sig",
-            "orphan"
+            "music"
         ],
         "rust-serde-big-array0.4": [
             "@rust-sig",
@@ -151883,6 +151917,9 @@
             "pillose",
             "salimma"
         ],
+        "slurm26.11": [
+            "adrian"
+        ],
         "slurp": [
             "@sway-sig",
             "ngompa"
@@ -153703,7 +153740,9 @@
             "yaneti"
         ],
         "subscription-manager": [
+            "csnyder",
             "jhnidek",
+            "mhorky",
             "ngompa",
             "ptoscano"
         ],
@@ -155370,7 +155409,8 @@
             "orphan"
         ],
         "tdlib": [
-            "alexfails"
+            "alexfails",
+            "renich"
         ],
         "tdom": [
             "krege",
@@ -156013,7 +156053,8 @@
             "rathann"
         ],
         "tgbot-cpp": [
-            "alexfails"
+            "alexfails",
+            "renich"
         ],
         "tgif": [
             "mtasaka"
@@ -159352,6 +159393,7 @@
             "orphan"
         ],
         "veseer": [
+            "@go-sig",
             "mburket",
             "vpolasek"
         ],
@@ -159665,6 +159707,7 @@
             "rjones"
         ],
         "virt-who": [
+            "csnyder",
             "jhnidek",
             "ptoscano"
         ],

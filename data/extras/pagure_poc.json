@@ -9661,6 +9661,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "agent-skills": {
+            "admin": "jflory7",
+            "epel": "jflory7",
+            "fedora": "jflory7"
+        },
         "aget": {
             "admin": "orphan",
             "epel": "orphan",
@@ -13707,9 +13712,9 @@
             "fedora": "mclasen"
         },
         "barcode": {
-            "admin": "orphan",
+            "admin": "yselkowitz",
             "epel": "robert",
-            "fedora": "orphan"
+            "fedora": "yselkowitz"
         },
         "bareftp": {
             "admin": "orphan",
@@ -36242,9 +36247,9 @@
             "fedora": "petersen"
         },
         "ghc-IntervalMap": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "petersen",
+            "epel": "petersen",
+            "fedora": "petersen"
         },
         "ghc-JuicyPixels": {
             "admin": "petersen",
@@ -36887,9 +36892,9 @@
             "fedora": "petersen"
         },
         "ghc-config-schema": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "petersen",
+            "epel": "petersen",
+            "fedora": "petersen"
         },
         "ghc-config-value": {
             "admin": "petersen",
@@ -47972,9 +47977,9 @@
             "fedora": "orphan"
         },
         "golang-github-godbus-dbus": {
-            "admin": "orphan",
+            "admin": "gbcox",
             "epel": "orphan",
-            "fedora": "orphan"
+            "fedora": "gbcox"
         },
         "golang-github-gofiber-fiber-2": {
             "admin": "orphan",
@@ -60407,9 +60412,9 @@
             "fedora": "orphan"
         },
         "hevea": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "jjames",
+            "epel": "jjames",
+            "fedora": "jjames"
         },
         "hex-a-hop": {
             "admin": "orphan",
@@ -60682,6 +60687,11 @@
             "fedora": "@rocm-packagers-sig"
         },
         "hipfft7.2": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
+        },
+        "hipfile": {
             "admin": "trix",
             "epel": "trix",
             "fedora": "trix"
@@ -62352,9 +62362,9 @@
             "fedora": "pnemade"
         },
         "hyprcursor": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "hypre": {
             "admin": "loveshack",
@@ -62377,9 +62387,9 @@
             "fedora": "orphan"
         },
         "hyprland-protocols": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "hyprlang": {
             "admin": "bytehackr",
@@ -62407,14 +62417,14 @@
             "fedora": "orphan"
         },
         "hyprutils": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "hyprwayland-scanner": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "hystrix": {
             "admin": "orphan",
@@ -65443,13 +65453,13 @@
         },
         "java-latest-openjdk": {
             "admin": "pmikova",
-            "epel": "pmikova",
-            "fedora": "pmikova"
+            "epel": "jvanek",
+            "fedora": "jvanek"
         },
         "java-latest-openjdk-portable": {
             "admin": "pmikova",
-            "epel": "pmikova",
-            "fedora": "pmikova"
+            "epel": "jvanek",
+            "fedora": "jvanek"
         },
         "java-libpst": {
             "admin": "orphan",
@@ -74357,9 +74367,9 @@
             "fedora": "topazus"
         },
         "libdaemon": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "suve",
+            "epel": "suve",
+            "fedora": "suve"
         },
         "libdap": {
             "admin": "orion",
@@ -77122,9 +77132,9 @@
             "fedora": "orphan"
         },
         "libndp": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "suve",
+            "epel": "suve",
+            "fedora": "suve"
         },
         "libnemesi": {
             "admin": "orphan",
@@ -108998,7 +109008,7 @@
         },
         "perl-Cache-FastMmap": {
             "admin": "jplesnik",
-            "epel": "orphan",
+            "epel": "jplesnik",
             "fedora": "jplesnik"
         },
         "perl-Cache-LRU": {
@@ -109466,7 +109476,17 @@
             "epel": "rathann",
             "fedora": "rathann"
         },
+        "perl-Chemistry-FormulaPattern": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
         "perl-Chemistry-Isotope": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
+        "perl-Chemistry-MacroMol": {
             "admin": "rathann",
             "epel": "rathann",
             "fedora": "rathann"
@@ -134817,9 +134837,9 @@
             "fedora": "dcavalca"
         },
         "pwauth": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "robert",
+            "epel": "robert",
+            "fedora": "robert"
         },
         "pwgen": {
             "admin": "vascom",
@@ -137966,6 +137986,11 @@
             "epel": "jcline",
             "fedora": "jcline"
         },
+        "python-azure-mgmt-recoveryservicesbackup-passivestamp": {
+            "admin": "jcline",
+            "epel": "jcline",
+            "fedora": "jcline"
+        },
         "python-azure-mgmt-redhatopenshift": {
             "admin": "jcline",
             "epel": "jcline",
@@ -138117,9 +138142,9 @@
             "fedora": "orphan"
         },
         "python-azure-storage-blob": {
-            "admin": "orphan",
+            "admin": "pwouters",
             "epel": "supakeen",
-            "fedora": "orphan"
+            "fedora": "pwouters"
         },
         "python-azure-storage-common": {
             "admin": "jcline",
@@ -138892,9 +138917,9 @@
             "fedora": "pbrobinson"
         },
         "python-canonicaljson": {
-            "admin": "orphan",
+            "admin": "limb",
             "epel": "orphan",
-            "fedora": "orphan"
+            "fedora": "limb"
         },
         "python-capturer": {
             "admin": "cottsay",
@@ -139870,6 +139895,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-compressed-tensors": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
         },
         "python-compyte": {
             "admin": "orphan",
@@ -145092,9 +145122,9 @@
             "fedora": "limb"
         },
         "python-ijson": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "limb",
+            "epel": "limb",
+            "fedora": "limb"
         },
         "python-imagecodecs": {
             "admin": "orion",
@@ -145142,9 +145172,9 @@
             "fedora": "gsauthof"
         },
         "python-immutabledict": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "limb",
+            "epel": "limb",
+            "fedora": "limb"
         },
         "python-immutables": {
             "admin": "carlwgeorge",
@@ -146202,9 +146232,9 @@
             "fedora": "orphan"
         },
         "python-kerberos": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-keyczar": {
             "admin": "orphan",
@@ -147262,9 +147292,9 @@
             "fedora": "orphan"
         },
         "python-matrix-common": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "limb",
+            "epel": "limb",
+            "fedora": "limb"
         },
         "python-matrix-nio": {
             "admin": "orphan",
@@ -147712,9 +147742,9 @@
             "fedora": "raphgro"
         },
         "python-mockito": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-modargs": {
             "admin": "orphan",
@@ -154007,9 +154037,9 @@
             "fedora": "orphan"
         },
         "python-rpdb": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-rpds-py": {
             "admin": "mattia",
@@ -157737,9 +157767,9 @@
             "fedora": "qulogic"
         },
         "python-unix-ar": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "mikep",
+            "epel": "mikep",
+            "fedora": "mikep"
         },
         "python-unpaddedbase64": {
             "admin": "aekoroglu",
@@ -171792,7 +171822,7 @@
             "fedora": "@rust-sig"
         },
         "rust-average": {
-            "admin": "lecris",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -177047,7 +177077,7 @@
             "fedora": "@rust-sig"
         },
         "rust-float-ord": {
-            "admin": "orphan",
+            "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -177163,6 +177193,11 @@
         },
         "rust-foreign-types0.3": {
             "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-fork": {
+            "admin": "dmellado",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -190422,9 +190457,9 @@
             "fedora": "@rust-sig"
         },
         "rust-serde-big-array": {
-            "admin": "orphan",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
         },
         "rust-serde-big-array0.4": {
             "admin": "decathorpe",
@@ -199956,6 +199991,11 @@
             "epel": "neil",
             "fedora": "neil"
         },
+        "slurm26.11": {
+            "admin": "adrian",
+            "epel": "adrian",
+            "fedora": "adrian"
+        },
         "slurp": {
             "admin": "ngompa",
             "epel": "ngompa",
@@ -204652,9 +204692,9 @@
             "fedora": "orphan"
         },
         "tdlib": {
-            "admin": "alexfails",
-            "epel": "alexfails",
-            "fedora": "alexfails"
+            "admin": "renich",
+            "epel": "renich",
+            "fedora": "renich"
         },
         "tdom": {
             "admin": "topazus",
@@ -205582,9 +205622,9 @@
             "fedora": "lzaoral"
         },
         "tgbot-cpp": {
-            "admin": "alexfails",
-            "epel": "alexfails",
-            "fedora": "alexfails"
+            "admin": "renich",
+            "epel": "renich",
+            "fedora": "renich"
         },
         "tgif": {
             "admin": "mtasaka",
