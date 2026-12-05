@@ -20781,6 +20781,11 @@
             "epel": "buckaroogeek",
             "fedora": "buckaroogeek"
         },
+        "cri-o1.38": {
+            "admin": "buckaroogeek",
+            "epel": "buckaroogeek",
+            "fedora": "buckaroogeek"
+        },
         "cri-tools": {
             "admin": "orphan",
             "epel": "orphan",
@@ -20827,6 +20832,11 @@
             "fedora": "buckaroogeek"
         },
         "cri-tools1.37": {
+            "admin": "buckaroogeek",
+            "epel": "buckaroogeek",
+            "fedora": "buckaroogeek"
+        },
+        "cri-tools1.38": {
             "admin": "buckaroogeek",
             "epel": "buckaroogeek",
             "fedora": "buckaroogeek"
@@ -21607,9 +21617,9 @@
             "fedora": "orphan"
         },
         "cwm": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "cwrite": {
             "admin": "orphan",
@@ -26215,6 +26225,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "dvbcut": {
+            "admin": "rathann",
+            "epel": "@multimedia-sig",
+            "fedora": "@multimedia-sig"
         },
         "dvblast": {
             "admin": "kwizart",
@@ -72271,6 +72286,11 @@
             "epel": "buckaroogeek",
             "fedora": "buckaroogeek"
         },
+        "kubernetes1.38": {
+            "admin": "buckaroogeek",
+            "epel": "buckaroogeek",
+            "fedora": "buckaroogeek"
+        },
         "kubrick": {
             "admin": "than",
             "epel": "than",
@@ -114501,6 +114521,11 @@
             "epel": "ppisar",
             "fedora": "ppisar"
         },
+        "perl-Hash-SharedMem": {
+            "admin": "mspacek",
+            "epel": "mspacek",
+            "fedora": "mspacek"
+        },
         "perl-Hash-StoredIterator": {
             "admin": "pghmcfc",
             "epel": "pghmcfc",
@@ -119591,6 +119616,11 @@
             "epel": "mrunge",
             "fedora": "eseyman"
         },
+        "perl-Prometheus-Tiny": {
+            "admin": "mspacek",
+            "epel": "mspacek",
+            "fedora": "mspacek"
+        },
         "perl-Promise-XS": {
             "admin": "cmadams",
             "epel": "cmadams",
@@ -120955,6 +120985,11 @@
             "admin": "ppisar",
             "epel": "ppisar",
             "fedora": "ppisar"
+        },
+        "perl-TOML": {
+            "admin": "mspacek",
+            "epel": "mspacek",
+            "fedora": "mspacek"
         },
         "perl-TOML-Parser": {
             "admin": "yaneti",
@@ -135087,9 +135122,9 @@
             "fedora": "spot"
         },
         "pyee": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "pyelftools": {
             "admin": "rathann",
@@ -135467,9 +135502,9 @@
             "fedora": "dcantrell"
         },
         "pyplane": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "pypoker-eval": {
             "admin": "orphan",
@@ -154052,9 +154087,9 @@
             "fedora": "orphan"
         },
         "python-rpi-gpio2": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-rply": {
             "admin": "music",
@@ -157942,9 +157977,9 @@
             "fedora": "churchyard"
         },
         "python-utmp": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-uuid": {
             "admin": "orphan",
@@ -158972,9 +159007,9 @@
             "fedora": "orphan"
         },
         "python-xvfbwrapper": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "python-xword-dl": {
             "admin": "dcavalca",
@@ -168376,6 +168411,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rubygem-net-ftp": {
+            "admin": "mtasaka",
+            "epel": "orphan",
+            "fedora": "mtasaka"
+        },
         "rubygem-net-http-digest_auth": {
             "admin": "mtasaka",
             "epel": "mtasaka",
@@ -171846,6 +171886,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-aws-lc-sys": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-aws-nitro-enclaves-cose": {
             "admin": "pbrobinson",
             "epel": "pbrobinson",
@@ -171955,6 +172000,11 @@
             "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "orphan"
+        },
+        "rust-bamboo-core": {
+            "admin": "nguyenphi",
+            "epel": "nguyenphi",
+            "fedora": "nguyenphi"
         },
         "rust-bankstown-lv2": {
             "admin": "dcavalca",
@@ -185916,6 +185966,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-pcsc": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-pcsc-sys": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -189986,6 +190041,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-scallion": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-scan_fmt": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -192252,6 +192312,11 @@
             "fedora": "@rust-sig"
         },
         "rust-sysinfo0.33": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-sysinfo0.39": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -199540,6 +199605,11 @@
             "admin": "jskarvad",
             "epel": "jskarvad",
             "fedora": "jskarvad"
+        },
+        "simple-dftd3": {
+            "admin": "growl",
+            "epel": "growl",
+            "fedora": "growl"
         },
         "simple-jndi": {
             "admin": "orphan",
@@ -207542,9 +207612,9 @@
             "fedora": "orphan"
         },
         "trunk": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "trurl": {
             "admin": "xfgusta",
@@ -209917,6 +209987,11 @@
             "fedora": "martinkg"
         },
         "vdr-live": {
+            "admin": "martinkg",
+            "epel": "martinkg",
+            "fedora": "martinkg"
+        },
+        "vdr-mpv": {
             "admin": "martinkg",
             "epel": "martinkg",
             "fedora": "martinkg"

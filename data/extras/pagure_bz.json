@@ -16108,6 +16108,9 @@
             "buckaroogeek",
             "copperi"
         ],
+        "cri-o1.38": [
+            "buckaroogeek"
+        ],
         "cri-tools": [
             "@go-sig",
             "buckaroogeek",
@@ -16153,6 +16156,9 @@
             "@go-sig",
             "buckaroogeek",
             "copperi"
+        ],
+        "cri-tools1.38": [
+            "buckaroogeek"
         ],
         "cricscore-applet": [
             "orphan",
@@ -16734,7 +16740,7 @@
             "orphan"
         ],
         "cwm": [
-            "orphan"
+            "filiperosset"
         ],
         "cwrite": [
             "mtasaka",
@@ -20168,6 +20174,11 @@
         "dvb-apps": [
             "orphan",
             "pbrobinson"
+        ],
+        "dvbcut": [
+            "@multimedia-sig",
+            "dtimms",
+            "rathann"
         ],
         "dvblast": [
             "kwizart"
@@ -55100,6 +55111,9 @@
             "buckaroogeek",
             "copperi"
         ],
+        "kubernetes1.38": [
+            "buckaroogeek"
+        ],
         "kubrick": [
             "@kde-sig",
             "than"
@@ -87119,6 +87133,9 @@
             "@perl-maint-sig",
             "ppisar"
         ],
+        "perl-Hash-SharedMem": [
+            "mspacek"
+        ],
         "perl-Hash-StoredIterator": [
             "perl-sig",
             "pghmcfc"
@@ -91493,6 +91510,9 @@
             "mrunge",
             "perl-sig"
         ],
+        "perl-Prometheus-Tiny": [
+            "mspacek"
+        ],
         "perl-Promise-XS": [
             "cmadams"
         ],
@@ -92666,6 +92686,9 @@
         "perl-TAP-SimpleOutput": [
             "perl-sig",
             "ppisar"
+        ],
+        "perl-TOML": [
+            "mspacek"
         ],
         "perl-TOML-Parser": [
             "yaneti"
@@ -102989,7 +103012,7 @@
             "spot"
         ],
         "pyee": [
-            "orphan"
+            "filiperosset"
         ],
         "pyelftools": [
             "@epel-packagers-sig",
@@ -103268,7 +103291,7 @@
             "dcantrell"
         ],
         "pyplane": [
-            "orphan"
+            "filiperosset"
         ],
         "pypoker-eval": [
             "orphan"
@@ -117321,7 +117344,7 @@
             "orphan"
         ],
         "python-rpi-gpio2": [
-            "orphan"
+            "filiperosset"
         ],
         "python-rply": [
             "@neuro-sig",
@@ -120298,7 +120321,7 @@
             "churchyard"
         ],
         "python-utmp": [
-            "orphan",
+            "filiperosset",
             "tuju"
         ],
         "python-uuid": [
@@ -121076,8 +121099,8 @@
             "tflink"
         ],
         "python-xvfbwrapper": [
-            "mrunge",
-            "orphan"
+            "filiperosset",
+            "mrunge"
         ],
         "python-xword-dl": [
             "dcavalca",
@@ -122189,6 +122212,7 @@
         ],
         "python3.13-flit-core": [
             "@python-packagers-sig",
+            "churchyard",
             "ksurma"
         ],
         "python3.13-packaging": [
@@ -122197,10 +122221,12 @@
         ],
         "python3.13-pip": [
             "@python-packagers-sig",
+            "churchyard",
             "ksurma"
         ],
         "python3.13-setuptools": [
             "@python-packagers-sig",
+            "churchyard",
             "ksurma"
         ],
         "python3.14": [
@@ -127969,6 +127995,10 @@
         "rubygem-net-dns": [
             "orphan"
         ],
+        "rubygem-net-ftp": [
+            "@ruby-packagers-sig",
+            "mtasaka"
+        ],
         "rubygem-net-http-digest_auth": [
             "mtasaka"
         ],
@@ -130589,6 +130619,9 @@
         "rust-awc": [
             "orphan"
         ],
+        "rust-aws-lc-sys": [
+            "decathorpe"
+        ],
         "rust-aws-nitro-enclaves-cose": [
             "@rust-sig",
             "pbrobinson"
@@ -130676,6 +130709,9 @@
         ],
         "rust-backtrace-sys": [
             "orphan"
+        ],
+        "rust-bamboo-core": [
+            "nguyenphi"
         ],
         "rust-bankstown-lv2": [
             "@asahi-sig",
@@ -141216,6 +141252,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-pcsc": [
+            "decathorpe"
+        ],
         "rust-pcsc-sys": [
             "@rust-sig",
             "decathorpe"
@@ -144281,6 +144320,9 @@
         "rust-sass-sys": [
             "orphan"
         ],
+        "rust-scallion": [
+            "decathorpe"
+        ],
         "rust-scan_fmt": [
             "@rust-sig",
             "decathorpe"
@@ -146030,6 +146072,9 @@
         ],
         "rust-sysinfo0.33": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-sysinfo0.39": [
             "decathorpe"
         ],
         "rust-syslog": [
@@ -151569,6 +151614,9 @@
         "simple-ccsm": [
             "jskarvad",
             "raveit65"
+        ],
+        "simple-dftd3": [
+            "growl"
         ],
         "simple-jndi": [
             "java-sig",
@@ -157478,7 +157526,7 @@
         ],
         "trunk": [
             "@rust-sig",
-            "orphan"
+            "filiperosset"
         ],
         "trurl": [
             "xfgusta"
@@ -159214,6 +159262,9 @@
             "martinkg"
         ],
         "vdr-live": [
+            "martinkg"
+        ],
+        "vdr-mpv": [
             "martinkg"
         ],
         "vdr-osd2web": [
