@@ -6870,6 +6870,10 @@
         "ansible-collection-community-general": [
             "gotmax23"
         ],
+        "ansible-collection-community-hashi_vault": [
+            "ahaupt",
+            "terjeros"
+        ],
         "ansible-collection-community-internal_test_tools": [
             "gotmax23",
             "salimma"
@@ -113577,6 +113581,9 @@
         "rust-awc": [
             "orphan"
         ],
+        "rust-aws-lc-rs": [
+            "decathorpe"
+        ],
         "rust-aws-lc-sys": [
             "decathorpe"
         ],
@@ -134917,7 +134924,7 @@
             "orphan"
         ],
         "tinyobjloader": [
-            "orphan"
+            "smani"
         ],
         "tinyows": [
             "neil"
@@ -137110,7 +137117,7 @@
             "steve"
         ],
         "uutils-coreutils": [
-            "orphan"
+            "decathorpe"
         ],
         "uv": [
             "music",

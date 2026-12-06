@@ -10651,6 +10651,11 @@
             "epel": "gotmax23",
             "fedora": "gotmax23"
         },
+        "ansible-collection-community-hashi_vault": {
+            "admin": "ahaupt",
+            "epel": "ahaupt",
+            "fedora": "ahaupt"
+        },
         "ansible-collection-community-internal_test_tools": {
             "admin": "gotmax23",
             "epel": "gotmax23",
@@ -171886,6 +171891,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-aws-lc-rs": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-aws-lc-sys": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -206217,9 +206227,9 @@
             "fedora": "orphan"
         },
         "tinyobjloader": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "smani",
+            "epel": "smani",
+            "fedora": "smani"
         },
         "tinyows": {
             "admin": "neil",
@@ -209547,9 +209557,9 @@
             "fedora": "jonathanspw"
         },
         "uutils-coreutils": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "uv": {
             "admin": "music",

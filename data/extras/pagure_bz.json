@@ -8292,6 +8292,10 @@
             "gotmax23",
             "salimma"
         ],
+        "ansible-collection-community-hashi_vault": [
+            "ahaupt",
+            "terjeros"
+        ],
         "ansible-collection-community-internal_test_tools": [
             "ahaupt",
             "gotmax23",
@@ -130619,7 +130623,11 @@
         "rust-awc": [
             "orphan"
         ],
+        "rust-aws-lc-rs": [
+            "decathorpe"
+        ],
         "rust-aws-lc-sys": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-aws-nitro-enclaves-cose": [
@@ -130711,6 +130719,7 @@
             "orphan"
         ],
         "rust-bamboo-core": [
+            "@rust-sig",
             "nguyenphi"
         ],
         "rust-bankstown-lv2": [
@@ -141253,6 +141262,7 @@
             "decathorpe"
         ],
         "rust-pcsc": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-pcsc-sys": [
@@ -144321,6 +144331,7 @@
             "orphan"
         ],
         "rust-scallion": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-scan_fmt": [
@@ -146075,6 +146086,7 @@
             "decathorpe"
         ],
         "rust-sysinfo0.39": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-syslog": [
@@ -156503,7 +156515,7 @@
             "orphan"
         ],
         "tinyobjloader": [
-            "orphan"
+            "smani"
         ],
         "tinyows": [
             "neil"
@@ -158923,7 +158935,7 @@
         ],
         "uutils-coreutils": [
             "@rust-sig",
-            "orphan"
+            "decathorpe"
         ],
         "uv": [
             "@python-packagers-sig",
