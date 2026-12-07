@@ -21136,6 +21136,11 @@
             "epel": "farchord",
             "fedora": "farchord"
         },
+        "crystal-habitat": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
+        },
         "crystal-lang": {
             "admin": "renich",
             "epel": "@crystal-sig",
@@ -71197,9 +71202,9 @@
             "fedora": "yselkowitz"
         },
         "kmime": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "kmines": {
             "admin": "than",
@@ -151026,6 +151031,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "python-pybase64": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
+        },
         "python-pybbi": {
             "admin": "orphan",
             "epel": "orphan",
@@ -158007,9 +158017,9 @@
             "fedora": "carlwgeorge"
         },
         "python-uvloop": {
-            "admin": "orphan",
+            "admin": "trix",
             "epel": "romaingeissler1a",
-            "fedora": "orphan"
+            "fedora": "trix"
         },
         "python-vagrantpy": {
             "admin": "orphan",
@@ -173191,6 +173201,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-card-backend-pcsc": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-cargo": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -174120,6 +174135,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-confy0.4": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-conhash": {
             "admin": "orphan",
@@ -180627,7 +180647,7 @@
             "fedora": "@rust-sig"
         },
         "rust-hyper-rustls0.24": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -182221,6 +182241,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-lcov2cobertura": {
+            "admin": "dcavalca",
+            "epel": "dcavalca",
+            "fedora": "dcavalca"
+        },
         "rust-lddtree": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -182905,6 +182930,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-libyaml-rs": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-libz-ng-sys": {
             "admin": "music",
@@ -185171,6 +185201,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-openpgp-card": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-openpgp-cert-d": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -185822,7 +185857,7 @@
             "fedora": "orphan"
         },
         "rust-pasetors": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -186147,6 +186182,11 @@
             "fedora": "@rust-sig"
         },
         "rust-pest_meta": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-pest_stack_guard": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -187987,9 +188027,9 @@
             "fedora": "orphan"
         },
         "rust-qrcode": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "phoebeharris",
+            "epel": "phoebeharris",
+            "fedora": "phoebeharris"
         },
         "rust-qrcode-generator": {
             "admin": "rathann",
@@ -189047,7 +189087,7 @@
             "fedora": "orphan"
         },
         "rust-reqwest0.11": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -189817,7 +189857,7 @@
             "fedora": "@rust-sig"
         },
         "rust-rustls-native-certs0.6": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -189857,22 +189897,22 @@
             "fedora": "@rust-sig"
         },
         "rust-rustls-webpki0.101": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
         "rust-rustls-webpki0.102": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
         "rust-rustls0.21": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
         "rust-rustls0.22": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -191325,6 +191365,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-sm3_0.4": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-smallbitvec": {
             "admin": "alebastr",
@@ -193172,7 +193217,7 @@
             "fedora": "@rust-sig"
         },
         "rust-tokio-rustls0.24": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -195496,6 +195541,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-uutils_term_grid0.7": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-uzers": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -196182,7 +196232,7 @@
             "fedora": "@rust-sig"
         },
         "rust-webpki-roots0.25": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -196277,9 +196327,9 @@
             "fedora": "@rust-sig"
         },
         "rust-wildmatch": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "phoebeharris",
+            "epel": "phoebeharris",
+            "fedora": "phoebeharris"
         },
         "rust-winit": {
             "admin": "alebastr",

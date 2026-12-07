@@ -7757,7 +7757,6 @@
             "xavierb"
         ],
         "aldabra-theme-gnome": [
-            "melmorabity",
             "orphan"
         ],
         "aldo": [
@@ -16394,6 +16393,10 @@
             "@kde-sig",
             "farchord"
         ],
+        "crystal-habitat": [
+            "@crystal-sig",
+            "renich"
+        ],
         "crystal-lang": [
             "@crystal-sig",
             "renich"
@@ -21952,7 +21955,6 @@
             "xhorak"
         ],
         "epiphany-extensions": [
-            "melmorabity",
             "orphan"
         ],
         "epix": [
@@ -32726,7 +32728,6 @@
         "gnome-shell-extensions": [
             "@gnome-sig",
             "fmuellner",
-            "melmorabity",
             "rishi",
             "salimma"
         ],
@@ -32949,7 +32950,6 @@
             "orphan"
         ],
         "gnome-xcf-thumbnailer": [
-            "melmorabity",
             "orphan"
         ],
         "gnome-yum": [
@@ -43715,7 +43715,6 @@
         ],
         "google-lato-fonts": [
             "fonts-sig",
-            "melmorabity",
             "orphan"
         ],
         "google-noto-cjk-fonts": [
@@ -44919,7 +44918,6 @@
             "orphan"
         ],
         "gtk-unico-engine": [
-            "melmorabity",
             "orphan"
         ],
         "gtk-v4l": [
@@ -54223,7 +54221,7 @@
         ],
         "kmime": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "kmines": [
             "@kde-sig",
@@ -55116,7 +55114,9 @@
             "copperi"
         ],
         "kubernetes1.38": [
-            "buckaroogeek"
+            "@go-sig",
+            "buckaroogeek",
+            "copperi"
         ],
         "kubrick": [
             "@kde-sig",
@@ -68278,7 +68278,6 @@
             "orphan"
         ],
         "monochrome-icon-theme": [
-            "melmorabity",
             "orphan"
         ],
         "monocypher": [
@@ -100988,7 +100987,6 @@
         ],
         "platform": [
             "kni",
-            "melmorabity",
             "ngompa"
         ],
         "platform-python": [
@@ -102069,7 +102067,6 @@
             "orphan"
         ],
         "preload": [
-            "melmorabity",
             "orphan"
         ],
         "prelockd": [
@@ -103927,8 +103924,7 @@
         ],
         "python-adal": [
             "@python-packagers-sig",
-            "jcline",
-            "melmorabity"
+            "jcline"
         ],
         "python-adb": [
             "orphan"
@@ -110777,7 +110773,6 @@
             "ellert"
         ],
         "python-iso-639": [
-            "melmorabity",
             "orphan"
         ],
         "python-iso3166": [
@@ -112678,8 +112673,7 @@
         ],
         "python-msrest": [
             "@python-packagers-sig",
-            "jcline",
-            "melmorabity"
+            "jcline"
         ],
         "python-msrestazure": [
             "@python-packagers-sig",
@@ -115000,6 +114994,9 @@
         ],
         "python-pybalboa": [
             "orphan"
+        ],
+        "python-pybase64": [
+            "trix"
         ],
         "python-pybbi": [
             "@neuro-sig",
@@ -120346,10 +120343,10 @@
         ],
         "python-uvloop": [
             "ignatenkobrain",
-            "orphan",
             "pwouters",
             "romaingeissler1a",
-            "rominf"
+            "rominf",
+            "trix"
         ],
         "python-vagrantpy": [
             "orphan"
@@ -130624,9 +130621,11 @@
             "orphan"
         ],
         "rust-aws-lc-rs": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-aws-lc-sys": [
+            "@go-sig",
             "@rust-sig",
             "decathorpe"
         ],
@@ -131624,6 +131623,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-card-backend-pcsc": [
+            "decathorpe"
+        ],
         "rust-cargo": [
             "@rust-sig",
             "decathorpe"
@@ -132343,6 +132345,9 @@
         ],
         "rust-confy": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-confy0.4": [
             "decathorpe"
         ],
         "rust-conhash": [
@@ -137177,7 +137182,7 @@
         ],
         "rust-hyper-rustls0.24": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-hyper-rustls0.25": [
             "@rust-sig",
@@ -138410,6 +138415,10 @@
             "@rust-sig",
             "dcavalca"
         ],
+        "rust-lcov2cobertura": [
+            "@rust-sig",
+            "dcavalca"
+        ],
         "rust-lddtree": [
             "@rust-sig",
             "decathorpe"
@@ -138928,6 +138937,9 @@
         ],
         "rust-libxml0.2": [
             "orphan"
+        ],
+        "rust-libyaml-rs": [
+            "larvitz"
         ],
         "rust-libz-ng-sys": [
             "@rust-sig",
@@ -140670,6 +140682,9 @@
         "rust-opener0.5": [
             "orphan"
         ],
+        "rust-openpgp-card": [
+            "decathorpe"
+        ],
         "rust-openpgp-cert-d": [
             "@rust-sig",
             "decathorpe"
@@ -141145,7 +141160,7 @@
         ],
         "rust-pasetors": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-passwd": [
             "orphan"
@@ -141391,6 +141406,9 @@
         ],
         "rust-pest_meta": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-pest_stack_guard": [
             "decathorpe"
         ],
         "rust-petgraph": [
@@ -142771,7 +142789,7 @@
             "orphan"
         ],
         "rust-qrcode": [
-            "orphan"
+            "phoebeharris"
         ],
         "rust-qrcode-generator": [
             "@rust-sig",
@@ -143573,7 +143591,7 @@
         ],
         "rust-reqwest0.11": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-reqwest0.12": [
             "@rust-sig",
@@ -144149,7 +144167,7 @@
         ],
         "rust-rustls-native-certs0.6": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rustls-native-certs0.7": [
             "@rust-sig",
@@ -144181,19 +144199,19 @@
         ],
         "rust-rustls-webpki0.101": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rustls-webpki0.102": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rustls0.21": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rustls0.22": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rustsec": [
             "@rust-sig",
@@ -145331,6 +145349,9 @@
         "rust-sm3": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-sm3_0.4": [
+            "decathorpe"
         ],
         "rust-smallbitvec": [
             "@rust-sig",
@@ -146728,7 +146749,7 @@
         ],
         "rust-tokio-rustls0.24": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-tokio-rustls0.25": [
             "@rust-sig",
@@ -148529,6 +148550,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-uutils_term_grid0.7": [
+            "decathorpe"
+        ],
         "rust-uzers": [
             "@rust-sig",
             "decathorpe"
@@ -149038,7 +149062,7 @@
         ],
         "rust-webpki-roots0.25": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-webpki-roots0.26": [
             "@rust-sig",
@@ -149103,7 +149127,7 @@
             "decathorpe"
         ],
         "rust-wildmatch": [
-            "orphan"
+            "phoebeharris"
         ],
         "rust-winit": [
             "@rust-sig",
@@ -152411,7 +152435,6 @@
         ],
         "sonatype-oss-parent": [
             "java-sig",
-            "melmorabity",
             "orphan"
         ],
         "sonatype-plugins-parent": [
