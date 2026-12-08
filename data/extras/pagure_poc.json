@@ -73917,9 +73917,9 @@
             "fedora": "orphan"
         },
         "libbinio": {
-            "admin": "orphan",
+            "admin": "robert",
             "epel": "robert",
-            "fedora": "orphan"
+            "fedora": "robert"
         },
         "libblkio": {
             "admin": "rjones",
@@ -77655,6 +77655,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "libopentims": {
+            "admin": "sagitter",
+            "epel": "sagitter",
+            "fedora": "sagitter"
         },
         "liboping": {
             "admin": "mrc0mmand",
@@ -156971,6 +156976,11 @@
             "epel": "trix",
             "fedora": "trix"
         },
+        "python-torchcodec": {
+            "admin": "pbrobinson",
+            "epel": "pbrobinson",
+            "fedora": "pbrobinson"
+        },
         "python-torchdata": {
             "admin": "trix",
             "epel": "trix",
@@ -161387,6 +161397,11 @@
             "fedora": "aekoroglu"
         },
         "qcom-time-services": {
+            "admin": "aekoroglu",
+            "epel": "aekoroglu",
+            "fedora": "aekoroglu"
+        },
+        "qcom-urm": {
             "admin": "aekoroglu",
             "epel": "aekoroglu",
             "fedora": "aekoroglu"
@@ -174138,8 +174153,8 @@
         },
         "rust-confy0.4": {
             "admin": "decathorpe",
-            "epel": "decathorpe",
-            "fedora": "decathorpe"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-conhash": {
             "admin": "orphan",
@@ -191368,8 +191383,8 @@
         },
         "rust-sm3_0.4": {
             "admin": "decathorpe",
-            "epel": "decathorpe",
-            "fedora": "decathorpe"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-smallbitvec": {
             "admin": "alebastr",
@@ -195543,8 +195558,8 @@
         },
         "rust-uutils_term_grid0.7": {
             "admin": "decathorpe",
-            "epel": "decathorpe",
-            "fedora": "decathorpe"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-uzers": {
             "admin": "decathorpe",

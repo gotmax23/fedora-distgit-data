@@ -15606,6 +15606,7 @@
             "honzaf"
         ],
         "corosync-epel": [
+            "aring",
             "dcavalca",
             "fabbione",
             "honzaf",
@@ -24650,7 +24651,6 @@
             "orphan"
         ],
         "flent": [
-            "adrian",
             "tohojo"
         ],
         "flex": [
@@ -36574,7 +36574,6 @@
         ],
         "golang-github-goccy-yaml": [
             "@go-sig",
-            "adrian",
             "gotmax23",
             "jrische"
         ],
@@ -48711,6 +48710,7 @@
             "robert"
         ],
         "ipvsadm": [
+            "aring",
             "fabbione",
             "honzaf",
             "oalbrigt",
@@ -54752,6 +54752,7 @@
             "fabbione"
         ],
         "kronosnet-epel": [
+            "aring",
             "dcavalca",
             "fabbione",
             "honzaf"
@@ -56448,7 +56449,6 @@
         ],
         "libbinio": [
             "cra",
-            "orphan",
             "robert",
             "snirkel"
         ],
@@ -59352,6 +59352,9 @@
         "libopensync-plugin-vformat": [
             "orphan"
         ],
+        "libopentims": [
+            "sagitter"
+        ],
         "liboping": [
             "mrc0mmand"
         ],
@@ -59690,6 +59693,7 @@
             "chrissie"
         ],
         "libqb-epel": [
+            "aring",
             "dcavalca",
             "fabbione",
             "honzaf",
@@ -102314,7 +102318,6 @@
             "robert"
         ],
         "protobuf": [
-            "adrian",
             "ignatenkobrain",
             "jonathanspw",
             "mizdebsk",
@@ -119526,6 +119529,9 @@
             "@rocm-packagers-sig",
             "trix"
         ],
+        "python-torchcodec": [
+            "pbrobinson"
+        ],
         "python-torchdata": [
             "trix"
         ],
@@ -122773,6 +122779,10 @@
             "jwrdegoede"
         ],
         "qcom-time-services": [
+            "aekoroglu",
+            "jwrdegoede"
+        ],
+        "qcom-urm": [
             "aekoroglu",
             "jwrdegoede"
         ],
@@ -131624,6 +131634,7 @@
             "decathorpe"
         ],
         "rust-card-backend-pcsc": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-cargo": [
@@ -132348,6 +132359,7 @@
             "decathorpe"
         ],
         "rust-confy0.4": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-conhash": [
@@ -138939,6 +138951,7 @@
             "orphan"
         ],
         "rust-libyaml-rs": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-libz-ng-sys": [
@@ -140683,6 +140696,7 @@
             "orphan"
         ],
         "rust-openpgp-card": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-openpgp-cert-d": [
@@ -141409,6 +141423,7 @@
             "decathorpe"
         ],
         "rust-pest_stack_guard": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-petgraph": [
@@ -142789,6 +142804,7 @@
             "orphan"
         ],
         "rust-qrcode": [
+            "@rust-sig",
             "phoebeharris"
         ],
         "rust-qrcode-generator": [
@@ -145351,6 +145367,7 @@
             "salimma"
         ],
         "rust-sm3_0.4": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-smallbitvec": [
@@ -148551,6 +148568,7 @@
             "decathorpe"
         ],
         "rust-uutils_term_grid0.7": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-uzers": [
@@ -149127,6 +149145,7 @@
             "decathorpe"
         ],
         "rust-wildmatch": [
+            "@rust-sig",
             "phoebeharris"
         ],
         "rust-winit": [
@@ -151287,7 +151306,8 @@
         ],
         "shim": [
             "javierm",
-            "lsandova"
+            "lsandova",
+            "siosm"
         ],
         "shim-signed": [
             "orphan"
@@ -151302,7 +151322,8 @@
         ],
         "shim-unsigned-x64": [
             "javierm",
-            "pjones"
+            "pjones",
+            "siosm"
         ],
         "shinken": [
             "orphan"
@@ -154930,6 +154951,7 @@
             "zbyszek"
         ],
         "systemd-boot": [
+            "siosm",
             "zbyszek"
         ],
         "systemd-bootchart": [
@@ -164345,6 +164367,7 @@
             "bcotton"
         ],
         "z3": [
+            "androniychuk",
             "jjames",
             "tdawson"
         ],
