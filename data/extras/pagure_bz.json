@@ -19164,7 +19164,13 @@
         "dqlite": [
             "orphan"
         ],
+        "dr_flac": [
+            "music"
+        ],
         "dr_libs": [
+            "music"
+        ],
+        "dr_mp3": [
             "music"
         ],
         "dr_wav": [
@@ -31647,7 +31653,7 @@
             "orion"
         ],
         "glsl-analyzer": [
-            "mkoncek"
+            "orphan"
         ],
         "glsl-language-server": [
             "orphan"
@@ -108102,6 +108108,9 @@
         "python-dominate": [
             "orphan"
         ],
+        "python-donfig": [
+            "qulogic"
+        ],
         "python-dopy": [
             "orphan"
         ],
@@ -128025,6 +128034,10 @@
         "rubygem-net-ping": [
             "orphan"
         ],
+        "rubygem-net-pop": [
+            "@ruby-packagers-sig",
+            "mtasaka"
+        ],
         "rubygem-net-scp": [
             "@ruby-packagers-sig",
             "maxamillion",
@@ -134004,7 +134017,7 @@
         ],
         "rust-enum-as-inner": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-enum-as-inner0.3": [
             "orphan"

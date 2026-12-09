@@ -24756,7 +24756,17 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "dr_flac": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "dr_libs": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "dr_mp3": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -41402,9 +41412,9 @@
             "fedora": "konradm"
         },
         "glsl-analyzer": {
-            "admin": "mkoncek",
-            "epel": "mkoncek",
-            "fedora": "mkoncek"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "glsl-language-server": {
             "admin": "orphan",
@@ -141926,6 +141936,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "python-donfig": {
+            "admin": "qulogic",
+            "epel": "qulogic",
+            "fedora": "qulogic"
+        },
         "python-dopy": {
             "admin": "orphan",
             "epel": "orphan",
@@ -168471,6 +168486,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rubygem-net-pop": {
+            "admin": "mtasaka",
+            "epel": "orphan",
+            "fedora": "mtasaka"
+        },
         "rubygem-net-scp": {
             "admin": "vondruch",
             "epel": "tdawson",
@@ -176332,7 +176352,7 @@
             "fedora": "pbrobinson"
         },
         "rust-enum-as-inner": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
