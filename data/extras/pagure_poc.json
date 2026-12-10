@@ -28007,9 +28007,9 @@
             "fedora": "orphan"
         },
         "elpa": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "growl",
+            "epel": "growl",
+            "fedora": "growl"
         },
         "elph": {
             "admin": "orphan",
@@ -63861,6 +63861,11 @@
             "epel": "frantisekz",
             "fedora": "frantisekz"
         },
+        "intel-pti-gpu": {
+            "admin": "androniychuk",
+            "epel": "androniychuk",
+            "fedora": "androniychuk"
+        },
         "intel-qpl": {
             "admin": "aekoroglu",
             "epel": "aekoroglu",
@@ -72441,6 +72446,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "kwi": {
+            "admin": "ngompa",
+            "epel": "ngompa",
+            "fedora": "ngompa"
+        },
         "kwin": {
             "admin": "farchord",
             "epel": "farchord",
@@ -75360,6 +75370,11 @@
             "admin": "mtasaka",
             "epel": "mtasaka",
             "fedora": "mtasaka"
+        },
+        "libghostty-vt": {
+            "admin": "ngompa",
+            "epel": "ngompa",
+            "fedora": "ngompa"
         },
         "libgii": {
             "admin": "orphan",
@@ -81567,9 +81582,9 @@
             "fedora": "cra"
         },
         "lterm": {
-            "admin": "filiperosset",
-            "epel": "filiperosset",
-            "fedora": "filiperosset"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "ltl2ba": {
             "admin": "orphan",
@@ -85037,9 +85052,9 @@
             "fedora": "orphan"
         },
         "memstrack": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "prudo",
+            "epel": "prudo",
+            "fedora": "prudo"
         },
         "memtailor": {
             "admin": "jjames",
@@ -101410,6 +101425,11 @@
             "admin": "lihis",
             "epel": "lihis",
             "fedora": "lihis"
+        },
+        "numen": {
+            "admin": "wojnilowicz",
+            "epel": "wojnilowicz",
+            "fedora": "wojnilowicz"
         },
         "numix-gtk-theme": {
             "admin": "orphan",
@@ -143986,6 +144006,11 @@
             "epel": "topazus",
             "fedora": "topazus"
         },
+        "python-git-remote-s3": {
+            "admin": "kraxel",
+            "epel": "kraxel",
+            "fedora": "kraxel"
+        },
         "python-git-revise": {
             "admin": "imcinerney",
             "epel": "imcinerney",
@@ -163731,6 +163756,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rebuilderd": {
+            "admin": "jelly",
+            "epel": "jelly",
+            "fedora": "jelly"
+        },
         "rec-applet": {
             "admin": "orphan",
             "epel": "orphan",
@@ -172768,8 +172798,8 @@
         },
         "rust-buffered-reader": {
             "admin": "decathorpe",
-            "epel": "@rust-sig",
-            "fedora": "@rust-sig"
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-bufsize": {
             "admin": "orphan",
@@ -190371,6 +190401,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-secret-service5": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-seize": {
             "admin": "music",
             "epel": "music",
@@ -190525,6 +190560,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-sequoia-keystore-openpgp-card": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-sequoia-keystore-server": {
             "admin": "decathorpe",
@@ -191111,6 +191151,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-sigchld": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-signal": {
             "admin": "orphan",
             "epel": "orphan",
@@ -191695,6 +191740,11 @@
             "admin": "dcavalca",
             "epel": "dcavalca",
             "fedora": "dcavalca"
+        },
+        "rust-sq-cryptoki": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
         },
         "rust-sql-builder": {
             "admin": "lecris",
@@ -199165,6 +199215,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "shfmt": {
+            "admin": "ihuguet",
+            "epel": "ihuguet",
+            "fedora": "ihuguet"
         },
         "shhgit": {
             "admin": "orphan",
@@ -210032,6 +210087,11 @@
             "fedora": "kwizart"
         },
         "vdr": {
+            "admin": "martinkg",
+            "epel": "martinkg",
+            "fedora": "martinkg"
+        },
+        "vdr-channellogos": {
             "admin": "martinkg",
             "epel": "martinkg",
             "fedora": "martinkg"

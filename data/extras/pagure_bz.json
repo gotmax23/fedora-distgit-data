@@ -21444,7 +21444,7 @@
             "orphan"
         ],
         "elpa": [
-            "orphan"
+            "growl"
         ],
         "elph": [
             "c4chris",
@@ -48461,6 +48461,9 @@
             "frantisekz",
             "ghishadow"
         ],
+        "intel-pti-gpu": [
+            "androniychuk"
+        ],
         "intel-qpl": [
             "aekoroglu",
             "vladis"
@@ -55226,6 +55229,10 @@
             "orphan",
             "than"
         ],
+        "kwi": [
+            "@kde-sig",
+            "ngompa"
+        ],
         "kwin": [
             "@kde-sig",
             "farchord",
@@ -57580,6 +57587,10 @@
         ],
         "libghemical": [
             "mtasaka"
+        ],
+        "libghostty-vt": [
+            "@kde-sig",
+            "ngompa"
         ],
         "libgii": [
             "kwizart",
@@ -62459,7 +62470,7 @@
             "pwouters"
         ],
         "lterm": [
-            "filiperosset"
+            "orphan"
         ],
         "ltl2ba": [
             "orphan"
@@ -65105,7 +65116,7 @@
         ],
         "memstrack": [
             "lichliu",
-            "orphan"
+            "prudo"
         ],
         "memtailor": [
             "jjames"
@@ -76483,6 +76494,9 @@
         ],
         "numberstation": [
             "lihis"
+        ],
+        "numen": [
+            "wojnilowicz"
         ],
         "numix-gtk-theme": [
             "orphan"
@@ -107106,6 +107120,7 @@
         ],
         "python-dasbus": [
             "jkonecny",
+            "kkoukiou",
             "m4rtink"
         ],
         "python-dask": [
@@ -109620,6 +109635,9 @@
             "@python-packagers-sig",
             "topazus",
             "vanessakris"
+        ],
+        "python-git-remote-s3": [
+            "kraxel"
         ],
         "python-git-revise": [
             "imcinerney"
@@ -124554,6 +124572,9 @@
         ],
         "rebloom": [
             "orphan"
+        ],
+        "rebuilderd": [
+            "jelly"
         ],
         "rec-applet": [
             "orphan"
@@ -144576,6 +144597,10 @@
             "@rust-sig",
             "music"
         ],
+        "rust-secret-service5": [
+            "@rust-sig",
+            "music"
+        ],
         "rust-seize": [
             "@rust-sig",
             "music"
@@ -144692,6 +144717,10 @@
             "decathorpe"
         ],
         "rust-sequoia-keystore-gpg-agent": [
+            "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-sequoia-keystore-openpgp-card": [
             "@rust-sig",
             "decathorpe"
         ],
@@ -145155,6 +145184,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-sigchld": [
+            "@rust-sig",
+            "music"
+        ],
         "rust-signal": [
             "orphan"
         ],
@@ -145603,6 +145636,10 @@
         "rust-spytools": [
             "@rust-sig",
             "dcavalca"
+        ],
+        "rust-sq-cryptoki": [
+            "@rust-sig",
+            "decathorpe"
         ],
         "rust-sql-builder": [
             "@rust-sig",
@@ -151296,6 +151333,10 @@
         ],
         "shflags": [
             "orphan"
+        ],
+        "shfmt": [
+            "@go-sig",
+            "ihuguet"
         ],
         "shhgit": [
             "@go-sig",
@@ -159299,6 +159340,9 @@
             "dnehring",
             "martinkg",
             "vpv"
+        ],
+        "vdr-channellogos": [
+            "martinkg"
         ],
         "vdr-dvbhddevice": [
             "martinkg"
