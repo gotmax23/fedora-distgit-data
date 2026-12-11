@@ -15822,6 +15822,9 @@
             "teigland",
             "agk"
         ],
+        "dlpack": [
+            "trix"
+        ],
         "dlrn": [
             "orphan"
         ],
@@ -67867,6 +67870,9 @@
             "aekoroglu",
             "androniychuk"
         ],
+        "oneapi-umf": [
+            "androniychuk"
+        ],
         "onednn": [
             "kwizart",
             "ajax",
@@ -71759,6 +71765,9 @@
             "rathann"
         ],
         "perl-Chemistry-Canonicalize": [
+            "rathann"
+        ],
+        "perl-Chemistry-File-SMILES": [
             "rathann"
         ],
         "perl-Chemistry-File-VRML": [
@@ -96645,6 +96654,9 @@
         "python-jsonpath-ng": [
             "wojnilowicz"
         ],
+        "python-jsonpath-python": [
+            "msuchy"
+        ],
         "python-jsonpath-rw": [
             "orphan"
         ],
@@ -120413,6 +120425,9 @@
         "rust-linreg": [
             "dcavalca"
         ],
+        "rust-linux-keyutils": [
+            "larvitz"
+        ],
         "rust-linux-loader": [
             "dm0"
         ],
@@ -121130,6 +121145,9 @@
         ],
         "rust-nasm-rs": [
             "decathorpe"
+        ],
+        "rust-native-ossl-sys": [
+            "abbra"
         ],
         "rust-native-tls": [
             "decathorpe"
@@ -122472,6 +122490,9 @@
         "rust-pin-utils": [
             "decathorpe"
         ],
+        "rust-pinentry": [
+            "larvitz"
+        ],
         "rust-ping": [
             "supakeen"
         ],
@@ -123588,6 +123609,9 @@
         ],
         "rust-quoted_printable": [
             "atim"
+        ],
+        "rust-r-efi": [
+            "kraxel"
         ],
         "rust-r2d2": [
             "decathorpe"
@@ -124952,6 +124976,9 @@
         "rust-sequoia-keystore-backend": [
             "decathorpe"
         ],
+        "rust-sequoia-keystore-cryptoki": [
+            "decathorpe"
+        ],
         "rust-sequoia-keystore-gpg-agent": [
             "decathorpe"
         ],
@@ -125197,6 +125224,9 @@
         ],
         "rust-serial_test_derive2": [
             "salimma"
+        ],
+        "rust-service-binding": [
+            "larvitz"
         ],
         "rust-servo-fontconfig": [
             "orphan"
@@ -129250,7 +129280,7 @@
             "tdawson"
         ],
         "sassist": [
-            "orphan"
+            "charlesrose"
         ],
         "sasutils": [
             "sthiell"

@@ -23921,6 +23921,11 @@
             "epel": "teigland",
             "fedora": "teigland"
         },
+        "dlpack": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
+        },
         "dlrn": {
             "admin": "orphan",
             "epel": "orphan",
@@ -74923,7 +74928,7 @@
         },
         "libetpan": {
             "admin": "mtasaka",
-            "epel": "simo",
+            "epel": "orphan",
             "fedora": "mtasaka"
         },
         "libev": {
@@ -103871,6 +103876,11 @@
             "epel": "luya",
             "fedora": "luya"
         },
+        "oneapi-umf": {
+            "admin": "androniychuk",
+            "epel": "androniychuk",
+            "fedora": "androniychuk"
+        },
         "onednn": {
             "admin": "kwizart",
             "epel": "kwizart",
@@ -109527,6 +109537,11 @@
             "fedora": "rathann"
         },
         "perl-Chemistry-Canonicalize": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
+        "perl-Chemistry-File-SMILES": {
             "admin": "rathann",
             "epel": "rathann",
             "fedora": "rathann"
@@ -145991,6 +146006,11 @@
             "epel": "wojnilowicz",
             "fedora": "wojnilowicz"
         },
+        "python-jsonpath-python": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-jsonpath-rw": {
             "admin": "orphan",
             "epel": "orphan",
@@ -151153,7 +151173,7 @@
         },
         "python-pycdlib": {
             "admin": "fedepell",
-            "epel": "orphan",
+            "epel": "fedepell",
             "fedora": "fedepell"
         },
         "python-pycec": {
@@ -183086,6 +183106,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-linux-keyutils": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-linux-loader": {
             "admin": "dm0",
             "epel": "@rust-sig",
@@ -184265,6 +184290,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-native-ossl-sys": {
+            "admin": "abbra",
+            "epel": "abbra",
+            "fedora": "abbra"
         },
         "rust-native-tls": {
             "admin": "decathorpe",
@@ -186476,6 +186506,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-pinentry": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-ping": {
             "admin": "supakeen",
             "epel": "supakeen",
@@ -188305,6 +188340,11 @@
             "admin": "atim",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-r-efi": {
+            "admin": "kraxel",
+            "epel": "kraxel",
+            "fedora": "kraxel"
         },
         "rust-r2d2": {
             "admin": "decathorpe",
@@ -190556,6 +190596,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-sequoia-keystore-cryptoki": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "rust-sequoia-keystore-gpg-agent": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -190965,6 +191010,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-service-binding": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-servo-fontconfig": {
             "admin": "orphan",
@@ -197602,9 +197652,9 @@
             "fedora": "leigh123linux"
         },
         "sassist": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "charlesrose",
+            "epel": "charlesrose",
+            "fedora": "charlesrose"
         },
         "sasutils": {
             "admin": "sthiell",

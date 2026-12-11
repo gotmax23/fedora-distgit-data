@@ -18510,6 +18510,9 @@
             "aring",
             "teigland"
         ],
+        "dlpack": [
+            "trix"
+        ],
         "dlrn": [
             "@epel-packagers-sig",
             "orphan"
@@ -60297,8 +60300,7 @@
             "limb",
             "mclasen",
             "rhughes",
-            "rstrode",
-            "tpopela"
+            "rstrode"
         ],
         "libsoup22": [
             "orphan"
@@ -76496,6 +76498,7 @@
             "lihis"
         ],
         "numen": [
+            "@go-sig",
             "wojnilowicz"
         ],
         "numix-gtk-theme": [
@@ -78299,6 +78302,9 @@
             "frantisekz",
             "ghishadow",
             "luya"
+        ],
+        "oneapi-umf": [
+            "androniychuk"
         ],
         "onednn": [
             "aekoroglu",
@@ -82761,6 +82767,9 @@
             "rathann"
         ],
         "perl-Chemistry-Canonicalize": [
+            "rathann"
+        ],
+        "perl-Chemistry-File-SMILES": [
             "rathann"
         ],
         "perl-Chemistry-File-VRML": [
@@ -111118,6 +111127,9 @@
         "python-jsonpath-ng": [
             "wojnilowicz"
         ],
+        "python-jsonpath-python": [
+            "msuchy"
+        ],
         "python-jsonpath-rw": [
             "orphan"
         ],
@@ -139054,6 +139066,10 @@
             "@rust-sig",
             "dcavalca"
         ],
+        "rust-linux-keyutils": [
+            "@rust-sig",
+            "larvitz"
+        ],
         "rust-linux-loader": [
             "@rust-sig",
             "dm0"
@@ -139955,6 +139971,10 @@
         "rust-nasm-rs": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-native-ossl-sys": [
+            "@rust-sig",
+            "abbra"
         ],
         "rust-native-tls": [
             "@rust-sig",
@@ -141628,6 +141648,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-pinentry": [
+            "@rust-sig",
+            "larvitz"
+        ],
         "rust-ping": [
             "@rust-sig",
             "supakeen"
@@ -142996,6 +143020,9 @@
         "rust-quoted_printable": [
             "@rust-sig",
             "atim"
+        ],
+        "rust-r-efi": [
+            "kraxel"
         ],
         "rust-r2d2": [
             "@rust-sig",
@@ -144716,6 +144743,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-sequoia-keystore-cryptoki": [
+            "@rust-sig",
+            "decathorpe"
+        ],
         "rust-sequoia-keystore-gpg-agent": [
             "@rust-sig",
             "decathorpe"
@@ -145030,6 +145061,10 @@
         "rust-serial_test_derive2": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-service-binding": [
+            "@rust-sig",
+            "larvitz"
         ],
         "rust-servo-fontconfig": [
             "orphan"
@@ -150108,7 +150143,7 @@
             "tdawson"
         ],
         "sassist": [
-            "orphan"
+            "charlesrose"
         ],
         "sasutils": [
             "sthiell"
@@ -154999,6 +155034,7 @@
             "ghishadow",
             "lnykryn",
             "msekleta",
+            "ritzow",
             "systemd-maint",
             "vmihalko",
             "yuwata",
