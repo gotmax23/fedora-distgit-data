@@ -111367,7 +111367,8 @@
             "orphan"
         ],
         "rubygem-mocha": [
-            "vondruch"
+            "vondruch",
+            "rcallicotte"
         ],
         "rubygem-moneta": [
             "orphan"
@@ -113568,6 +113569,9 @@
         ],
         "rust-atomic-waker": [
             "dcavalca"
+        ],
+        "rust-atomic-write-file": [
+            "rathann"
         ],
         "rust-atomic0.5": [
             "decathorpe"
@@ -121304,6 +121308,9 @@
         ],
         "rust-nix0.8": [
             "orphan"
+        ],
+        "rust-nl-wireguard": [
+            "cathay4t"
         ],
         "rust-no-panic": [
             "decathorpe"

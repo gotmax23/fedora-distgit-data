@@ -171866,6 +171866,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-atomic-write-file": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
         "rust-atomic0.5": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -184545,6 +184550,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-nl-wireguard": {
+            "admin": "cathay4t",
+            "epel": "cathay4t",
+            "fedora": "cathay4t"
         },
         "rust-no-panic": {
             "admin": "decathorpe",

@@ -127955,6 +127955,7 @@
         "rubygem-mocha": [
             "@ruby-packagers-sig",
             "ignatenkobrain",
+            "rcallicotte",
             "vondruch"
         ],
         "rubygem-moneta": [
@@ -130580,6 +130581,10 @@
         "rust-atomic-waker": [
             "@rust-sig",
             "dcavalca"
+        ],
+        "rust-atomic-write-file": [
+            "@rust-sig",
+            "rathann"
         ],
         "rust-atomic0.5": [
             "@rust-sig",
@@ -140168,6 +140173,10 @@
         "rust-nix0.8": [
             "orphan"
         ],
+        "rust-nl-wireguard": [
+            "@rust-sig",
+            "cathay4t"
+        ],
         "rust-no-panic": [
             "@rust-sig",
             "decathorpe"
@@ -143022,6 +143031,7 @@
             "atim"
         ],
         "rust-r-efi": [
+            "@rust-sig",
             "kraxel"
         ],
         "rust-r2d2": [
