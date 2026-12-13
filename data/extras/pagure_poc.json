@@ -21126,10 +21126,20 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "crystal-ameba": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
+        },
         "crystal-clear": {
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "crystal-cookie_jar": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "crystal-dock": {
             "admin": "farchord",
@@ -21150,6 +21160,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "crystal-radix": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
         },
         "crystal-rpm-macros": {
             "admin": "renich",
@@ -182111,6 +182126,11 @@
             "epel": "errornointernet",
             "fedora": "errornointernet"
         },
+        "rust-keyring-core": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-keyvalues-parser": {
             "admin": "jsteffan",
             "epel": "@rust-sig",
@@ -196881,6 +196901,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-zbus-secret-service-keyring-store": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-zbus1": {
             "admin": "orphan",
             "epel": "orphan",
@@ -197060,6 +197085,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-zip-framing": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
         },
         "rust-zip0.6": {
             "admin": "decathorpe",

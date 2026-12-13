@@ -16387,8 +16387,16 @@
         "crystal": [
             "orphan"
         ],
+        "crystal-ameba": [
+            "@crystal-sig",
+            "renich"
+        ],
         "crystal-clear": [
             "orphan"
+        ],
+        "crystal-cookie_jar": [
+            "@crystal-sig",
+            "renich"
         ],
         "crystal-dock": [
             "@kde-sig",
@@ -16404,6 +16412,10 @@
         ],
         "crystal-project": [
             "orphan"
+        ],
+        "crystal-radix": [
+            "@crystal-sig",
+            "renich"
         ],
         "crystal-rpm-macros": [
             "@crystal-sig",
@@ -124586,6 +124598,7 @@
             "orphan"
         ],
         "rebuilderd": [
+            "@rust-sig",
             "jelly"
         ],
         "rec-applet": [
@@ -138295,6 +138308,9 @@
             "@rust-sig",
             "errornointernet"
         ],
+        "rust-keyring-core": [
+            "larvitz"
+        ],
         "rust-keyvalues-parser": [
             "@rust-sig",
             "jsteffan"
@@ -149554,6 +149570,9 @@
             "@rust-sig",
             "orphan"
         ],
+        "rust-zbus-secret-service-keyring-store": [
+            "larvitz"
+        ],
         "rust-zbus1": [
             "orphan"
         ],
@@ -149695,6 +149714,10 @@
         "rust-zip": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-zip-framing": [
+            "@rust-sig",
+            "music"
         ],
         "rust-zip0.6": [
             "@rust-sig",

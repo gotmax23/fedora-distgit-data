@@ -13937,8 +13937,14 @@
         "crystal": [
             "orphan"
         ],
+        "crystal-ameba": [
+            "renich"
+        ],
         "crystal-clear": [
             "orphan"
+        ],
+        "crystal-cookie_jar": [
+            "renich"
         ],
         "crystal-dock": [
             "farchord"
@@ -13951,6 +13957,9 @@
         ],
         "crystal-project": [
             "orphan"
+        ],
+        "crystal-radix": [
+            "renich"
         ],
         "crystal-rpm-macros": [
             "renich"
@@ -119800,6 +119809,9 @@
         "rust-keyframe_derive": [
             "errornointernet"
         ],
+        "rust-keyring-core": [
+            "larvitz"
+        ],
         "rust-keyvalues-parser": [
             "jsteffan"
         ],
@@ -128793,6 +128805,9 @@
         "rust-zbus-lockstep-macros": [
             "orphan"
         ],
+        "rust-zbus-secret-service-keyring-store": [
+            "larvitz"
+        ],
         "rust-zbus1": [
             "orphan"
         ],
@@ -128902,6 +128917,9 @@
         ],
         "rust-zip": [
             "salimma"
+        ],
+        "rust-zip-framing": [
+            "music"
         ],
         "rust-zip0.6": [
             "decathorpe"
