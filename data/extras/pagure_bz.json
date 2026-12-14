@@ -51695,6 +51695,10 @@
             "orphan",
             "than"
         ],
+        "kaccounts-fedora": [
+            "@kde-sig",
+            "thunderbirdtr"
+        ],
         "kaccounts-integration": [
             "@kde-sig",
             "farchord"
@@ -105722,6 +105726,7 @@
         ],
         "python-boto3": [
             "cstratak",
+            "davdunc",
             "fale",
             "limb"
         ],
@@ -138309,6 +138314,7 @@
             "errornointernet"
         ],
         "rust-keyring-core": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-keyvalues-parser": [
@@ -149571,6 +149577,7 @@
             "orphan"
         ],
         "rust-zbus-secret-service-keyring-store": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-zbus1": [
@@ -151404,7 +151411,8 @@
         ],
         "shfmt": [
             "@go-sig",
-            "ihuguet"
+            "ihuguet",
+            "lulinqing"
         ],
         "shhgit": [
             "@go-sig",
@@ -155067,7 +155075,6 @@
             "ghishadow",
             "lnykryn",
             "msekleta",
-            "ritzow",
             "systemd-maint",
             "vmihalko",
             "yuwata",

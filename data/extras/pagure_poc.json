@@ -68161,6 +68161,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "kaccounts-fedora": {
+            "admin": "thunderbirdtr",
+            "epel": "thunderbirdtr",
+            "fedora": "thunderbirdtr"
+        },
         "kaccounts-integration": {
             "admin": "farchord",
             "epel": "farchord",

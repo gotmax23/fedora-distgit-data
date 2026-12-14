@@ -44152,6 +44152,9 @@
         "kaccessible": [
             "orphan"
         ],
+        "kaccounts-fedora": [
+            "thunderbirdtr"
+        ],
         "kaccounts-integration": [
             "farchord"
         ],
@@ -91930,6 +91933,7 @@
         ],
         "python-boto3": [
             "cstratak",
+            "davdunc",
             "fale"
         ],
         "python-botocore": [
@@ -130382,7 +130386,8 @@
             "orphan"
         ],
         "shfmt": [
-            "ihuguet"
+            "ihuguet",
+            "lulinqing"
         ],
         "shhgit": [
             "orphan"
