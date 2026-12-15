@@ -23521,7 +23521,8 @@
             "yanqiyu"
         ],
         "fcitx5-qt": [
-            "yanqiyu"
+            "yanqiyu",
+            "zsun"
         ],
         "fcitx5-rime": [
             "yanqiyu"
@@ -25658,7 +25659,7 @@
             "orphan"
         ],
         "fts-rest-client": [
-            "orphan"
+            "mipatras"
         ],
         "ftxui": [
             "topazus"
@@ -59407,8 +59408,7 @@
             "pbrobinson"
         ],
         "liboqs": [
-            "dbelyavs",
-            "ghen2"
+            "dbelyavs"
         ],
         "liborc": [
             "kkeithle"
@@ -66048,7 +66048,8 @@
             "qulogic"
         ],
         "mingw-jsoncpp": [
-            "ngompa"
+            "ngompa",
+            "suve"
         ],
         "mingw-jxrlib": [
             "orphan"
@@ -68408,6 +68409,9 @@
             "@neuro-sig",
             "ankursinha",
             "zbyszek"
+        ],
+        "moosefs": [
+            "suve"
         ],
         "moovida": [
             "orphan"
@@ -79578,8 +79582,7 @@
             "rishi"
         ],
         "oqsprovider": [
-            "dbelyavs",
-            "ghen2"
+            "dbelyavs"
         ],
         "oraculum": [
             "orphan"
@@ -110455,6 +110458,9 @@
         "python-hwdata": [
             "msuchy"
         ],
+        "python-hydra-core": [
+            "pbrobinson"
+        ],
         "python-hypercorn": [
             "@python-packagers-sig",
             "music"
@@ -138305,6 +138311,10 @@
             "@rust-sig",
             "music"
         ],
+        "rust-kem": [
+            "@rust-sig",
+            "decathorpe"
+        ],
         "rust-keyframe": [
             "@rust-sig",
             "errornointernet"
@@ -139870,6 +139880,10 @@
         ],
         "rust-modifier": [
             "orphan"
+        ],
+        "rust-module-lattice": [
+            "@rust-sig",
+            "decathorpe"
         ],
         "rust-moka": [
             "@rust-sig",
@@ -143635,12 +143649,21 @@
             "@rust-sig",
             "music"
         ],
+        "rust-reqsign-command-execute-tokio3": [
+            "music"
+        ],
         "rust-reqsign-core": [
             "@rust-sig",
             "music"
         ],
+        "rust-reqsign-core3": [
+            "music"
+        ],
         "rust-reqsign-file-read-tokio": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-file-read-tokio3": [
             "music"
         ],
         "rust-reqsign-google": [
@@ -143649,6 +143672,9 @@
         ],
         "rust-reqsign-http-send-reqwest": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-http-send-reqwest4": [
             "music"
         ],
         "rust-reqsign-huaweicloud-obs": [
@@ -145060,7 +145086,8 @@
         ],
         "rust-serial_test": [
             "@rust-sig",
-            "javierm"
+            "javierm",
+            "slp"
         ],
         "rust-serial_test0.5": [
             "@rust-sig",
@@ -145075,6 +145102,9 @@
         "rust-serial_test2": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-serial_test3": [
+            "slp"
         ],
         "rust-serial_test_derive": [
             "@rust-sig",
@@ -145093,6 +145123,9 @@
         "rust-serial_test_derive2": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-serial_test_derive3": [
+            "slp"
         ],
         "rust-service-binding": [
             "@rust-sig",
@@ -145120,6 +145153,7 @@
             "@virtmaint-sig",
             "berrange",
             "crobinso",
+            "dm0",
             "slp",
             "tfanelli"
         ],
@@ -145428,6 +145462,10 @@
         "rust-sled": [
             "@rust-sig",
             "dcavalca"
+        ],
+        "rust-slh-dsa": [
+            "@rust-sig",
+            "decathorpe"
         ],
         "rust-slice-deque": [
             "orphan"
@@ -148845,6 +148883,7 @@
         ],
         "rust-vhost-device-scmi": [
             "@rust-sig",
+            "dm0",
             "mzamazal",
             "slp"
         ],
@@ -148877,6 +148916,7 @@
         ],
         "rust-virtio-queue": [
             "@rust-sig",
+            "dm0",
             "slp"
         ],
         "rust-virtio-vsock": [

@@ -33597,9 +33597,9 @@
             "fedora": "orphan"
         },
         "fts-rest-client": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "mipatras",
+            "epel": "mipatras",
+            "fedora": "mipatras"
         },
         "ftxui": {
             "admin": "topazus",
@@ -89551,6 +89551,11 @@
             "epel": "ankursinha",
             "fedora": "ankursinha"
         },
+        "moosefs": {
+            "admin": "suve",
+            "epel": "suve",
+            "fedora": "suve"
+        },
         "moovida": {
             "admin": "orphan",
             "epel": "orphan",
@@ -145131,6 +145136,11 @@
             "epel": "msuchy",
             "fedora": "msuchy"
         },
+        "python-hydra-core": {
+            "admin": "pbrobinson",
+            "epel": "pbrobinson",
+            "fedora": "pbrobinson"
+        },
         "python-hypercorn": {
             "admin": "music",
             "epel": "music",
@@ -182121,6 +182131,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-kem": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-keyframe": {
             "admin": "errornointernet",
             "epel": "errornointernet",
@@ -184160,6 +184175,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-module-lattice": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-moka": {
             "admin": "music",
@@ -189146,12 +189166,27 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-reqsign-command-execute-tokio3": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-reqsign-core": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
         },
+        "rust-reqsign-core3": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-reqsign-file-read-tokio": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-file-read-tokio3": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -189162,6 +189197,11 @@
             "fedora": "music"
         },
         "rust-reqsign-http-send-reqwest": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-http-send-reqwest4": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -191021,6 +191061,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-serial_test3": {
+            "admin": "slp",
+            "epel": "slp",
+            "fedora": "slp"
+        },
         "rust-serial_test_derive": {
             "admin": "javierm",
             "epel": "@rust-sig",
@@ -191045,6 +191090,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-serial_test_derive3": {
+            "admin": "slp",
+            "epel": "slp",
+            "fedora": "slp"
         },
         "rust-service-binding": {
             "admin": "larvitz",
@@ -191465,6 +191515,11 @@
             "admin": "dcavalca",
             "epel": "dcavalca",
             "fedora": "dcavalca"
+        },
+        "rust-slh-dsa": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-slice-deque": {
             "admin": "orphan",
@@ -217292,14 +217347,14 @@
             "fedora": "orphan"
         },
         "zig": {
-            "admin": "sentry",
-            "epel": "sentry",
-            "fedora": "sentry"
+            "admin": "renich",
+            "epel": "renich",
+            "fedora": "renich"
         },
         "zig-srpm-macros": {
-            "admin": "sentry",
-            "epel": "sentry",
-            "fedora": "sentry"
+            "admin": "renich",
+            "epel": "renich",
+            "fedora": "renich"
         },
         "zikula": {
             "admin": "orphan",

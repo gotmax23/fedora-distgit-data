@@ -20300,7 +20300,8 @@
             "music"
         ],
         "fcitx5-qt": [
-            "yanqiyu"
+            "yanqiyu",
+            "zsun"
         ],
         "fcitx5-rime": [
             "yanqiyu"
@@ -22170,7 +22171,7 @@
             "orphan"
         ],
         "fts-rest-client": [
-            "orphan"
+            "mipatras"
         ],
         "ftxui": [
             "topazus"
@@ -51101,6 +51102,7 @@
         ],
         "libqb": [
             "cfeist",
+            "aring",
             "fabbione",
             "chrissie"
         ],
@@ -56739,7 +56741,8 @@
             "qulogic"
         ],
         "mingw-jsoncpp": [
-            "ngompa"
+            "ngompa",
+            "suve"
         ],
         "mingw-jxrlib": [
             "orphan"
@@ -58857,6 +58860,9 @@
         ],
         "moose": [
             "ankursinha"
+        ],
+        "moosefs": [
+            "suve"
         ],
         "moovida": [
             "orphan"
@@ -96079,6 +96085,9 @@
         "python-hwdata": [
             "msuchy"
         ],
+        "python-hydra-core": [
+            "pbrobinson"
+        ],
         "python-hypercorn": [
             "music"
         ],
@@ -119807,6 +119816,9 @@
         "rust-keccak0.1": [
             "music"
         ],
+        "rust-kem": [
+            "decathorpe"
+        ],
         "rust-keyframe": [
             "errornointernet"
         ],
@@ -121066,6 +121078,9 @@
         ],
         "rust-modifier": [
             "orphan"
+        ],
+        "rust-module-lattice": [
+            "decathorpe"
         ],
         "rust-moka": [
             "music"
@@ -124098,16 +124113,28 @@
         "rust-reqsign-command-execute-tokio": [
             "music"
         ],
+        "rust-reqsign-command-execute-tokio3": [
+            "music"
+        ],
         "rust-reqsign-core": [
             "music"
         ],
+        "rust-reqsign-core3": [
+            "music"
+        ],
         "rust-reqsign-file-read-tokio": [
+            "music"
+        ],
+        "rust-reqsign-file-read-tokio3": [
             "music"
         ],
         "rust-reqsign-google": [
             "music"
         ],
         "rust-reqsign-http-send-reqwest": [
+            "music"
+        ],
+        "rust-reqsign-http-send-reqwest4": [
             "music"
         ],
         "rust-reqsign-huaweicloud-obs": [
@@ -125219,7 +125246,8 @@
             "orphan"
         ],
         "rust-serial_test": [
-            "javierm"
+            "javierm",
+            "slp"
         ],
         "rust-serial_test0.5": [
             "orphan"
@@ -125232,6 +125260,9 @@
         ],
         "rust-serial_test2": [
             "salimma"
+        ],
+        "rust-serial_test3": [
+            "slp"
         ],
         "rust-serial_test_derive": [
             "javierm"
@@ -125247,6 +125278,9 @@
         ],
         "rust-serial_test_derive2": [
             "salimma"
+        ],
+        "rust-serial_test_derive3": [
+            "slp"
         ],
         "rust-service-binding": [
             "larvitz"
@@ -125269,6 +125303,7 @@
         "rust-sev": [
             "tfanelli",
             "slp",
+            "dm0",
             "crobinso",
             "berrange"
         ],
@@ -125509,6 +125544,9 @@
         ],
         "rust-sled": [
             "dcavalca"
+        ],
+        "rust-slh-dsa": [
+            "decathorpe"
         ],
         "rust-slice-deque": [
             "orphan"
@@ -128215,6 +128253,7 @@
         ],
         "rust-vhost-device-scmi": [
             "mzamazal",
+            "dm0",
             "slp"
         ],
         "rust-vhost-device-sound": [
@@ -128239,7 +128278,8 @@
             "slp"
         ],
         "rust-virtio-queue": [
-            "slp"
+            "slp",
+            "dm0"
         ],
         "rust-virtio-vsock": [
             "slp",
@@ -142434,13 +142474,13 @@
             "orphan"
         ],
         "zig": [
-            "sentry",
             "renich",
+            "sentry",
             "usebeforefree"
         ],
         "zig-srpm-macros": [
-            "sentry",
             "renich",
+            "sentry",
             "usebeforefree"
         ],
         "zikula": [
