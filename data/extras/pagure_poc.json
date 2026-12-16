@@ -18702,9 +18702,9 @@
             "fedora": "rjones"
         },
         "cockatrice": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "cockpit": {
             "admin": "jelly",
@@ -19927,9 +19927,9 @@
             "fedora": "orphan"
         },
         "containernetworking-plugins": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "buckaroogeek",
+            "epel": "buckaroogeek",
+            "fedora": "buckaroogeek"
         },
         "containers": {
             "admin": "orphan",
@@ -28372,9 +28372,9 @@
             "fedora": "melmorabity"
         },
         "emacs-slime": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "emacs-spice-mode": {
             "admin": "sagarun",
@@ -33542,9 +33542,9 @@
             "fedora": "orphan"
         },
         "fswatch": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "fedepell",
+            "epel": "fedepell",
+            "fedora": "fedepell"
         },
         "fswebcam": {
             "admin": "fedepell",
@@ -33597,9 +33597,9 @@
             "fedora": "orphan"
         },
         "fts-rest-client": {
-            "admin": "mipatras",
-            "epel": "mipatras",
-            "fedora": "mipatras"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "ftxui": {
             "admin": "topazus",
@@ -38992,9 +38992,9 @@
             "fedora": "petersen"
         },
         "ghc-simple-get-opt": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "petersen",
+            "epel": "petersen",
+            "fedora": "petersen"
         },
         "ghc-simple-prompt": {
             "admin": "petersen",
@@ -42642,9 +42642,9 @@
             "fedora": "carlwgeorge"
         },
         "gnome-shell-extension-kimpanel": {
-            "admin": "mochaa",
-            "epel": "mochaa",
-            "fedora": "mochaa"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "gnome-shell-extension-logo-menu": {
             "admin": "carlwgeorge",
@@ -49612,9 +49612,9 @@
             "fedora": "eclipseo"
         },
         "golang-github-jackc-pgtype": {
-            "admin": "eclipseo",
-            "epel": "eclipseo",
-            "fedora": "eclipseo"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "golang-github-jackc-pgx": {
             "admin": "orphan",
@@ -60887,9 +60887,9 @@
             "fedora": "topazus"
         },
         "hmmer": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "fedepell",
+            "epel": "fedepell",
+            "fedora": "fedepell"
         },
         "hnb": {
             "admin": "rathann",
@@ -83787,74 +83787,74 @@
             "fedora": "decathorpe"
         },
         "maui-agenda": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit": {
-            "admin": "thunderbirdtr",
-            "epel": "thunderbirdtr",
-            "fedora": "thunderbirdtr"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-accounts": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-arca": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-archiver": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-calendar": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-documents": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-filebrowsing": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-imagetools": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-index-fm": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-pix": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-station": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-terminal": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauikit-texteditor": {
-            "admin": "farchord",
-            "epel": "farchord",
-            "fedora": "farchord"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "maui-mauiman": {
             "admin": "fed500",
@@ -88422,9 +88422,9 @@
             "fedora": "orphan"
         },
         "mkdocs-material": {
-            "admin": "dcavalca",
-            "epel": "dcavalca",
-            "fedora": "dcavalca"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "mkdst": {
             "admin": "orphan",
@@ -147007,9 +147007,9 @@
             "fedora": "limb"
         },
         "python-logdetective": {
-            "admin": "msuchy",
-            "epel": "msuchy",
-            "fedora": "msuchy"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "python-logfire-api": {
             "admin": "msuchy",
@@ -213030,6 +213030,11 @@
             "admin": "pnemade",
             "epel": "pnemade",
             "fedora": "pnemade"
+        },
+        "workcell": {
+            "admin": "petersen",
+            "epel": "petersen",
+            "fedora": "petersen"
         },
         "worker": {
             "admin": "filiperosset",

@@ -10480,6 +10480,7 @@
             "hobbes1069"
         ],
         "ax25-tools": [
+            "filiperosset",
             "hobbes1069",
             "jskarvad"
         ],
@@ -14514,9 +14515,9 @@
             "rjones"
         ],
         "cockatrice": [
+            "filiperosset",
             "laiot",
-            "linkdupont",
-            "orphan"
+            "linkdupont"
         ],
         "cockpit": [
             "jelly",
@@ -15418,8 +15419,7 @@
             "@go-sig",
             "buckaroogeek",
             "jasonbrooks",
-            "mheon",
-            "orphan"
+            "mheon"
         ],
         "containers": [
             "orphan"
@@ -21698,8 +21698,8 @@
         ],
         "emacs-slime": [
             "bkreuter",
+            "filiperosset",
             "narasim",
-            "orphan",
             "salimma",
             "scfc"
         ],
@@ -25622,7 +25622,7 @@
             "orphan"
         ],
         "fswatch": [
-            "orphan"
+            "fedepell"
         ],
         "fswebcam": [
             "fedepell"
@@ -25659,7 +25659,7 @@
             "orphan"
         ],
         "fts-rest-client": [
-            "mipatras"
+            "orphan"
         ],
         "ftxui": [
             "topazus"
@@ -29801,7 +29801,7 @@
         ],
         "ghc-simple-get-opt": [
             "@haskell-lang-sig",
-            "orphan"
+            "petersen"
         ],
         "ghc-simple-prompt": [
             "@haskell-lang-sig",
@@ -32629,7 +32629,7 @@
             "carlwgeorge"
         ],
         "gnome-shell-extension-kimpanel": [
-            "mochaa"
+            "orphan"
         ],
         "gnome-shell-extension-logo-menu": [
             "carlwgeorge"
@@ -36596,7 +36596,6 @@
         ],
         "golang-github-goccy-yaml": [
             "@go-sig",
-            "gotmax23",
             "jrische"
         ],
         "golang-github-gocolly-colly-2": [
@@ -37775,7 +37774,7 @@
         ],
         "golang-github-jackc-pgtype": [
             "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-jackc-pgx": [
             "@go-sig",
@@ -46274,7 +46273,7 @@
         ],
         "hmmer": [
             "c4chris",
-            "orphan"
+            "fedepell"
         ],
         "hnb": [
             "rathann"
@@ -64104,59 +64103,59 @@
         ],
         "maui-agenda": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit": [
             "@kde-sig",
-            "thunderbirdtr"
+            "orphan"
         ],
         "maui-mauikit-accounts": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-arca": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-archiver": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-calendar": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-documents": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-filebrowsing": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-imagetools": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-index-fm": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-pix": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-station": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-terminal": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-texteditor": [
             "@kde-sig",
-            "farchord"
+            "orphan"
         ],
         "maui-mauiman": [
             "@kde-sig",
@@ -67579,7 +67578,7 @@
         ],
         "mkdocs-material": [
             "@mkdocs-sig",
-            "dcavalca"
+            "orphan"
         ],
         "mkdst": [
             "orphan"
@@ -70658,7 +70657,8 @@
         "nispor": [
             "cathay4t",
             "ffmancera",
-            "ihuguet"
+            "ihuguet",
+            "rrajesh"
         ],
         "nitrogen": [
             "jamesnz",
@@ -79026,7 +79026,8 @@
             "jjelen"
         ],
         "openscad": [
-            "churchyard"
+            "churchyard",
+            "rineau"
         ],
         "openscad-MCAD": [
             "orphan"
@@ -111909,7 +111910,7 @@
             "frostyx",
             "jpodivin",
             "mmassari",
-            "msuchy",
+            "orphan",
             "ttomecek"
         ],
         "python-logfire-api": [
@@ -143650,6 +143651,7 @@
             "music"
         ],
         "rust-reqsign-command-execute-tokio3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-core": [
@@ -143657,6 +143659,7 @@
             "music"
         ],
         "rust-reqsign-core3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-file-read-tokio": [
@@ -143664,6 +143667,7 @@
             "music"
         ],
         "rust-reqsign-file-read-tokio3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-google": [
@@ -143675,6 +143679,7 @@
             "music"
         ],
         "rust-reqsign-http-send-reqwest4": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-huaweicloud-obs": [
@@ -145104,11 +145109,13 @@
             "salimma"
         ],
         "rust-serial_test3": [
+            "@rust-sig",
             "slp"
         ],
         "rust-serial_test_derive": [
             "@rust-sig",
-            "javierm"
+            "javierm",
+            "slp"
         ],
         "rust-serial_test_derive0.5": [
             "@rust-sig",
@@ -145125,6 +145132,7 @@
             "salimma"
         ],
         "rust-serial_test_derive3": [
+            "@rust-sig",
             "slp"
         ],
         "rust-service-binding": [
@@ -161478,6 +161486,9 @@
         ],
         "wordxtr": [
             "pnemade"
+        ],
+        "workcell": [
+            "petersen"
         ],
         "worker": [
             "filiperosset",
