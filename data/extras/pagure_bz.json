@@ -16162,7 +16162,9 @@
             "copperi"
         ],
         "cri-tools1.38": [
-            "buckaroogeek"
+            "@go-sig",
+            "buckaroogeek",
+            "copperi"
         ],
         "cricscore-applet": [
             "orphan",
@@ -21463,7 +21465,7 @@
         ],
         "elph": [
             "c4chris",
-            "orphan"
+            "filiperosset"
         ],
         "elsa": [
             "orphan"
@@ -31258,7 +31260,7 @@
         ],
         "glimmer": [
             "c4chris",
-            "orphan"
+            "filiperosset"
         ],
         "glimpse": [
             "orphan"
@@ -37050,7 +37052,6 @@
         ],
         "golang-github-gotk3": [
             "@go-sig",
-            "mikelo2",
             "orphan"
         ],
         "golang-github-graph-gophers-graphql": [
@@ -38900,7 +38901,7 @@
         ],
         "golang-github-mattn-isatty": [
             "@go-sig",
-            "orphan"
+            "qulogic"
         ],
         "golang-github-mattn-localereader": [
             "@go-sig",
@@ -45224,8 +45225,8 @@
             "slaanesh"
         ],
         "guake": [
-            "jonathanspw",
-            "orphan"
+            "filiperosset",
+            "jonathanspw"
         ],
         "guava": [
             "mizdebsk",
@@ -59691,6 +59692,7 @@
             "yselkowitz"
         ],
         "libpsm2": [
+            "convexity",
             "honli",
             "kheib",
             "michich"
@@ -60924,7 +60926,8 @@
             "jforbes",
             "jiyin",
             "laine",
-            "libvirt-maint"
+            "libvirt-maint",
+            "myoung"
         ],
         "libvirt-cim": [
             "orphan",
@@ -67578,7 +67581,7 @@
         ],
         "mkdocs-material": [
             "@mkdocs-sig",
-            "orphan"
+            "filiperosset"
         ],
         "mkdst": [
             "orphan"
@@ -68676,7 +68679,7 @@
         ],
         "mpdscribble": [
             "jaroslav",
-            "orphan"
+            "wojnilowicz"
         ],
         "mpfi": [
             "jjames"
@@ -99528,6 +99531,9 @@
         "php-sebastian-type7": [
             "remi"
         ],
+        "php-sebastian-version-requirement1": [
+            "remi"
+        ],
         "php-sebastian-version3": [
             "remi"
         ],
@@ -105616,6 +105622,9 @@
         ],
         "python-blackbird": [
             "orphan"
+        ],
+        "python-blake3": [
+            "trix"
         ],
         "python-blazarclient": [
             "stevetraylen"
@@ -122912,6 +122921,7 @@
             "crobinso",
             "ghishadow",
             "mcascella",
+            "myoung",
             "rjones",
             "teuf"
         ],
@@ -151052,7 +151062,6 @@
             "lvrabec",
             "mmalik",
             "omos",
-            "pbiering",
             "pkoncity",
             "vmojzis",
             "zpytela"
@@ -154030,7 +154039,6 @@
         ],
         "subscription-manager-cockpit": [
             "jelly",
-            "jhnidek",
             "tmatus"
         ],
         "subscription-manager-rhsm-certificates": [
@@ -164348,7 +164356,7 @@
         "yggdrasil": [
             "@go-sig",
             "linkdupont",
-            "yselkowitz"
+            "orphan"
         ],
         "yggdrasil-worker-package-manager": [
             "@go-sig",

@@ -28032,9 +28032,9 @@
             "fedora": "growl"
         },
         "elph": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "elsa": {
             "admin": "orphan",
@@ -40812,9 +40812,9 @@
             "fedora": "orphan"
         },
         "glimmer": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "glimpse": {
             "admin": "orphan",
@@ -51117,9 +51117,9 @@
             "fedora": "orphan"
         },
         "golang-github-mattn-isatty": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "qulogic",
+            "epel": "qulogic",
+            "fedora": "qulogic"
         },
         "golang-github-mattn-localereader": {
             "admin": "orphan",
@@ -59492,9 +59492,9 @@
             "fedora": "orphan"
         },
         "guake": {
-            "admin": "orphan",
+            "admin": "filiperosset",
             "epel": "orphan",
-            "fedora": "orphan"
+            "fedora": "filiperosset"
         },
         "guava": {
             "admin": "mkoncek",
@@ -88422,9 +88422,9 @@
             "fedora": "orphan"
         },
         "mkdocs-material": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "filiperosset",
+            "epel": "filiperosset",
+            "fedora": "filiperosset"
         },
         "mkdst": {
             "admin": "orphan",
@@ -89927,9 +89927,9 @@
             "fedora": "ferdnyc"
         },
         "mpdscribble": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "wojnilowicz",
+            "epel": "wojnilowicz",
+            "fedora": "wojnilowicz"
         },
         "mpfi": {
             "admin": "jjames",
@@ -130341,6 +130341,11 @@
             "epel": "remi",
             "fedora": "remi"
         },
+        "php-sebastian-version-requirement1": {
+            "admin": "remi",
+            "epel": "remi",
+            "fedora": "remi"
+        },
         "php-sebastian-version3": {
             "admin": "remi",
             "epel": "remi",
@@ -138680,6 +138685,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-blake3": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
         },
         "python-blazarclient": {
             "admin": "stevetraylen",
@@ -216772,9 +216782,9 @@
             "fedora": "orphan"
         },
         "yggdrasil": {
-            "admin": "yselkowitz",
+            "admin": "orphan",
             "epel": "orphan",
-            "fedora": "yselkowitz"
+            "fedora": "orphan"
         },
         "yggdrasil-worker-package-manager": {
             "admin": "orphan",
