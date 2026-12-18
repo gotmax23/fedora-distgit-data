@@ -116077,9 +116077,9 @@
             "fedora": "eseyman"
         },
         "perl-Mail-RFC822-Address": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "frostyx",
+            "epel": "frostyx",
+            "fedora": "frostyx"
         },
         "perl-Mail-SPF": {
             "admin": "mspacek",
@@ -138701,6 +138701,11 @@
             "epel": "trix",
             "fedora": "trix"
         },
+        "python-bleak": {
+            "admin": "copperi",
+            "epel": "copperi",
+            "fedora": "copperi"
+        },
         "python-blessed": {
             "admin": "abompard",
             "epel": "abompard",
@@ -152361,6 +152366,11 @@
             "epel": "suraia",
             "fedora": "suraia"
         },
+        "python-pyserial-asyncio-fast": {
+            "admin": "copperi",
+            "epel": "copperi",
+            "fedora": "copperi"
+        },
         "python-pyshacl": {
             "admin": "mikelo2",
             "epel": "mikelo2",
@@ -153087,6 +153097,11 @@
             "fedora": "music"
         },
         "python-python-sbom": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "python-python-sbom-backend": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -156397,9 +156412,9 @@
             "fedora": "jskarvad"
         },
         "python-svgwrite": {
-            "admin": "vtrefny",
-            "epel": "vtrefny",
-            "fedora": "vtrefny"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "python-swagger-spec-validator": {
             "admin": "nphilipp",
@@ -176356,6 +176371,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-emath": {
+            "admin": "jsteffan",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-emojis": {
             "admin": "salimma",
             "epel": "@rust-sig",
@@ -181896,6 +181916,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-jiter0.19": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-jiter0.7": {
             "admin": "orphan",
             "epel": "orphan",
@@ -184350,6 +184375,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-native-ossl": {
+            "admin": "abbra",
+            "epel": "abbra",
+            "fedora": "abbra"
         },
         "rust-native-ossl-sys": {
             "admin": "abbra",
@@ -189156,7 +189186,17 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-reqsign-aws-core3": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-reqsign-aws-v4": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-aws-v4_3": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -189167,6 +189207,11 @@
             "fedora": "music"
         },
         "rust-reqsign-azure-storage": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-azure-storage3": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -189191,6 +189236,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-reqsign-crypto-rustcrypto": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-reqsign-file-read-tokio": {
             "admin": "music",
             "epel": "music",
@@ -189202,6 +189252,11 @@
             "fedora": "music"
         },
         "rust-reqsign-google": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign-google3": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -189237,6 +189292,11 @@
             "fedora": "music"
         },
         "rust-reqsign-volcengine-tos": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
+        "rust-reqsign0.20": {
             "admin": "music",
             "epel": "music",
             "fedora": "music"
@@ -196861,6 +196921,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-yaml_serde": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-yansi": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -197155,6 +197220,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-zip-codec": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
         },
         "rust-zip-framing": {
             "admin": "music",

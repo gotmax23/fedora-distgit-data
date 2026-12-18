@@ -23339,7 +23339,6 @@
             "aekoroglu"
         ],
         "fbida": [
-            "adrian",
             "suve"
         ],
         "fbpanel": [
@@ -88489,8 +88488,8 @@
             "perl-sig"
         ],
         "perl-Mail-RFC822-Address": [
+            "frostyx",
             "ixs",
-            "orphan",
             "perl-sig",
             "sbluhm"
         ],
@@ -105635,6 +105634,9 @@
             "romaingeissler1a",
             "trix"
         ],
+        "python-bleak": [
+            "copperi"
+        ],
         "python-blessed": [
             "abompard",
             "aviso"
@@ -116009,6 +116011,9 @@
             "decathorpe",
             "suraia"
         ],
+        "python-pyserial-asyncio-fast": [
+            "copperi"
+        ],
         "python-pyshacl": [
             "@python-packagers-sig",
             "mikelo2"
@@ -116547,6 +116552,10 @@
             "music"
         ],
         "python-python-sbom": [
+            "@python-packagers-sig",
+            "music"
+        ],
+        "python-python-sbom-backend": [
             "@python-packagers-sig",
             "music"
         ],
@@ -119075,7 +119084,7 @@
         ],
         "python-svgwrite": [
             "jujens",
-            "vtrefny"
+            "orphan"
         ],
         "python-swagger-spec-validator": [
             "@infra-sig",
@@ -134024,6 +134033,10 @@
         "rust-email-encoding": [
             "orphan"
         ],
+        "rust-emath": [
+            "@rust-sig",
+            "jsteffan"
+        ],
         "rust-emojis": [
             "@rust-sig",
             "salimma"
@@ -138142,6 +138155,9 @@
             "@rust-sig",
             "music"
         ],
+        "rust-jiter0.19": [
+            "music"
+        ],
         "rust-jiter0.7": [
             "orphan"
         ],
@@ -140023,6 +140039,9 @@
         "rust-nasm-rs": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-native-ossl": [
+            "abbra"
         ],
         "rust-native-ossl-sys": [
             "@rust-sig",
@@ -143644,8 +143663,14 @@
             "@rust-sig",
             "music"
         ],
+        "rust-reqsign-aws-core3": [
+            "music"
+        ],
         "rust-reqsign-aws-v4": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-aws-v4_3": [
             "music"
         ],
         "rust-reqsign-aws-v4a": [
@@ -143654,6 +143679,9 @@
         ],
         "rust-reqsign-azure-storage": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-azure-storage3": [
             "music"
         ],
         "rust-reqsign-command-execute-tokio": [
@@ -143672,6 +143700,10 @@
             "@rust-sig",
             "music"
         ],
+        "rust-reqsign-crypto-rustcrypto": [
+            "@rust-sig",
+            "music"
+        ],
         "rust-reqsign-file-read-tokio": [
             "@rust-sig",
             "music"
@@ -143682,6 +143714,9 @@
         ],
         "rust-reqsign-google": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign-google3": [
             "music"
         ],
         "rust-reqsign-http-send-reqwest": [
@@ -143710,6 +143745,9 @@
         ],
         "rust-reqsign-volcengine-tos": [
             "@rust-sig",
+            "music"
+        ],
+        "rust-reqsign0.20": [
             "music"
         ],
         "rust-reqwest": [
@@ -149552,6 +149590,9 @@
             "@rust-sig",
             "lecris"
         ],
+        "rust-yaml_serde": [
+            "larvitz"
+        ],
         "rust-yansi": [
             "@rust-sig",
             "decathorpe"
@@ -149779,6 +149820,10 @@
         "rust-zip": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-zip-codec": [
+            "@rust-sig",
+            "music"
         ],
         "rust-zip-framing": [
             "@rust-sig",
@@ -158398,6 +158443,7 @@
             "spot"
         ],
         "ucx": [
+            "convexity",
             "honli",
             "kheib",
             "slaanesh",
