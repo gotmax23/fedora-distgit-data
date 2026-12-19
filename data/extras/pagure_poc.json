@@ -12931,6 +12931,11 @@
             "epel": "landgraf",
             "fedora": "landgraf"
         },
+        "aura-browser": {
+            "admin": "farchord",
+            "epel": "farchord",
+            "fedora": "farchord"
+        },
         "auriferous": {
             "admin": "jwrdegoede",
             "epel": "jwrdegoede",
@@ -102681,6 +102686,11 @@
             "epel": "dchen",
             "fedora": "rjones"
         },
+        "ocaml-out-channel-redirect": {
+            "admin": "jjames",
+            "epel": "jjames",
+            "fedora": "jjames"
+        },
         "ocaml-p3l": {
             "admin": "orphan",
             "epel": "orphan",
@@ -102877,6 +102887,11 @@
             "fedora": "andyli"
         },
         "ocaml-ppx-variants-conv": {
+            "admin": "jjames",
+            "epel": "jjames",
+            "fedora": "jjames"
+        },
+        "ocaml-ppx_devtools": {
             "admin": "jjames",
             "epel": "jjames",
             "fedora": "jjames"
@@ -105195,6 +105210,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "openstack-release-keyring": {
+            "admin": "stevetraylen",
+            "epel": "stevetraylen",
+            "fedora": "stevetraylen"
         },
         "openstack-sahara": {
             "admin": "orphan",
@@ -130887,9 +130907,9 @@
             "fedora": "mooninite"
         },
         "php-williamdes-mariadb-mysql-kbs": {
-            "admin": "remi",
-            "epel": "remi",
-            "fedora": "remi"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "php-xcache": {
             "admin": "orphan",
@@ -132255,6 +132275,11 @@
             "admin": "filiperosset",
             "epel": "filiperosset",
             "fedora": "filiperosset"
+        },
+        "plank-player": {
+            "admin": "farchord",
+            "epel": "farchord",
+            "fedora": "farchord"
         },
         "planner": {
             "admin": "orphan",
@@ -143861,6 +143886,11 @@
             "epel": "eclipseo",
             "fedora": "eclipseo"
         },
+        "python-genai-prices": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-gencpp": {
             "admin": "orphan",
             "epel": "orphan",
@@ -147022,9 +147052,9 @@
             "fedora": "limb"
         },
         "python-logdetective": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-logfire-api": {
             "admin": "msuchy",
@@ -147725,6 +147755,11 @@
             "admin": "lbazan",
             "epel": "lbazan",
             "fedora": "lbazan"
+        },
+        "python-mistralai": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-mistralclient": {
             "admin": "amoralej",
@@ -152285,6 +152320,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-pyright": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-pyro": {
             "admin": "frantisekz",
@@ -177201,6 +177241,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-file_url": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
         "rust-filedescriptor": {
             "admin": "dcavalca",
             "epel": "@rust-sig",
@@ -180255,6 +180300,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-halfbrown": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-hamcrest": {
             "admin": "orphan",
@@ -185766,6 +185816,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-pam-bindings": {
+            "admin": "noa",
+            "epel": "noa",
+            "fedora": "noa"
+        },
         "rust-pam-client": {
             "admin": "orphan",
             "epel": "orphan",
@@ -188800,6 +188855,26 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-rattler_conda_version": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-rattler_digest": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-rattler_macros": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-rattler_redaction": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-rav1e": {
             "admin": "decathorpe",
@@ -192020,6 +192095,11 @@
             "admin": "salimma",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-ssh-agent-client-rs": {
+            "admin": "noa",
+            "epel": "noa",
+            "fedora": "noa"
         },
         "rust-ssh-cipher": {
             "admin": "decathorpe",
@@ -195900,6 +195980,11 @@
             "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-value-trait": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-varbincode": {
             "admin": "orphan",

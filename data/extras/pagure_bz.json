@@ -10126,6 +10126,9 @@
             "landgraf",
             "rombobeorn"
         ],
+        "aura-browser": [
+            "farchord"
+        ],
         "auriferous": [
             "jwrdegoede"
         ],
@@ -77405,6 +77408,9 @@
             "dchen",
             "rjones"
         ],
+        "ocaml-out-channel-redirect": [
+            "jjames"
+        ],
         "ocaml-p3l": [
             "orphan"
         ],
@@ -77543,6 +77549,9 @@
         ],
         "ocaml-ppx-variants-conv": [
             "defolos",
+            "jjames"
+        ],
+        "ocaml-ppx_devtools": [
             "jjames"
         ],
         "ocaml-ppxfind": [
@@ -79319,6 +79328,9 @@
         "openstack-quantum": [
             "orphan"
         ],
+        "openstack-release-keyring": [
+            "stevetraylen"
+        ],
         "openstack-sahara": [
             "orphan"
         ],
@@ -79605,6 +79617,7 @@
             "orphan"
         ],
         "orangefs": [
+            "loveshack",
             "terjeros"
         ],
         "orbited": [
@@ -99878,7 +99891,7 @@
             "mooninite"
         ],
         "php-williamdes-mariadb-mysql-kbs": [
-            "remi"
+            "orphan"
         ],
         "php-xcache": [
             "orphan"
@@ -100786,6 +100799,9 @@
         "plank": [
             "filiperosset",
             "jknife"
+        ],
+        "plank-player": [
+            "farchord"
         ],
         "planner": [
             "mclasen",
@@ -109537,6 +109553,9 @@
             "eclipseo",
             "gotmax23"
         ],
+        "python-genai-prices": [
+            "msuchy"
+        ],
         "python-gencpp": [
             "orphan"
         ],
@@ -110053,7 +110072,8 @@
             "terjeros"
         ],
         "python-griffelib": [
-            "chihlee"
+            "chihlee",
+            "msuchy"
         ],
         "python-grip": [
             "orphan"
@@ -111921,7 +111941,7 @@
             "frostyx",
             "jpodivin",
             "mmassari",
-            "orphan",
+            "msuchy",
             "ttomecek"
         ],
         "python-logfire-api": [
@@ -112463,6 +112483,9 @@
             "@neuro-sig",
             "ankursinha",
             "lbazan"
+        ],
+        "python-mistralai": [
+            "msuchy"
         ],
         "python-mistralclient": [
             "@openstack-sig",
@@ -115949,6 +115972,9 @@
         "python-pyriemann": [
             "ignatenkobrain",
             "orphan"
+        ],
+        "python-pyright": [
+            "msuchy"
         ],
         "python-pyro": [
             "frantisekz",
@@ -127637,6 +127663,7 @@
         "rubygem-introspection": [
             "ignatenkobrain",
             "pvalena",
+            "rcallicotte",
             "tdawson",
             "vondruch"
         ],
@@ -132218,6 +132245,7 @@
         ],
         "rust-clock-bound": [
             "@rust-sig",
+            "masonsto",
             "shamchak"
         ],
         "rust-clock-steering": [
@@ -134656,6 +134684,10 @@
             "@rust-sig",
             "salimma"
         ],
+        "rust-file_url": [
+            "@rust-sig",
+            "orion"
+        ],
         "rust-filedescriptor": [
             "@rust-sig",
             "dcavalca"
@@ -136868,6 +136900,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-halfbrown": [
+            "@rust-sig",
+            "orion"
+        ],
         "rust-hamcrest": [
             "orphan"
         ],
@@ -138156,6 +138192,7 @@
             "music"
         ],
         "rust-jiter0.19": [
+            "@rust-sig",
             "music"
         ],
         "rust-jiter0.7": [
@@ -140041,6 +140078,7 @@
             "decathorpe"
         ],
         "rust-native-ossl": [
+            "@rust-sig",
             "abbra"
         ],
         "rust-native-ossl-sys": [
@@ -141103,6 +141141,9 @@
         "rust-pam": [
             "@rust-sig",
             "orphan"
+        ],
+        "rust-pam-bindings": [
+            "noa"
         ],
         "rust-pam-client": [
             "orphan"
@@ -143367,6 +143408,22 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-rattler_conda_version": [
+            "@rust-sig",
+            "orion"
+        ],
+        "rust-rattler_digest": [
+            "@rust-sig",
+            "orion"
+        ],
+        "rust-rattler_macros": [
+            "@rust-sig",
+            "orion"
+        ],
+        "rust-rattler_redaction": [
+            "@rust-sig",
+            "orion"
+        ],
         "rust-rav1e": [
             "@multimedia-sig",
             "@rust-sig",
@@ -143664,6 +143721,7 @@
             "music"
         ],
         "rust-reqsign-aws-core3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-aws-v4": [
@@ -143671,6 +143729,7 @@
             "music"
         ],
         "rust-reqsign-aws-v4_3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-aws-v4a": [
@@ -143682,6 +143741,7 @@
             "music"
         ],
         "rust-reqsign-azure-storage3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-command-execute-tokio": [
@@ -143717,6 +143777,7 @@
             "music"
         ],
         "rust-reqsign-google3": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqsign-http-send-reqwest": [
@@ -143748,6 +143809,7 @@
             "music"
         ],
         "rust-reqsign0.20": [
+            "@rust-sig",
             "music"
         ],
         "rust-reqwest": [
@@ -145856,6 +145918,9 @@
             "@rust-sig",
             "jordalgo",
             "salimma"
+        ],
+        "rust-ssh-agent-client-rs": [
+            "noa"
         ],
         "rust-ssh-cipher": [
             "@rust-sig",
@@ -148825,6 +148890,9 @@
         "rust-value-bag-sval2": [
             "orphan"
         ],
+        "rust-value-trait": [
+            "orion"
+        ],
         "rust-varbincode": [
             "orphan"
         ],
@@ -149591,6 +149659,7 @@
             "lecris"
         ],
         "rust-yaml_serde": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-yansi": [
