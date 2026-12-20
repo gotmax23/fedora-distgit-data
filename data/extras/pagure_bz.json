@@ -62076,7 +62076,7 @@
             "sagitter"
         ],
         "log4cxx": [
-            "thofmann"
+            "orphan"
         ],
         "log4j": [
             "devrim",
@@ -101391,6 +101391,7 @@
             "orphan"
         ],
         "pmix": [
+            "convexity",
             "limb",
             "orion"
         ],
@@ -107091,6 +107092,9 @@
         "python-cxxfilt": [
             "orphan"
         ],
+        "python-cxxheaderparser": [
+            "mikep"
+        ],
         "python-cycler": [
             "@epel-packagers-sig",
             "jonathanspw",
@@ -112383,6 +112387,9 @@
         "python-mergedeep": [
             "smani"
         ],
+        "python-meshcore": [
+            "copperi"
+        ],
         "python-meshio": [
             "@neuro-sig",
             "orphan"
@@ -115048,6 +115055,9 @@
         "python-pyModbusTCP": [
             "stevetraylen"
         ],
+        "python-py_build_cmake": [
+            "sagitter"
+        ],
         "python-py_ecc": [
             "peter"
         ],
@@ -115244,6 +115254,9 @@
             "@python-packagers-sig",
             "gotmax23",
             "music"
+        ],
+        "python-pydantic-graph": [
+            "msuchy"
         ],
         "python-pydantic-settings": [
             "@python-packagers-sig",
@@ -138195,6 +138208,9 @@
             "@rust-sig",
             "music"
         ],
+        "rust-jiter0.5": [
+            "music"
+        ],
         "rust-jiter0.7": [
             "orphan"
         ],
@@ -140963,7 +140979,7 @@
         ],
         "rust-orion": [
             "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-os-release": [
             "orphan"
@@ -141143,6 +141159,7 @@
             "orphan"
         ],
         "rust-pam-bindings": [
+            "@rust-sig",
             "noa"
         ],
         "rust-pam-client": [
@@ -143418,6 +143435,9 @@
         ],
         "rust-rattler_macros": [
             "@rust-sig",
+            "orion"
+        ],
+        "rust-rattler_networking": [
             "orion"
         ],
         "rust-rattler_redaction": [
@@ -145920,6 +145940,7 @@
             "salimma"
         ],
         "rust-ssh-agent-client-rs": [
+            "@rust-sig",
             "noa"
         ],
         "rust-ssh-cipher": [
@@ -146882,6 +146903,10 @@
         "rust-timestamped-socket": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-timsen": [
+            "@rust-sig",
+            "nguyenphi"
         ],
         "rust-tiny-bip39": [
             "@rust-sig",
@@ -148891,6 +148916,7 @@
             "orphan"
         ],
         "rust-value-trait": [
+            "@rust-sig",
             "orion"
         ],
         "rust-varbincode": [
@@ -151974,6 +152000,7 @@
             "raveit65"
         ],
         "simple-dftd3": [
+            "@scitech_sig",
             "growl"
         ],
         "simple-jndi": [

@@ -81117,9 +81117,9 @@
             "fedora": "sagitter"
         },
         "log4cxx": {
-            "admin": "thofmann",
-            "epel": "thofmann",
-            "fedora": "thofmann"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "log4j": {
             "admin": "pwouters",
@@ -140636,6 +140636,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "python-cxxheaderparser": {
+            "admin": "mikep",
+            "epel": "mikep",
+            "fedora": "mikep"
+        },
         "python-cycler": {
             "admin": "nbecker",
             "epel": "nbecker",
@@ -147616,6 +147621,11 @@
             "epel": "smani",
             "fedora": "smani"
         },
+        "python-meshcore": {
+            "admin": "copperi",
+            "epel": "copperi",
+            "fedora": "copperi"
+        },
         "python-meshio": {
             "admin": "orphan",
             "epel": "orphan",
@@ -151106,6 +151116,11 @@
             "epel": "stevetraylen",
             "fedora": "stevetraylen"
         },
+        "python-py_build_cmake": {
+            "admin": "sagitter",
+            "epel": "sagitter",
+            "fedora": "sagitter"
+        },
         "python-py_ecc": {
             "admin": "peter",
             "epel": "peter",
@@ -151375,6 +151390,11 @@
             "admin": "gotmax23",
             "epel": "gotmax23",
             "fedora": "gotmax23"
+        },
+        "python-pydantic-graph": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-pydantic-settings": {
             "admin": "gotmax23",
@@ -181971,6 +181991,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-jiter0.5": {
+            "admin": "music",
+            "epel": "music",
+            "fedora": "music"
+        },
         "rust-jiter0.7": {
             "admin": "orphan",
             "epel": "orphan",
@@ -185567,7 +185592,7 @@
             "fedora": "@rust-sig"
         },
         "rust-orion": {
-            "admin": "decathorpe",
+            "admin": "orphan",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -188867,6 +188892,11 @@
             "fedora": "orion"
         },
         "rust-rattler_macros": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-rattler_networking": {
             "admin": "orion",
             "epel": "orion",
             "fedora": "orion"
@@ -193375,6 +193405,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-timsen": {
+            "admin": "nguyenphi",
+            "epel": "nguyenphi",
+            "fedora": "nguyenphi"
         },
         "rust-tiny-bip39": {
             "admin": "lecris",
