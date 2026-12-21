@@ -82804,6 +82804,9 @@
         "perl-Chemistry-Canonicalize": [
             "rathann"
         ],
+        "perl-Chemistry-File-PDB": [
+            "rathann"
+        ],
         "perl-Chemistry-File-SMILES": [
             "rathann"
         ],
@@ -103397,6 +103400,9 @@
             "churchyard",
             "thrnciar"
         ],
+        "pypy2.7": [
+            "churchyard"
+        ],
         "pypy3": [
             "orphan"
         ],
@@ -108859,6 +108865,10 @@
         "python-ffc": [
             "zbyszek"
         ],
+        "python-ffmpeg-progress-yield": [
+            "@multimedia-sig",
+            "rathann"
+        ],
         "python-ffmpeg-python": [
             "orphan"
         ],
@@ -113747,6 +113757,9 @@
         ],
         "python-opentelemetry-resource-detector-azure": [
             "orphan"
+        ],
+        "python-opentelemetry-sdk": [
+            "sundaram123krishnan"
         ],
         "python-opentelemetry-sdk-extension-aws": [
             "orphan"
@@ -119551,6 +119564,9 @@
             "amoralej",
             "jpena"
         ],
+        "python-tinytag": [
+            "msuchy"
+        ],
         "python-tkrzw": [
             "tieugene"
         ],
@@ -120123,6 +120139,9 @@
         ],
         "python-types-paramiko": [
             "fed500"
+        ],
+        "python-types-protobuf": [
+            "msuchy"
         ],
         "python-types-psutil": [
             "limb"
@@ -138209,6 +138228,7 @@
             "music"
         ],
         "rust-jiter0.5": [
+            "@rust-sig",
             "music"
         ],
         "rust-jiter0.7": [
@@ -138573,6 +138593,13 @@
         ],
         "rust-lazy-init": [
             "orphan"
+        ],
+        "rust-lazy-regex": [
+            "orion"
+        ],
+        "rust-lazy-regex-proc_macros": [
+            "@rust-sig",
+            "orion"
         ],
         "rust-lazy_static": [
             "@rust-sig",
@@ -141411,6 +141438,9 @@
             "@rust-sig",
             "atim"
         ],
+        "rust-path_resolver": [
+            "orion"
+        ],
         "rust-pathdiff": [
             "@rust-sig",
             "decathorpe"
@@ -142374,6 +142404,10 @@
         "rust-prodash": [
             "@rust-sig",
             "blinxen"
+        ],
+        "rust-profiling": [
+            "@rust-sig",
+            "jsteffan"
         ],
         "rust-profiling-procmacros": [
             "@rust-sig",
@@ -143438,6 +143472,7 @@
             "orion"
         ],
         "rust-rattler_networking": [
+            "@rust-sig",
             "orion"
         ],
         "rust-rattler_redaction": [
@@ -148258,6 +148293,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-unsigned-varint": [
+            "msuchy"
+        ],
         "rust-untrusted": [
             "@rust-sig",
             "decathorpe"
@@ -149017,6 +149055,10 @@
         ],
         "rust-versions": [
             "orphan"
+        ],
+        "rust-vfio-bindings": [
+            "@rust-sig",
+            "dm0"
         ],
         "rust-vhost": [
             "@rust-sig",

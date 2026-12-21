@@ -109586,6 +109586,11 @@
             "epel": "rathann",
             "fedora": "rathann"
         },
+        "perl-Chemistry-File-PDB": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
         "perl-Chemistry-File-SMILES": {
             "admin": "rathann",
             "epel": "rathann",
@@ -135661,6 +135666,11 @@
             "epel": "orphan",
             "fedora": "python-maint"
         },
+        "pypy2.7": {
+            "admin": "churchyard",
+            "epel": "python-maint",
+            "fedora": "python-maint"
+        },
         "pypy3": {
             "admin": "orphan",
             "epel": "orphan",
@@ -142976,6 +142986,11 @@
             "epel": "zbyszek",
             "fedora": "zbyszek"
         },
+        "python-ffmpeg-progress-yield": {
+            "admin": "rathann",
+            "epel": "rathann",
+            "fedora": "rathann"
+        },
         "python-ffmpeg-python": {
             "admin": "orphan",
             "epel": "orphan",
@@ -149445,6 +149460,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-opentelemetry-sdk": {
+            "admin": "sundaram123krishnan",
+            "epel": "sundaram123krishnan",
+            "fedora": "sundaram123krishnan"
         },
         "python-opentelemetry-sdk-extension-aws": {
             "admin": "orphan",
@@ -157036,6 +157056,11 @@
             "epel": "amoralej",
             "fedora": "amoralej"
         },
+        "python-tinytag": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-tkrzw": {
             "admin": "tieugene",
             "epel": "tieugene",
@@ -157765,6 +157790,11 @@
             "admin": "fed500",
             "epel": "fed500",
             "fedora": "fed500"
+        },
+        "python-types-protobuf": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-types-psutil": {
             "admin": "limb",
@@ -182461,6 +182491,16 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-lazy-regex": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-lazy-regex-proc_macros": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
         "rust-lazy_static": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -186196,6 +186236,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-path_resolver": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
         "rust-pathdiff": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -187465,6 +187510,11 @@
             "admin": "blinxen",
             "epel": "blinxen",
             "fedora": "blinxen"
+        },
+        "rust-profiling": {
+            "admin": "jsteffan",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-profiling-procmacros": {
             "admin": "jsteffan",
@@ -195176,6 +195226,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-unsigned-varint": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-untrusted": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -196155,6 +196210,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-vfio-bindings": {
+            "admin": "dm0",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-vhost": {
             "admin": "slp",
