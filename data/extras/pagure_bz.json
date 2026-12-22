@@ -112979,7 +112979,7 @@
             "thofmann"
         ],
         "python-name-that-hash": [
-            "mikelo2"
+            "orphan"
         ],
         "python-nanobind": [
             "@fedora-llvm-team",
@@ -115290,6 +115290,9 @@
         ],
         "python-pydbus": [
             "m4rtink"
+        ],
+        "python-pydemumble": [
+            "mikep"
         ],
         "python-pydenticon": [
             "ignatenkobrain",
@@ -131125,6 +131128,9 @@
             "@rust-sig",
             "dcavalca"
         ],
+        "rust-bipbuffer": [
+            "msuchy"
+        ],
         "rust-biquad": [
             "@rust-sig",
             "dcavalca"
@@ -132575,7 +132581,7 @@
         ],
         "rust-const_fn": [
             "@rust-sig",
-            "orphan"
+            "kraxel"
         ],
         "rust-const_format": [
             "@rust-sig",
@@ -134089,6 +134095,9 @@
         "rust-elliptic-curve0.13": [
             "@rust-sig",
             "music"
+        ],
+        "rust-elsa": [
+            "orion"
         ],
         "rust-email-encoding": [
             "orphan"
@@ -138595,6 +138604,7 @@
             "orphan"
         ],
         "rust-lazy-regex": [
+            "@rust-sig",
             "orion"
         ],
         "rust-lazy-regex-proc_macros": [
@@ -141439,6 +141449,7 @@
             "atim"
         ],
         "rust-path_resolver": [
+            "@rust-sig",
             "orion"
         ],
         "rust-pathdiff": [
@@ -148294,6 +148305,7 @@
             "decathorpe"
         ],
         "rust-unsigned-varint": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-untrusted": [
@@ -149060,6 +149072,10 @@
             "@rust-sig",
             "dm0"
         ],
+        "rust-vfio-ioctls": [
+            "@rust-sig",
+            "dm0"
+        ],
         "rust-vhost": [
             "@rust-sig",
             "slp"
@@ -149168,6 +149184,9 @@
         ],
         "rust-void": [
             "orphan"
+        ],
+        "rust-volatile": [
+            "kraxel"
         ],
         "rust-vsimd": [
             "@rust-sig",

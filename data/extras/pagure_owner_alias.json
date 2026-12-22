@@ -98250,7 +98250,7 @@
             "slaanesh"
         ],
         "python-name-that-hash": [
-            "mikelo2"
+            "orphan"
         ],
         "python-nanobind": [
             "kkleine"
@@ -100241,6 +100241,9 @@
         ],
         "python-pydbus": [
             "m4rtink"
+        ],
+        "python-pydemumble": [
+            "mikep"
         ],
         "python-pydenticon": [
             "orphan"
@@ -114011,6 +114014,9 @@
         "rust-binfmt-dispatcher": [
             "dcavalca"
         ],
+        "rust-bipbuffer": [
+            "msuchy"
+        ],
         "rust-biquad": [
             "dcavalca"
         ],
@@ -115163,7 +115169,7 @@
             "sbrivio"
         ],
         "rust-const_fn": [
-            "orphan"
+            "kraxel"
         ],
         "rust-const_format": [
             "dcavalca"
@@ -116383,6 +116389,9 @@
         ],
         "rust-elliptic-curve0.13": [
             "music"
+        ],
+        "rust-elsa": [
+            "orion"
         ],
         "rust-email-encoding": [
             "orphan"
@@ -128402,6 +128411,9 @@
         "rust-vfio-bindings": [
             "dm0"
         ],
+        "rust-vfio-ioctls": [
+            "dm0"
+        ],
         "rust-vhost": [
             "slp"
         ],
@@ -128485,6 +128497,9 @@
         ],
         "rust-void": [
             "orphan"
+        ],
+        "rust-volatile": [
+            "kraxel"
         ],
         "rust-vsimd": [
             "salimma"

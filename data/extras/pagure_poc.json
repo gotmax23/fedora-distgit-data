@@ -148417,9 +148417,9 @@
             "fedora": "aekoroglu"
         },
         "python-name-that-hash": {
-            "admin": "mikelo2",
-            "epel": "mikelo2",
-            "fedora": "mikelo2"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "python-nanobind": {
             "admin": "kkleine",
@@ -151440,6 +151440,11 @@
             "admin": "m4rtink",
             "epel": "m4rtink",
             "fedora": "m4rtink"
+        },
+        "python-pydemumble": {
+            "admin": "mikep",
+            "epel": "mikep",
+            "fedora": "mikep"
         },
         "python-pydenticon": {
             "admin": "orphan",
@@ -172561,6 +172566,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-bipbuffer": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-biquad": {
             "admin": "dcavalca",
             "epel": "@rust-sig",
@@ -174457,7 +174467,7 @@
             "fedora": "sbrivio"
         },
         "rust-const_fn": {
-            "admin": "orphan",
+            "admin": "kraxel",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -176455,6 +176465,11 @@
             "admin": "music",
             "epel": "music",
             "fedora": "music"
+        },
+        "rust-elsa": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-email-encoding": {
             "admin": "orphan",
@@ -196216,6 +196231,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-vfio-ioctls": {
+            "admin": "dm0",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-vhost": {
             "admin": "slp",
             "epel": "slp",
@@ -196340,6 +196360,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-volatile": {
+            "admin": "kraxel",
+            "epel": "kraxel",
+            "fedora": "kraxel"
         },
         "rust-vsimd": {
             "admin": "salimma",
