@@ -75471,6 +75471,11 @@
             "epel": "decathorpe",
             "fedora": "decathorpe"
         },
+        "libgit2_2.0": {
+            "admin": "decathorpe",
+            "epel": "decathorpe",
+            "fedora": "decathorpe"
+        },
         "libglade": {
             "admin": "orphan",
             "epel": "orphan",
@@ -171936,6 +171941,11 @@
             "epel": "orphan",
             "fedora": "blinxen"
         },
+        "rust-asynchronous-codec": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-atk": {
             "admin": "orphan",
             "epel": "orphan",
@@ -172890,6 +172900,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-bp384": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-bpaf": {
             "admin": "dcavalca",
@@ -174218,6 +174233,11 @@
         },
         "rust-colorchoice": {
             "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-colorchoice-clap": {
+            "admin": "dcavalca",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -175841,6 +175861,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-derive_setters": {
+            "admin": "dcavalca",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-derive_utils": {
             "admin": "lecris",
             "epel": "@rust-sig",
@@ -176400,6 +176425,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-ed448": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-edit": {
             "admin": "jbtrystram",
@@ -177830,6 +177860,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-futures-retry": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-futures-sink": {
             "admin": "decathorpe",
@@ -182538,8 +182573,8 @@
         },
         "rust-lcov2cobertura": {
             "admin": "dcavalca",
-            "epel": "dcavalca",
-            "fedora": "dcavalca"
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
         },
         "rust-lddtree": {
             "admin": "decathorpe",
@@ -187346,6 +187381,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-proc-exit": {
+            "admin": "dcavalca",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-proc-macro-crate": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -191686,6 +191726,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-simple_spawn_blocking": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
         "rust-simplelog": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -192200,6 +192245,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-ssh-derive": {
+            "admin": "noa",
+            "epel": "noa",
+            "fedora": "noa"
         },
         "rust-ssh-encoding": {
             "admin": "decathorpe",
@@ -204090,6 +204140,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "syft": {
+            "admin": "neurowinter",
+            "epel": "neurowinter",
+            "fedora": "neurowinter"
         },
         "sylfilter": {
             "admin": "aarem",

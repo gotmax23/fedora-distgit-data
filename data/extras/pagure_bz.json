@@ -57663,6 +57663,11 @@
             "decathorpe",
             "sgallagh"
         ],
+        "libgit2_2.0": [
+            "@infra-sig",
+            "decathorpe",
+            "sgallagh"
+        ],
         "libglade": [
             "orphan"
         ],
@@ -130636,6 +130641,9 @@
             "@rust-sig",
             "blinxen"
         ],
+        "rust-asynchronous-codec": [
+            "msuchy"
+        ],
         "rust-atk": [
             "orphan"
         ],
@@ -131129,6 +131137,7 @@
             "dcavalca"
         ],
         "rust-bipbuffer": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-biquad": [
@@ -131378,6 +131387,9 @@
         ],
         "rust-boxfnonce": [
             "orphan"
+        ],
+        "rust-bp384": [
+            "larvitz"
         ],
         "rust-bpaf": [
             "@rust-sig",
@@ -132391,6 +132403,10 @@
         "rust-colorchoice": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-colorchoice-clap": [
+            "@rust-sig",
+            "dcavalca"
         ],
         "rust-colored": [
             "@rust-sig",
@@ -133604,6 +133620,10 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-derive_setters": [
+            "@rust-sig",
+            "dcavalca"
+        ],
         "rust-derive_utils": [
             "@rust-sig",
             "lecris"
@@ -134043,6 +134063,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-ed448": [
+            "larvitz"
+        ],
         "rust-edit": [
             "@rust-sig",
             "jbtrystram"
@@ -134097,6 +134120,7 @@
             "music"
         ],
         "rust-elsa": [
+            "@rust-sig",
             "orion"
         ],
         "rust-email-encoding": [
@@ -135119,6 +135143,9 @@
         ],
         "rust-futures-preview": [
             "orphan"
+        ],
+        "rust-futures-retry": [
+            "msuchy"
         ],
         "rust-futures-sink": [
             "@rust-sig",
@@ -142284,6 +142311,10 @@
             "@rust-sig",
             "salimma"
         ],
+        "rust-proc-exit": [
+            "@rust-sig",
+            "dcavalca"
+        ],
         "rust-proc-macro-crate": [
             "@rust-sig",
             "decathorpe",
@@ -145593,6 +145624,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-simple_spawn_blocking": [
+            "orion"
+        ],
         "rust-simplelog": [
             "@rust-sig",
             "decathorpe"
@@ -145992,6 +146026,9 @@
         "rust-ssh-cipher": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-ssh-derive": [
+            "noa"
         ],
         "rust-ssh-encoding": [
             "@rust-sig",
@@ -149186,6 +149223,7 @@
             "orphan"
         ],
         "rust-volatile": [
+            "@rust-sig",
             "kraxel"
         ],
         "rust-vsimd": [
@@ -154976,6 +155014,9 @@
         ],
         "syck": [
             "orphan"
+        ],
+        "syft": [
+            "neurowinter"
         ],
         "sylfilter": [
             "aarem"
