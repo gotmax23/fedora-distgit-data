@@ -12349,7 +12349,6 @@
         ],
         "buildbot": [
             "besser82",
-            "giallu",
             "ignatenkobrain",
             "limb",
             "ngompa",
@@ -25532,6 +25531,9 @@
             "salimma",
             "tagoh"
         ],
+        "fricas": [
+            "ilgrad"
+        ],
         "frinika": [
             "orphan"
         ],
@@ -32466,7 +32468,7 @@
             "orphan"
         ],
         "gnome-radio": [
-            "orphan"
+            "neelc"
         ],
         "gnome-rdp": [
             "echevemaster"
@@ -48967,7 +48969,8 @@
             "mclasen"
         ],
         "ittapi": [
-            "aekoroglu"
+            "aekoroglu",
+            "androniychuk"
         ],
         "itzam-core": [
             "limb"
@@ -106395,6 +106398,8 @@
             "fedepell"
         ],
         "python-cmarkgfm": [
+            "@infra-sig",
+            "@python-packagers-sig",
             "dcavalca",
             "romaingeissler1a",
             "salimma"
@@ -109769,7 +109774,6 @@
         ],
         "python-glfw": [
             "@neuro-sig",
-            "neelc",
             "orphan"
         ],
         "python-glob2": [
@@ -112318,6 +112322,9 @@
             "@rhel-lightspeed",
             "r0x0d"
         ],
+        "python-mcp-types": [
+            "msuchy"
+        ],
         "python-mdit-py-plugins": [
             "@python-packagers-sig",
             "kkeithle",
@@ -113452,6 +113459,9 @@
             "dmalcolm",
             "orion",
             "orphan"
+        ],
+        "python-numba": [
+            "trix"
         ],
         "python-numcodecs": [
             "@python-packagers-sig",
@@ -127104,6 +127114,7 @@
             "orphan"
         ],
         "rubygem-diffy": [
+            "ilgrad",
             "vondruch"
         ],
         "rubygem-ditz": [
@@ -130642,6 +130653,7 @@
             "blinxen"
         ],
         "rust-asynchronous-codec": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-atk": [
@@ -131389,6 +131401,7 @@
             "orphan"
         ],
         "rust-bp384": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-bpaf": [
@@ -134064,6 +134077,7 @@
             "decathorpe"
         ],
         "rust-ed448": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-edit": [
@@ -135145,6 +135159,7 @@
             "orphan"
         ],
         "rust-futures-retry": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-futures-sink": [
@@ -141498,6 +141513,9 @@
         "rust-pathsearch": [
             "orphan"
         ],
+        "rust-pbjson": [
+            "msuchy"
+        ],
         "rust-pbkdf2": [
             "@rust-sig",
             "decathorpe"
@@ -142534,6 +142552,9 @@
         ],
         "rust-prost-types0.10": [
             "orphan"
+        ],
+        "rust-prost-wkt": [
+            "msuchy"
         ],
         "rust-prost0.10": [
             "orphan"
@@ -145625,6 +145646,7 @@
             "decathorpe"
         ],
         "rust-simple_spawn_blocking": [
+            "@rust-sig",
             "orion"
         ],
         "rust-simplelog": [
@@ -146028,6 +146050,7 @@
             "decathorpe"
         ],
         "rust-ssh-derive": [
+            "@rust-sig",
             "noa"
         ],
         "rust-ssh-encoding": [

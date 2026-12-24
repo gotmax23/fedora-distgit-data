@@ -33416,6 +33416,11 @@
             "epel": "salimma",
             "fedora": "tagoh"
         },
+        "fricas": {
+            "admin": "ilgrad",
+            "epel": "ilgrad",
+            "fedora": "ilgrad"
+        },
         "frinika": {
             "admin": "orphan",
             "epel": "orphan",
@@ -42437,9 +42442,9 @@
             "fedora": "orphan"
         },
         "gnome-radio": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "neelc",
+            "epel": "neelc",
+            "fedora": "neelc"
         },
         "gnome-rdp": {
             "admin": "lbazan",
@@ -147541,6 +147546,11 @@
             "epel": "@rhel-lightspeed",
             "fedora": "@rhel-lightspeed"
         },
+        "python-mcp-types": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-mdit-py-plugins": {
             "admin": "ksurma",
             "epel": "kkeithle",
@@ -149060,6 +149070,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-numba": {
+            "admin": "trix",
+            "epel": "trix",
+            "fedora": "trix"
         },
         "python-numcodecs": {
             "admin": "qulogic",
@@ -186316,6 +186331,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-pbjson": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-pbkdf2": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -187685,6 +187705,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-prost-wkt": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-prost0.10": {
             "admin": "orphan",
