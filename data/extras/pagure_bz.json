@@ -3742,7 +3742,7 @@
         ],
         "7zip": [
             "dcavalca",
-            "salimma"
+            "orphan"
         ],
         "8088_bios": [
             "dcavalca"
@@ -48401,8 +48401,7 @@
         "intel-compute-runtime": [
             "aekoroglu",
             "androniychuk",
-            "frantisekz",
-            "rathann"
+            "frantisekz"
         ],
         "intel-dpcpp": [
             "androniychuk",
@@ -108877,7 +108876,8 @@
         ],
         "python-ffmpeg-progress-yield": [
             "@multimedia-sig",
-            "rathann"
+            "rathann",
+            "sergiomb"
         ],
         "python-ffmpeg-python": [
             "orphan"
@@ -140091,6 +140091,9 @@
             "@rust-sig",
             "tfanelli"
         ],
+        "rust-msvc-demangler": [
+            "sicherha"
+        ],
         "rust-muldiv": [
             "@rust-sig",
             "atim"
@@ -141514,6 +141517,7 @@
             "orphan"
         ],
         "rust-pbjson": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-pbkdf2": [
@@ -142554,6 +142558,7 @@
             "orphan"
         ],
         "rust-prost-wkt": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-prost0.10": [
@@ -151414,6 +151419,9 @@
         ],
         "sequeler": [
             "music"
+        ],
+        "sequence": [
+            "minfrin"
         ],
         "sequence-library": [
             "mbooth"

@@ -4702,9 +4702,9 @@
             "fedora": "orphan"
         },
         "7zip": {
-            "admin": "salimma",
-            "epel": "salimma",
-            "fedora": "salimma"
+            "admin": "orphan",
+            "epel": "orphan",
+            "fedora": "orphan"
         },
         "8088_bios": {
             "admin": "dcavalca",
@@ -64733,7 +64733,7 @@
         },
         "jack-audio-connection-kit": {
             "admin": "nphilipp",
-            "epel": "rathann",
+            "epel": "nphilipp",
             "fedora": "nphilipp"
         },
         "jack-example-tools": {
@@ -142999,7 +142999,7 @@
         "python-ffmpeg-progress-yield": {
             "admin": "rathann",
             "epel": "rathann",
-            "fedora": "rathann"
+            "fedora": "sergiomb"
         },
         "python-ffmpeg-python": {
             "admin": "orphan",
@@ -184456,6 +184456,11 @@
             "epel": "tfanelli",
             "fedora": "tfanelli"
         },
+        "rust-msvc-demangler": {
+            "admin": "sicherha",
+            "epel": "sicherha",
+            "fedora": "sicherha"
+        },
         "rust-muldiv": {
             "admin": "atim",
             "epel": "@rust-sig",
@@ -199305,6 +199310,11 @@
             "admin": "music",
             "epel": "music",
             "fedora": "music"
+        },
+        "sequence": {
+            "admin": "minfrin",
+            "epel": "minfrin",
+            "fedora": "minfrin"
         },
         "sequence-library": {
             "admin": "mbooth",
