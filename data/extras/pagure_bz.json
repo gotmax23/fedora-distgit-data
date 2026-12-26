@@ -119172,7 +119172,6 @@
             "orion"
         ],
         "python-symengine": [
-            "@xr-sig",
             "slaanesh"
         ],
         "python-sync2jira": [
@@ -140092,6 +140091,7 @@
             "tfanelli"
         ],
         "rust-msvc-demangler": [
+            "@rust-sig",
             "sicherha"
         ],
         "rust-muldiv": [
@@ -140862,7 +140862,7 @@
         ],
         "rust-oneshot": [
             "@rust-sig",
-            "orphan"
+            "msuchy"
         ],
         "rust-onig": [
             "@rust-sig",
@@ -146049,6 +146049,9 @@
         "rust-ssh-agent-client-rs": [
             "@rust-sig",
             "noa"
+        ],
+        "rust-ssh-agent-lib": [
+            "larvitz"
         ],
         "rust-ssh-cipher": [
             "@rust-sig",
@@ -155047,6 +155050,7 @@
             "orphan"
         ],
         "syft": [
+            "@go-sig",
             "neurowinter"
         ],
         "sylfilter": [
@@ -155068,7 +155072,6 @@
             "fed500"
         ],
         "symengine": [
-            "@xr-sig",
             "slaanesh"
         ],
         "symfpu": [

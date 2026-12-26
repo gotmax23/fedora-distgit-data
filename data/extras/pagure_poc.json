@@ -16728,7 +16728,7 @@
         },
         "catfish": {
             "admin": "mtasaka",
-            "epel": "mtasaka",
+            "epel": "orphan",
             "fedora": "mtasaka"
         },
         "catharsis-cormorant-fonts": {
@@ -185447,7 +185447,7 @@
             "fedora": "orion"
         },
         "rust-oneshot": {
-            "admin": "orphan",
+            "admin": "msuchy",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -192270,6 +192270,11 @@
             "admin": "noa",
             "epel": "noa",
             "fedora": "noa"
+        },
+        "rust-ssh-agent-lib": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
         },
         "rust-ssh-cipher": {
             "admin": "decathorpe",
