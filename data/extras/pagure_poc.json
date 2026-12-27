@@ -21146,6 +21146,11 @@
             "epel": "@crystal-sig",
             "fedora": "@crystal-sig"
         },
+        "crystal-db": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
+        },
         "crystal-dock": {
             "admin": "farchord",
             "epel": "farchord",
@@ -172916,6 +172921,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-bp256": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-bp384": {
             "admin": "larvitz",
             "epel": "larvitz",
@@ -172930,6 +172940,11 @@
             "admin": "dcavalca",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-bpu_trasher": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-bracoxide": {
             "admin": "salimma",
@@ -174680,6 +174695,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-countio": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-countme": {
             "admin": "decathorpe",
@@ -178296,6 +178316,11 @@
             "epel": "decathorpe",
             "fedora": "decathorpe"
         },
+        "rust-gearhash": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-gen-lsp-types": {
             "admin": "music",
             "epel": "music",
@@ -180580,6 +180605,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-heapify": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-heapless": {
             "admin": "salimma",
@@ -184422,9 +184452,9 @@
             "fedora": "xanderlent"
         },
         "rust-more-asserts": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-moxcms": {
             "admin": "decathorpe",
@@ -185581,6 +185611,11 @@
             "epel": "decathorpe",
             "fedora": "decathorpe"
         },
+        "rust-openpgp-card-state": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-openpgp-cert-d": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -185960,6 +185995,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-pam-ssh-agent": {
+            "admin": "noa",
+            "epel": "noa",
+            "fedora": "noa"
         },
         "rust-pam-sys": {
             "admin": "alebastr",
@@ -189206,6 +189246,11 @@
             "epel": "orphan",
             "fedora": "orphan"
         },
+        "rust-redb": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-redfa": {
             "admin": "wojnilowicz",
             "epel": "@rust-sig",
@@ -189615,6 +189660,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-resolvo": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-restson": {
             "admin": "orphan",
@@ -191695,6 +191745,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-simd-json": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-simd_helpers": {
             "admin": "decathorpe",
@@ -196577,9 +196632,9 @@
             "fedora": "orphan"
         },
         "rust-wasm-bindgen-shared": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-wasm-bindgen-test": {
             "admin": "orphan",
@@ -209290,6 +209345,11 @@
             "admin": "spot",
             "epel": "spot",
             "fedora": "spot"
+        },
+        "udupp": {
+            "admin": "iucar",
+            "epel": "iucar",
+            "fedora": "iucar"
         },
         "ueagle-atm4-firmware": {
             "admin": "orphan",

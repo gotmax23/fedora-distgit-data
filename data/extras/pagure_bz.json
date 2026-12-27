@@ -16402,6 +16402,10 @@
             "@crystal-sig",
             "renich"
         ],
+        "crystal-db": [
+            "@crystal-sig",
+            "renich"
+        ],
         "crystal-dock": [
             "@kde-sig",
             "farchord"
@@ -24501,6 +24505,7 @@
         ],
         "flac": [
             "ajax",
+            "cra",
             "fhrdina",
             "mclasen",
             "mlichvar",
@@ -131399,6 +131404,9 @@
         "rust-boxfnonce": [
             "orphan"
         ],
+        "rust-bp256": [
+            "larvitz"
+        ],
         "rust-bp384": [
             "@rust-sig",
             "larvitz"
@@ -131410,6 +131418,9 @@
         "rust-bpaf_derive": [
             "@rust-sig",
             "dcavalca"
+        ],
+        "rust-bpu_trasher": [
+            "msuchy"
         ],
         "rust-bracoxide": [
             "@rust-sig",
@@ -132748,6 +132759,9 @@
         ],
         "rust-counted-array": [
             "orphan"
+        ],
+        "rust-countio": [
+            "msuchy"
         ],
         "rust-countme": [
             "@rust-sig",
@@ -135446,6 +135460,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-gearhash": [
+            "msuchy"
+        ],
         "rust-gen-lsp-types": [
             "@rust-sig",
             "music"
@@ -137111,6 +137128,9 @@
         "rust-headers0.3": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-heapify": [
+            "msuchy"
         ],
         "rust-heapless": [
             "@rust-sig",
@@ -140064,7 +140084,7 @@
             "xanderlent"
         ],
         "rust-more-asserts": [
-            "orphan"
+            "msuchy"
         ],
         "rust-moxcms": [
             "@rust-sig",
@@ -140964,6 +140984,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-openpgp-card-state": [
+            "larvitz"
+        ],
         "rust-openpgp-cert-d": [
             "@rust-sig",
             "decathorpe"
@@ -141246,6 +141269,10 @@
         ],
         "rust-pam-client": [
             "orphan"
+        ],
+        "rust-pam-ssh-agent": [
+            "@rust-sig",
+            "noa"
         ],
         "rust-pam-sys": [
             "@rust-sig",
@@ -143674,6 +143701,10 @@
         "rust-recycler": [
             "orphan"
         ],
+        "rust-redb": [
+            "@rust-sig",
+            "msuchy"
+        ],
         "rust-redfa": [
             "@rust-sig",
             "wojnilowicz"
@@ -143993,6 +144024,9 @@
         "rust-resolv-conf": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-resolvo": [
+            "orion"
         ],
         "rust-restson": [
             "orphan"
@@ -145604,6 +145638,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-simd-json": [
+            "orion"
+        ],
         "rust-simd_helpers": [
             "@rust-sig",
             "decathorpe"
@@ -146051,6 +146088,7 @@
             "noa"
         ],
         "rust-ssh-agent-lib": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-ssh-cipher": [
@@ -149348,7 +149386,7 @@
             "orphan"
         ],
         "rust-wasm-bindgen-shared": [
-            "orphan"
+            "msuchy"
         ],
         "rust-wasm-bindgen-test": [
             "orphan"
@@ -158752,6 +158790,9 @@
         "udunits2": [
             "orion",
             "spot"
+        ],
+        "udupp": [
+            "iucar"
         ],
         "ueagle-atm4-firmware": [
             "orphan"
