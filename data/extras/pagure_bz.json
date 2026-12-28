@@ -22457,6 +22457,9 @@
         "erlang-rebar3-gpb": [
             "peter"
         ],
+        "erlang-rebar3-neotoma": [
+            "peter"
+        ],
         "erlang-rebar3-pc": [
             "peter"
         ],
@@ -110461,6 +110464,9 @@
         "python-httpx-aiohttp": [
             "cqi"
         ],
+        "python-httpx-retries": [
+            "peter"
+        ],
         "python-httpx-socks": [
             "ankursinha"
         ],
@@ -115277,6 +115283,9 @@
             "music",
             "nikromen"
         ],
+        "python-pydantic-ai-slim": [
+            "msuchy"
+        ],
         "python-pydantic-core": [
             "@python-packagers-sig",
             "@rust-sig",
@@ -117686,6 +117695,9 @@
             "@sca-tools-sig",
             "eclipseo",
             "gotmax23"
+        ],
+        "python-sangfor-scp": [
+            "erelbi"
         ],
         "python-sanic": [
             "blaise",
@@ -129896,6 +129908,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-alloca": [
+            "msuchy"
+        ],
         "rust-allocator-api2": [
             "@rust-sig",
             "decathorpe"
@@ -131405,6 +131420,7 @@
             "orphan"
         ],
         "rust-bp256": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-bp384": [
@@ -131420,6 +131436,7 @@
             "dcavalca"
         ],
         "rust-bpu_trasher": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-bracoxide": [
@@ -131824,6 +131841,9 @@
             "@rust-sig",
             "bgilbert"
         ],
+        "rust-carapace_spec_clap": [
+            "larvitz"
+        ],
         "rust-card-backend": [
             "@rust-sig",
             "decathorpe"
@@ -131873,6 +131893,10 @@
         "rust-cargo-insta": [
             "@rust-sig",
             "atim"
+        ],
+        "rust-cargo-llvm-cov": [
+            "@rust-sig",
+            "dcavalca"
         ],
         "rust-cargo-lock": [
             "@rust-sig",
@@ -132761,6 +132785,7 @@
             "orphan"
         ],
         "rust-countio": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-countme": [
@@ -135461,6 +135486,7 @@
             "decathorpe"
         ],
         "rust-gearhash": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-gen-lsp-types": [
@@ -137130,6 +137156,7 @@
             "decathorpe"
         ],
         "rust-heapify": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-heapless": [
@@ -139557,6 +139584,9 @@
             "@rust-sig",
             "music"
         ],
+        "rust-lz4_flex": [
+            "msuchy"
+        ],
         "rust-lzma-rs": [
             "@rust-sig",
             "music"
@@ -139920,6 +139950,9 @@
         "rust-mime_guess1": [
             "orphan"
         ],
+        "rust-mini-internal": [
+            "msuchy"
+        ],
         "rust-minicbor": [
             "@rust-sig",
             "dcavalca"
@@ -140084,6 +140117,7 @@
             "xanderlent"
         ],
         "rust-more-asserts": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-moxcms": [
@@ -140984,7 +141018,11 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-openpgp-card-ssh-agent": [
+            "larvitz"
+        ],
         "rust-openpgp-card-state": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-openpgp-cert-d": [
@@ -141020,6 +141058,10 @@
         "rust-openssl-sys": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-opentelemetry": [
+            "@rust-sig",
+            "msuchy"
         ],
         "rust-openxr": [
             "@rust-sig",
@@ -141272,7 +141314,8 @@
         ],
         "rust-pam-ssh-agent": [
             "@rust-sig",
-            "noa"
+            "noa",
+            "pbiering"
         ],
         "rust-pam-sys": [
             "@rust-sig",
@@ -142586,6 +142629,9 @@
         ],
         "rust-prost-wkt": [
             "@rust-sig",
+            "msuchy"
+        ],
+        "rust-prost-wkt-build": [
             "msuchy"
         ],
         "rust-prost0.10": [
@@ -144026,6 +144072,7 @@
             "decathorpe"
         ],
         "rust-resolvo": [
+            "@rust-sig",
             "orion"
         ],
         "rust-restson": [
@@ -145639,6 +145686,7 @@
             "decathorpe"
         ],
         "rust-simd-json": [
+            "@rust-sig",
             "orion"
         ],
         "rust-simd_helpers": [
@@ -149386,6 +149434,7 @@
             "orphan"
         ],
         "rust-wasm-bindgen-shared": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-wasm-bindgen-test": [

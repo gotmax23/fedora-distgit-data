@@ -29426,6 +29426,11 @@
             "epel": "peter",
             "fedora": "peter"
         },
+        "erlang-rebar3-neotoma": {
+            "admin": "peter",
+            "epel": "peter",
+            "fedora": "peter"
+        },
         "erlang-rebar3-pc": {
             "admin": "peter",
             "epel": "peter",
@@ -145141,6 +145146,11 @@
             "epel": "cqi",
             "fedora": "cqi"
         },
+        "python-httpx-retries": {
+            "admin": "peter",
+            "epel": "peter",
+            "fedora": "peter"
+        },
         "python-httpx-socks": {
             "admin": "ankursinha",
             "epel": "ankursinha",
@@ -151426,6 +151436,11 @@
             "epel": "gotmax23",
             "fedora": "gotmax23"
         },
+        "python-pydantic-ai-slim": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-pydantic-core": {
             "admin": "gotmax23",
             "epel": "gotmax23",
@@ -154545,6 +154560,11 @@
             "admin": "eclipseo",
             "epel": "eclipseo",
             "fedora": "eclipseo"
+        },
+        "python-sangfor-scp": {
+            "admin": "erelbi",
+            "epel": "erelbi",
+            "fedora": "erelbi"
         },
         "python-sanic": {
             "admin": "orphan",
@@ -170996,6 +171016,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-alloca": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-allocator-api2": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -173486,6 +173511,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-carapace_spec_clap": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-card-backend": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -173548,6 +173578,11 @@
         },
         "rust-cargo-insta": {
             "admin": "atim",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-cargo-llvm-cov": {
+            "admin": "dcavalca",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -183751,6 +183786,11 @@
             "epel": "music",
             "fedora": "music"
         },
+        "rust-lz4_flex": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-lzma-rs": {
             "admin": "music",
             "epel": "music",
@@ -184225,6 +184265,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "rust-mini-internal": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-minicbor": {
             "admin": "dcavalca",
@@ -185611,6 +185656,11 @@
             "epel": "decathorpe",
             "fedora": "decathorpe"
         },
+        "rust-openpgp-card-ssh-agent": {
+            "admin": "larvitz",
+            "epel": "larvitz",
+            "fedora": "larvitz"
+        },
         "rust-openpgp-card-state": {
             "admin": "larvitz",
             "epel": "larvitz",
@@ -185655,6 +185705,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-opentelemetry": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "rust-openxr": {
             "admin": "jsteffan",
@@ -187752,6 +187807,11 @@
             "fedora": "orphan"
         },
         "rust-prost-wkt": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
+        "rust-prost-wkt-build": {
             "admin": "msuchy",
             "epel": "msuchy",
             "fedora": "msuchy"
