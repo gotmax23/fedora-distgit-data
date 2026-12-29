@@ -3742,7 +3742,7 @@
         ],
         "7zip": [
             "dcavalca",
-            "orphan"
+            "neelc"
         ],
         "8088_bios": [
             "dcavalca"
@@ -16399,6 +16399,10 @@
             "orphan"
         ],
         "crystal-cookie_jar": [
+            "@crystal-sig",
+            "renich"
+        ],
+        "crystal-cryload": [
             "@crystal-sig",
             "renich"
         ],
@@ -64776,9 +64780,15 @@
         "mcomix3": [
             "mtasaka"
         ],
+        "mcp-bodhi": [
+            "peter"
+        ],
         "mcp-dap-server": [
             "@go-sig",
             "alexsaezm"
+        ],
+        "mcp-koji": [
+            "peter"
         ],
         "mcpanel": [
             "ignatenkobrain",
@@ -65261,6 +65271,9 @@
         "meshbird": [
             "@go-sig",
             "orphan"
+        ],
+        "meshcore-cli": [
+            "copperi"
         ],
         "meshlab": [
             "churchyard",
@@ -101667,6 +101680,9 @@
         "polylabel": [
             "tomh"
         ],
+        "polylib": [
+            "jjames"
+        ],
         "polymake": [
             "jjames",
             "rmattes"
@@ -112336,6 +112352,9 @@
         "python-mcp-types": [
             "msuchy"
         ],
+        "python-mdclense": [
+            "msuchy"
+        ],
         "python-mdit-py-plugins": [
             "@python-packagers-sig",
             "kkeithle",
@@ -118976,6 +118995,9 @@
         "python-standard-nntplib": [
             "@python-packagers-sig",
             "salimma"
+        ],
+        "python-standardwebhooks": [
+            "msuchy"
         ],
         "python-starlette": [
             "music",
@@ -129909,6 +129931,7 @@
             "decathorpe"
         ],
         "rust-alloca": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-allocator-api2": [
@@ -131842,6 +131865,7 @@
             "bgilbert"
         ],
         "rust-carapace_spec_clap": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-card-backend": [
@@ -139585,6 +139609,7 @@
             "music"
         ],
         "rust-lz4_flex": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-lzma-rs": [
@@ -139951,6 +139976,7 @@
             "orphan"
         ],
         "rust-mini-internal": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-minicbor": [
@@ -141019,6 +141045,7 @@
             "decathorpe"
         ],
         "rust-openpgp-card-ssh-agent": [
+            "@rust-sig",
             "larvitz"
         ],
         "rust-openpgp-card-state": [
@@ -141588,6 +141615,9 @@
         ],
         "rust-pbjson": [
             "@rust-sig",
+            "msuchy"
+        ],
+        "rust-pbjson-build": [
             "msuchy"
         ],
         "rust-pbkdf2": [
@@ -142632,6 +142662,7 @@
             "msuchy"
         ],
         "rust-prost-wkt-build": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-prost0.10": [
@@ -144626,6 +144657,9 @@
         "rust-rustls-native-certs0.7": [
             "@rust-sig",
             "decathorpe"
+        ],
+        "rust-rustls-native-ossl": [
+            "abbra"
         ],
         "rust-rustls-pemfile": [
             "@rust-sig",

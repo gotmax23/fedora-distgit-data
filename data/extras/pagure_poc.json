@@ -4702,9 +4702,9 @@
             "fedora": "orphan"
         },
         "7zip": {
-            "admin": "orphan",
-            "epel": "orphan",
-            "fedora": "orphan"
+            "admin": "neelc",
+            "epel": "neelc",
+            "fedora": "neelc"
         },
         "8088_bios": {
             "admin": "dcavalca",
@@ -21142,6 +21142,11 @@
             "fedora": "orphan"
         },
         "crystal-cookie_jar": {
+            "admin": "renich",
+            "epel": "@crystal-sig",
+            "fedora": "@crystal-sig"
+        },
+        "crystal-cryload": {
             "admin": "renich",
             "epel": "@crystal-sig",
             "fedora": "@crystal-sig"
@@ -84571,10 +84576,20 @@
             "epel": "mtasaka",
             "fedora": "mtasaka"
         },
+        "mcp-bodhi": {
+            "admin": "peter",
+            "epel": "peter",
+            "fedora": "peter"
+        },
         "mcp-dap-server": {
             "admin": "alexsaezm",
             "epel": "alexsaezm",
             "fedora": "alexsaezm"
+        },
+        "mcp-koji": {
+            "admin": "peter",
+            "epel": "peter",
+            "fedora": "peter"
         },
         "mcpanel": {
             "admin": "orphan",
@@ -85210,6 +85225,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "meshcore-cli": {
+            "admin": "copperi",
+            "epel": "copperi",
+            "fedora": "copperi"
         },
         "meshlab": {
             "admin": "churchyard",
@@ -133321,6 +133341,11 @@
             "epel": "tomh",
             "fedora": "tomh"
         },
+        "polylib": {
+            "admin": "jjames",
+            "epel": "jjames",
+            "fedora": "jjames"
+        },
         "polymake": {
             "admin": "jjames",
             "epel": "jjames",
@@ -147566,6 +147591,11 @@
             "epel": "msuchy",
             "fedora": "msuchy"
         },
+        "python-mdclense": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-mdit-py-plugins": {
             "admin": "ksurma",
             "epel": "kkeithle",
@@ -156280,6 +156310,11 @@
             "admin": "salimma",
             "epel": "salimma",
             "fedora": "salimma"
+        },
+        "python-standardwebhooks": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-starlette": {
             "admin": "music",
@@ -186436,6 +186471,11 @@
             "epel": "msuchy",
             "fedora": "msuchy"
         },
+        "rust-pbjson-build": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "rust-pbkdf2": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -190465,6 +190505,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-rustls-native-ossl": {
+            "admin": "abbra",
+            "epel": "abbra",
+            "fedora": "abbra"
         },
         "rust-rustls-pemfile": {
             "admin": "dcavalca",
