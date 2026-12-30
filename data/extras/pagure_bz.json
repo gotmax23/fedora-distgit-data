@@ -2434,6 +2434,9 @@
             "@flatpak-sig",
             "yselkowitz"
         ],
+        "retext": [
+            "yselkowitz"
+        ],
         "revelation": [
             "@flatpak-sig",
             "yselkowitz"
@@ -2560,6 +2563,9 @@
         ],
         "sqlitebrowser": [
             "@flatpak-sig",
+            "yselkowitz"
+        ],
+        "sqliteman": [
             "yselkowitz"
         ],
         "stellarium": [
@@ -7853,7 +7859,6 @@
             "suve"
         ],
         "alleyoop": [
-            "giallu",
             "orphan"
         ],
         "allgeyer-fonts": [
@@ -21604,6 +21609,9 @@
         ],
         "emacs-flycheck-pycheckers": [
             "melmorabity"
+        ],
+        "emacs-frimacs": [
+            "ilgrad"
         ],
         "emacs-goodies": [
             "sagarun",
@@ -59276,7 +59284,8 @@
         ],
         "libodiosacd": [
             "@multimedia-sig",
-            "dcavalca"
+            "dcavalca",
+            "gbcox"
         ],
         "libofa": [
             "@kde-sig",
@@ -78185,8 +78194,7 @@
         ],
         "ogmtools": [
             "@multimedia-sig",
-            "dcavalca",
-            "giallu"
+            "dcavalca"
         ],
         "ogr2osm": [
             "musuruan"
@@ -96328,8 +96336,7 @@
             "orphan"
         ],
         "php-adodb": [
-            "abompard",
-            "giallu"
+            "abompard"
         ],
         "php-akamai-open-edgegrid-auth": [
             "orphan"
@@ -108274,6 +108281,9 @@
         "python-drain3": [
             "msuchy"
         ],
+        "python-drain3-improved": [
+            "msuchy"
+        ],
         "python-drat": [
             "orphan"
         ],
@@ -112254,6 +112264,9 @@
         ],
         "python-markdown_2": [
             "orphan"
+        ],
+        "python-markdownify": [
+            "msuchy"
         ],
         "python-markups": [
             "@python-packagers-sig",
@@ -121167,6 +121180,7 @@
             "orphan"
         ],
         "python-xcffib": [
+            "dannycolin",
             "orion"
         ],
         "python-xdfile": [
@@ -124538,7 +124552,6 @@
             "orphan"
         ],
         "rawstudio": [
-            "giallu",
             "orphan"
         ],
         "rawtherapee": [
@@ -129825,6 +129838,9 @@
             "@rust-sig",
             "elmarco"
         ],
+        "rust-aes-kw0.2": [
+            "decathorpe"
+        ],
         "rust-aes-siv": [
             "@rust-sig",
             "decathorpe"
@@ -130237,6 +130253,9 @@
         "rust-argon2": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-argon2_0.5": [
+            "decathorpe"
         ],
         "rust-argparse": [
             "@rust-sig",
@@ -132391,6 +132410,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-cmac0.7": [
+            "decathorpe"
+        ],
         "rust-cmake": [
             "@rust-sig",
             "decathorpe"
@@ -132410,6 +132432,9 @@
         "rust-cms": [
             "@rust-sig",
             "kraxel"
+        ],
+        "rust-coalesced_map": [
+            "orion"
         ],
         "rust-cobs": [
             "@rust-sig",
@@ -133325,6 +133350,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-curve25519-dalek4": [
+            "decathorpe"
+        ],
         "rust-custom_derive": [
             "orphan"
         ],
@@ -133512,6 +133540,9 @@
         ],
         "rust-dbl": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-dbl0.3": [
             "decathorpe"
         ],
         "rust-dbus": [
@@ -134035,6 +134066,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-dsa0.6": [
+            "decathorpe"
+        ],
         "rust-dsl_auto_type": [
             "@rust-sig",
             "decathorpe"
@@ -134136,6 +134170,12 @@
         ],
         "rust-ed25519-dalek": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-ed25519-dalek2": [
+            "decathorpe"
+        ],
+        "rust-ed25519_2": [
             "decathorpe"
         ],
         "rust-ed448": [
@@ -138496,6 +138536,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-k256_0.13": [
+            "decathorpe"
+        ],
         "rust-k8s-openapi": [
             "@rust-sig",
             "decathorpe"
@@ -141293,8 +141336,14 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-p384_0.13": [
+            "decathorpe"
+        ],
         "rust-p521": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-p521_0.13": [
             "decathorpe"
         ],
         "rust-packaging": [
@@ -141618,6 +141667,7 @@
             "msuchy"
         ],
         "rust-pbjson-build": [
+            "@rust-sig",
             "msuchy"
         ],
         "rust-pbkdf2": [
@@ -143631,6 +143681,9 @@
             "@rust-sig",
             "decathorpe"
         ],
+        "rust-rattler_conda_types": [
+            "orion"
+        ],
         "rust-rattler_conda_version": [
             "@rust-sig",
             "orion"
@@ -144659,6 +144712,7 @@
             "decathorpe"
         ],
         "rust-rustls-native-ossl": [
+            "@rust-sig",
             "abbra"
         ],
         "rust-rustls-pemfile": [
@@ -149800,6 +149854,9 @@
         ],
         "rust-x25519-dalek": [
             "@rust-sig",
+            "decathorpe"
+        ],
+        "rust-x25519-dalek2": [
             "decathorpe"
         ],
         "rust-x509-cert": [
@@ -155359,7 +155416,6 @@
         ],
         "sysprof": [
             "@gnome-sig",
-            "giallu",
             "kalev",
             "mclasen"
         ],

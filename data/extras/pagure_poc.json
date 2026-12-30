@@ -2997,6 +2997,11 @@
             "epel": "yselkowitz",
             "fedora": "yselkowitz"
         },
+        "retext": {
+            "admin": "yselkowitz",
+            "epel": "yselkowitz",
+            "fedora": "yselkowitz"
+        },
         "revelation": {
             "admin": "yselkowitz",
             "epel": "yselkowitz",
@@ -3153,6 +3158,11 @@
             "fedora": "yselkowitz"
         },
         "sqlitebrowser": {
+            "admin": "yselkowitz",
+            "epel": "yselkowitz",
+            "fedora": "yselkowitz"
+        },
+        "sqliteman": {
             "admin": "yselkowitz",
             "epel": "yselkowitz",
             "fedora": "yselkowitz"
@@ -28235,6 +28245,11 @@
             "admin": "melmorabity",
             "epel": "melmorabity",
             "fedora": "melmorabity"
+        },
+        "emacs-frimacs": {
+            "admin": "ilgrad",
+            "epel": "ilgrad",
+            "fedora": "ilgrad"
         },
         "emacs-goodies": {
             "admin": "sagarun",
@@ -142166,6 +142181,11 @@
             "epel": "msuchy",
             "fedora": "msuchy"
         },
+        "python-drain3-improved": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
+        },
         "python-drat": {
             "admin": "orphan",
             "epel": "orphan",
@@ -147465,6 +147485,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "python-markdownify": {
+            "admin": "msuchy",
+            "epel": "msuchy",
+            "fedora": "msuchy"
         },
         "python-markups": {
             "admin": "mattia",
@@ -170926,6 +170951,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-aes-kw0.2": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-aes-siv": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -171443,6 +171473,11 @@
         },
         "rust-argon2": {
             "admin": "salimma",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-argon2_0.5": {
+            "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
@@ -174231,6 +174266,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-cmac0.7": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-cmake": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -174255,6 +174295,11 @@
             "admin": "kraxel",
             "epel": "kraxel",
             "fedora": "kraxel"
+        },
+        "rust-coalesced_map": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-cobs": {
             "admin": "music",
@@ -175471,6 +175516,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-curve25519-dalek4": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-custom_derive": {
             "admin": "orphan",
             "epel": "orphan",
@@ -175717,6 +175767,11 @@
             "fedora": "@rust-sig"
         },
         "rust-dbl": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-dbl0.3": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -176401,6 +176456,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-dsa0.6": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-dsl_auto_type": {
             "admin": "decathorpe",
             "epel": "decathorpe",
@@ -176527,6 +176587,16 @@
             "fedora": "@rust-sig"
         },
         "rust-ed25519-dalek": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-ed25519-dalek2": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-ed25519_2": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -182391,6 +182461,11 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-k256_0.13": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-k8s-openapi": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
@@ -186026,7 +186101,17 @@
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
         },
+        "rust-p384_0.13": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
         "rust-p521": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-p521_0.13": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
@@ -189155,6 +189240,11 @@
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
+        },
+        "rust-rattler_conda_types": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
         },
         "rust-rattler_conda_version": {
             "admin": "orion",
@@ -197197,6 +197287,11 @@
             "fedora": "alebastr"
         },
         "rust-x25519-dalek": {
+            "admin": "decathorpe",
+            "epel": "@rust-sig",
+            "fedora": "@rust-sig"
+        },
+        "rust-x25519-dalek2": {
             "admin": "decathorpe",
             "epel": "@rust-sig",
             "fedora": "@rust-sig"
