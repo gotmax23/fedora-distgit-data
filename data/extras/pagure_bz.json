@@ -2435,6 +2435,7 @@
             "yselkowitz"
         ],
         "retext": [
+            "@flatpak-sig",
             "yselkowitz"
         ],
         "revelation": [
@@ -2566,6 +2567,7 @@
             "yselkowitz"
         ],
         "sqliteman": [
+            "@flatpak-sig",
             "yselkowitz"
         ],
         "stellarium": [
@@ -70334,7 +70336,7 @@
             "orphan"
         ],
         "netsurf": [
-            "orphan"
+            "cheese"
         ],
         "netsurf-buildsystem": [
             "dtardon"
@@ -102333,6 +102335,7 @@
             "aekoroglu"
         ],
         "profanity": [
+            "ework",
             "fed500"
         ],
         "professor-is-missing": [
@@ -106184,6 +106187,9 @@
             "orphan",
             "pingou",
             "romaingeissler1a"
+        ],
+        "python-chainmock": [
+            "lecris"
         ],
         "python-chalice": [
             "orphan"
@@ -129839,6 +129845,7 @@
             "elmarco"
         ],
         "rust-aes-kw0.2": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-aes-siv": [
@@ -130255,6 +130262,7 @@
             "salimma"
         ],
         "rust-argon2_0.5": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-argparse": [
@@ -132411,6 +132419,7 @@
             "decathorpe"
         ],
         "rust-cmac0.7": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-cmake": [
@@ -132434,6 +132443,7 @@
             "kraxel"
         ],
         "rust-coalesced_map": [
+            "@rust-sig",
             "orion"
         ],
         "rust-cobs": [
@@ -133351,6 +133361,7 @@
             "decathorpe"
         ],
         "rust-curve25519-dalek4": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-custom_derive": [
@@ -133543,6 +133554,7 @@
             "decathorpe"
         ],
         "rust-dbl0.3": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-dbus": [
@@ -134067,6 +134079,7 @@
             "decathorpe"
         ],
         "rust-dsa0.6": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-dsl_auto_type": [
@@ -134173,9 +134186,11 @@
             "decathorpe"
         ],
         "rust-ed25519-dalek2": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-ed25519_2": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-ed448": [
@@ -138537,6 +138552,7 @@
             "decathorpe"
         ],
         "rust-k256_0.13": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-k8s-openapi": [
@@ -141337,6 +141353,7 @@
             "decathorpe"
         ],
         "rust-p384_0.13": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-p521": [
@@ -141344,6 +141361,7 @@
             "decathorpe"
         ],
         "rust-p521_0.13": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-packaging": [
@@ -143682,6 +143700,7 @@
             "decathorpe"
         ],
         "rust-rattler_conda_types": [
+            "@rust-sig",
             "orion"
         ],
         "rust-rattler_conda_version": [
@@ -149857,6 +149876,7 @@
             "decathorpe"
         ],
         "rust-x25519-dalek2": [
+            "@rust-sig",
             "decathorpe"
         ],
         "rust-x509-cert": [
@@ -162165,6 +162185,8 @@
         ],
         "wxWidgets": [
             "electricbrass",
+            "jgrulich",
+            "ngompa",
             "swt2c"
         ],
         "wxapt": [
