@@ -177111,6 +177111,11 @@
             "epel": "leo",
             "fedora": "@rust-sig"
         },
+        "rust-evdev": {
+            "admin": "seanyoung",
+            "epel": "seanyoung",
+            "fedora": "seanyoung"
+        },
         "rust-event-listener": {
             "admin": "dcavalca",
             "epel": "@rust-sig",
@@ -189257,6 +189262,11 @@
             "fedora": "orion"
         },
         "rust-rattler_digest": {
+            "admin": "orion",
+            "epel": "orion",
+            "fedora": "orion"
+        },
+        "rust-rattler_libsolv_c": {
             "admin": "orion",
             "epel": "orion",
             "fedora": "orion"
@@ -213875,6 +213885,11 @@
             "admin": "orphan",
             "epel": "orphan",
             "fedora": "orphan"
+        },
+        "wsvpn": {
+            "admin": "neelc",
+            "epel": "neelc",
+            "fedora": "neelc"
         },
         "wt": {
             "admin": "orphan",

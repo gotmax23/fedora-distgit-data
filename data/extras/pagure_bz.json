@@ -53618,7 +53618,8 @@
         ],
         "kf6-kio": [
             "@kde-sig",
-            "farchord"
+            "farchord",
+            "nitinraj"
         ],
         "kf6-kirigami": [
             "@kde-sig",
@@ -134576,6 +134577,9 @@
             "@rust-sig",
             "leo"
         ],
+        "rust-evdev": [
+            "seanyoung"
+        ],
         "rust-event-listener": [
             "@rust-sig",
             "dcavalca"
@@ -143709,6 +143713,9 @@
         ],
         "rust-rattler_digest": [
             "@rust-sig",
+            "orion"
+        ],
+        "rust-rattler_libsolv_c": [
             "orion"
         ],
         "rust-rattler_macros": [
@@ -162120,6 +162127,9 @@
         ],
         "wss4j": [
             "orphan"
+        ],
+        "wsvpn": [
+            "neelc"
         ],
         "wt": [
             "orphan"
