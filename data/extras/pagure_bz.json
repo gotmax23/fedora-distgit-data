@@ -4141,6 +4141,7 @@
         ],
         "FlightCrew": [
             "jwrdegoede",
+            "orphan",
             "sharkcz"
         ],
         "FlightGear": [
@@ -4783,7 +4784,6 @@
             "orphan"
         ],
         "PyQt4": [
-            "@kde-sig",
             "orphan",
             "than"
         ],
@@ -4878,8 +4878,7 @@
             "qulogic"
         ],
         "R-AnnotationDbi": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-AsioHeaders": [
             "@r-maint-sig",
@@ -4890,8 +4889,7 @@
             "spot"
         ],
         "R-BSgenome": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-BSgenome.Celegans.UCSC.ce2": [
             "orphan"
@@ -4908,8 +4906,7 @@
             "spot"
         ],
         "R-BiocFileCache": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-BiocGenerics": [
             "@r-maint-sig",
@@ -4924,8 +4921,7 @@
             "spot"
         ],
         "R-Biostrings": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-BufferedMatrix": [
             "@r-maint-sig",
@@ -4943,15 +4939,13 @@
             "spot"
         ],
         "R-DBItest": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-DT": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-DelayedArray": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-DynDoc": [
@@ -4966,23 +4960,22 @@
             "orphan"
         ],
         "R-GenomeInfoDb": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-GenomeInfoDbData": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-GenomicAlignments": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-GenomicFeatures": [
             "orphan"
         ],
         "R-GenomicRanges": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-IRanges": [
             "@r-maint-sig",
@@ -4997,8 +4990,7 @@
             "qulogic"
         ],
         "R-KEGGREST": [
-            "@r-maint-sig",
-            "spot"
+            "orphan"
         ],
         "R-Matrix": [
             "orphan"
@@ -5056,8 +5048,8 @@
             "ellert"
         ],
         "R-RM2": [
-            "@r-maint-sig",
-            "denisarnaud"
+            "denisarnaud",
+            "orphan"
         ],
         "R-RMariaDB": [
             "@r-maint-sig",
@@ -5118,11 +5110,11 @@
             "qulogic"
         ],
         "R-Rsamtools": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-Rsolid": [
-            "@r-maint-sig",
+            "orphan",
             "verdurin"
         ],
         "R-S4Vectors": [
@@ -5134,13 +5126,13 @@
             "iucar"
         ],
         "R-SummarizedExperiment": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-TH-data": [
-            "@r-maint-sig",
             "jamatos",
-            "moceap"
+            "moceap",
+            "orphan"
         ],
         "R-V8": [
             "@r-maint-sig",
@@ -5178,8 +5170,7 @@
             "qulogic"
         ],
         "R-argon2": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-arules": [
             "@r-maint-sig",
@@ -5225,7 +5216,7 @@
             "qulogic"
         ],
         "R-biomaRt": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-bit": [
@@ -5245,8 +5236,7 @@
             "spot"
         ],
         "R-bookdown": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-brew": [
             "@r-maint-sig",
@@ -5277,8 +5267,8 @@
             "qulogic"
         ],
         "R-car": [
-            "@r-maint-sig",
-            "jamatos"
+            "jamatos",
+            "orphan"
         ],
         "R-cellranger": [
             "@r-maint-sig",
@@ -5381,8 +5371,7 @@
             "qulogic"
         ],
         "R-devtools": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-dichromat": [
             "@r-maint-sig",
@@ -5476,8 +5465,7 @@
             "iucar"
         ],
         "R-foghorn": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-fontBitstreamVera": [
             "@r-maint-sig",
@@ -5504,8 +5492,7 @@
             "qulogic"
         ],
         "R-formattable": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-fortunes": [
             "@r-maint-sig",
@@ -5516,8 +5503,7 @@
             "qulogic"
         ],
         "R-fts": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-futile.logger": [
             "@r-maint-sig",
@@ -5548,8 +5534,7 @@
             "qulogic"
         ],
         "R-gdtools": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-gee": [
             "@r-maint-sig",
@@ -5580,8 +5565,7 @@
             "qulogic"
         ],
         "R-gh": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-git2r": [
             "@r-maint-sig",
@@ -5632,8 +5616,7 @@
             "qulogic"
         ],
         "R-haven": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-hdf5": [
             "orphan"
@@ -5672,12 +5655,10 @@
             "qulogic"
         ],
         "R-htmlwidgets": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-httpuv": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-httr": [
             "@r-maint-sig",
@@ -5831,8 +5812,7 @@
             "qulogic"
         ],
         "R-markdown": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-matrixStats": [
             "@r-maint-sig",
@@ -5847,8 +5827,7 @@
             "spot"
         ],
         "R-metaheuristicopt": [
-            "@r-maint-sig",
-            "iztokf"
+            "orphan"
         ],
         "R-microbats": [
             "@r-maint-sig",
@@ -5863,8 +5842,7 @@
             "qulogic"
         ],
         "R-miniUI": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-mlbench": [
             "@r-maint-sig",
@@ -5891,8 +5869,8 @@
             "denisarnaud"
         ],
         "R-multcomp": [
-            "@r-maint-sig",
-            "jamatos"
+            "jamatos",
+            "orphan"
         ],
         "R-multtest": [
             "orphan"
@@ -5915,11 +5893,10 @@
             "qulogic"
         ],
         "R-niarules": [
-            "@r-maint-sig",
-            "iztokf"
+            "orphan"
         ],
         "R-nws": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-nycflights13": [
@@ -5936,8 +5913,7 @@
             "qulogic"
         ],
         "R-orcutt": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-oskeyring": [
             "@r-maint-sig",
@@ -5948,8 +5924,7 @@
             "qulogic"
         ],
         "R-pak": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-parallelly": [
             "@r-maint-sig",
@@ -5964,8 +5939,7 @@
             "iztokf"
         ],
         "R-pbdRPC": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-pbdZMQ": [
             "@r-maint-sig",
@@ -5997,8 +5971,7 @@
             "qulogic"
         ],
         "R-pkgdown": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-pkgload": [
             "@r-maint-sig",
@@ -6047,8 +6020,7 @@
             "qulogic"
         ],
         "R-prettydoc": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-prettyunits": [
             "@r-maint-sig",
@@ -6067,16 +6039,14 @@
             "qulogic"
         ],
         "R-profvis": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-progress": [
             "@r-maint-sig",
             "qulogic"
         ],
         "R-promises": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-ps": [
             "@r-maint-sig",
@@ -6132,8 +6102,7 @@
             "qulogic"
         ],
         "R-readr": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-readxl": [
             "@r-maint-sig",
@@ -6156,8 +6125,7 @@
             "qulogic"
         ],
         "R-reprex": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-repurrrsive": [
             "@r-maint-sig",
@@ -6210,8 +6178,7 @@
             "loveshack"
         ],
         "R-rmarkdown": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-roxygen2": [
             "@r-maint-sig",
@@ -6231,8 +6198,7 @@
             "qulogic"
         ],
         "R-rsconnect": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-rstudioapi": [
             "@r-maint-sig",
@@ -6243,7 +6209,7 @@
             "qulogic"
         ],
         "R-rtracklayer": [
-            "@r-maint-sig",
+            "orphan",
             "spot"
         ],
         "R-rversions": [
@@ -6278,8 +6244,7 @@
             "qulogic"
         ],
         "R-servr": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-sessioninfo": [
             "@r-maint-sig",
@@ -6290,8 +6255,7 @@
             "qulogic"
         ],
         "R-shiny": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-showtext": [
             "@r-maint-sig",
@@ -6361,8 +6325,8 @@
             "qulogic"
         ],
         "R-systemfit": [
-            "@r-maint-sig",
-            "jamatos"
+            "jamatos",
+            "orphan"
         ],
         "R-systemfonts": [
             "@r-maint-sig",
@@ -6433,8 +6397,7 @@
             "qulogic"
         ],
         "R-tufte": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-tweenr": [
             "@r-maint-sig",
@@ -6457,8 +6420,7 @@
             "qulogic"
         ],
         "R-usethis": [
-            "@r-maint-sig",
-            "qulogic"
+            "orphan"
         ],
         "R-utf8": [
             "@r-maint-sig",
@@ -6485,8 +6447,8 @@
             "qulogic"
         ],
         "R-waveslim": [
-            "@r-maint-sig",
-            "jamatos"
+            "jamatos",
+            "orphan"
         ],
         "R-wavethresh": [
             "@r-maint-sig",
@@ -6814,7 +6776,6 @@
             "jjames"
         ],
         "SkyX": [
-            "@robotics-sig",
             "orphan"
         ],
         "SoQt": [
@@ -9038,7 +8999,7 @@
             "dcavalca"
         ],
         "aquamarine": [
-            "nikromen"
+            "orphan"
         ],
         "aquatone": [
             "@go-sig",
@@ -11021,7 +10982,7 @@
             "mbaldessari"
         ],
         "beignet": [
-            "orphan"
+            "ilgrad"
         ],
         "belcard": [
             "orphan"
@@ -12298,7 +12259,7 @@
             "joshstrobl"
         ],
         "budgie-screensaver": [
-            "joshstrobl"
+            "orphan"
         ],
         "budgie-session": [
             "joshstrobl"
@@ -13291,7 +13252,8 @@
             "pbrobinson"
         ],
         "celt051": [
-            "kraxel"
+            "kraxel",
+            "orphan"
         ],
         "celt071": [
             "chkr",
@@ -13665,6 +13627,7 @@
             "tejas"
         ],
         "chordii": [
+            "orphan",
             "sciurius"
         ],
         "chordpro": [
@@ -13695,8 +13658,7 @@
             "orphan"
         ],
         "chromiumos-platform": [
-            "@asahi-sig",
-            "dcavalca"
+            "orphan"
         ],
         "chronojump": [
             "orphan",
@@ -15570,7 +15532,8 @@
         ],
         "coq": [
             "amdunn",
-            "jjames"
+            "jjames",
+            "orphan"
         ],
         "corebird": [
             "orphan"
@@ -16086,16 +16049,13 @@
             "orphan"
         ],
         "cri-o1.30": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-o1.31": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-o1.32": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-o1.33": [
             "@go-sig",
@@ -16135,16 +16095,13 @@
             "orphan"
         ],
         "cri-tools1.30": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-tools1.31": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-tools1.32": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "cri-tools1.33": [
             "@go-sig",
@@ -16425,7 +16382,15 @@
             "@crystal-sig",
             "renich"
         ],
+        "crystal-http-client-digest_auth": [
+            "@crystal-sig",
+            "renich"
+        ],
         "crystal-lang": [
+            "@crystal-sig",
+            "renich"
+        ],
+        "crystal-pg": [
             "@crystal-sig",
             "renich"
         ],
@@ -16445,6 +16410,10 @@
         ],
         "crystal-stacker-themes": [
             "jwrdegoede"
+        ],
+        "crystal-tartrazine": [
+            "@crystal-sig",
+            "renich"
         ],
         "crystalspace": [
             "jwrdegoede",
@@ -17445,11 +17414,7 @@
             "topazus"
         ],
         "deepin-daemon": [
-            "@deepinde-sig",
-            "@go-sig",
-            "cheeselee",
-            "orphan",
-            "zsun"
+            "orphan"
         ],
         "deepin-dbus-generator": [
             "orphan"
@@ -17467,11 +17432,8 @@
             "orphan"
         ],
         "deepin-dock": [
-            "@deepinde-sig",
-            "cheeselee",
             "orphan",
-            "topazus",
-            "zsun"
+            "topazus"
         ],
         "deepin-draw": [
             "@deepinde-sig",
@@ -17600,10 +17562,7 @@
             "zsun"
         ],
         "deepin-screenshot": [
-            "@deepinde-sig",
-            "cheeselee",
-            "orphan",
-            "zsun"
+            "orphan"
         ],
         "deepin-session-shell": [
             "@deepinde-sig",
@@ -18321,7 +18280,7 @@
             "orphan"
         ],
         "distro-info-data": [
-            "slaanesh"
+            "orphan"
         ],
         "distrobox": [
             "alciregi"
@@ -19036,7 +18995,7 @@
             "mkoncek"
         ],
         "dolfin": [
-            "zbyszek"
+            "orphan"
         ],
         "dolphin": [
             "@kde-sig",
@@ -19636,6 +19595,7 @@
         ],
         "drupal7": [
             "jsmith",
+            "orphan",
             "siwinski"
         ],
         "drupal7-active_tags": [
@@ -20282,7 +20242,6 @@
             "orphan"
         ],
         "dwayland": [
-            "@deepinde-sig",
             "orphan"
         ],
         "dwb": [
@@ -21478,7 +21437,7 @@
             "orphan"
         ],
         "elpa": [
-            "growl"
+            "orphan"
         ],
         "elph": [
             "c4chris",
@@ -22459,6 +22418,7 @@
         ],
         "erlang-rebar": [
             "jeckersb",
+            "orphan",
             "peter"
         ],
         "erlang-rebar3": [
@@ -23339,8 +23299,7 @@
             "orphan"
         ],
         "fb303": [
-            "dcavalca",
-            "salimma"
+            "orphan"
         ],
         "fbb": [
             "jskarvad"
@@ -24559,12 +24518,7 @@
             "hobbes1069"
         ],
         "flang": [
-            "@fedora-llvm-team",
-            "kkleine",
-            "nikic",
-            "sergesanspaille",
-            "tstellar",
-            "tuliom"
+            "orphan"
         ],
         "flann": [
             "lrossett",
@@ -26565,7 +26519,6 @@
             "ajschorr"
         ],
         "gazebo": [
-            "@robotics-sig",
             "cottsay",
             "orphan"
         ],
@@ -26627,7 +26580,7 @@
             "orphan"
         ],
         "gcc14": [
-            "jakub"
+            "orphan"
         ],
         "gcc15": [
             "jakub"
@@ -27529,7 +27482,7 @@
         ],
         "ggz-base-libs": [
             "jwrdegoede",
-            "limb"
+            "orphan"
         ],
         "ggz-client-libs": [
             "orphan"
@@ -28387,7 +28340,6 @@
             "petersen"
         ],
         "ghc-derive": [
-            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -28743,7 +28695,6 @@
             "petersen"
         ],
         "ghc-gtk2hs": [
-            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -29168,7 +29119,6 @@
             "petersen"
         ],
         "ghc-ltk": [
-            "@haskell-lang-sig",
             "narasim",
             "orphan"
         ],
@@ -29326,7 +29276,6 @@
             "dshea"
         ],
         "ghc-neither": [
-            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -29462,7 +29411,6 @@
             "petersen"
         ],
         "ghc-paths": [
-            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -29545,7 +29493,6 @@
             "petersen"
         ],
         "ghc-process-leksah": [
-            "@haskell-lang-sig",
             "narasim",
             "orphan",
             "petersen"
@@ -29635,7 +29582,6 @@
             "petersen"
         ],
         "ghc-regexpr": [
-            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -30077,7 +30023,6 @@
             "petersen"
         ],
         "ghc-time": [
-            "@haskell-lang-sig",
             "orphan",
             "petersen"
         ],
@@ -30115,7 +30060,6 @@
             "qulogic"
         ],
         "ghc-transformers": [
-            "@haskell-lang-sig",
             "mathstuf",
             "orphan"
         ],
@@ -30308,9 +30252,7 @@
             "petersen"
         ],
         "ghc-with-location": [
-            "@haskell-lang-sig",
-            "petersen",
-            "qulogic"
+            "orphan"
         ],
         "ghc-wizards": [
             "@haskell-lang-sig",
@@ -31281,7 +31223,6 @@
             "rishi"
         ],
         "glide": [
-            "@go-sig",
             "orphan"
         ],
         "glimmer": [
@@ -33143,7 +33084,7 @@
             "mikep"
         ],
         "gnupg1": [
-            "bcl"
+            "orphan"
         ],
         "gnupg2": [
             "@crypto-team",
@@ -33206,9 +33147,8 @@
             "orphan"
         ],
         "go-bindata": [
-            "@go-sig",
-            "eclipseo",
-            "jchaloup"
+            "jchaloup",
+            "orphan"
         ],
         "go-chromecast": [
             "@go-sig",
@@ -33453,11 +33393,9 @@
             "orphan"
         ],
         "golang-cloud-google-auth": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-bigquery": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-cloudtasks": [
@@ -33475,30 +33413,24 @@
             "orphan"
         ],
         "golang-cloud-google-datastore": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-firestore": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-iam": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-kms": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-logging": [
             "orphan"
         ],
         "golang-cloud-google-longrunning": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-monitoring": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-osconfig": [
@@ -33509,7 +33441,6 @@
             "orphan"
         ],
         "golang-cloud-google-secretmanager": [
-            "@go-sig",
             "orphan"
         ],
         "golang-cloud-google-spanner": [
@@ -33521,7 +33452,6 @@
             "orphan"
         ],
         "golang-cloud-google-trace": [
-            "@go-sig",
             "orphan"
         ],
         "golang-code-cloudfoundry-bytefmt": [
@@ -33553,23 +33483,19 @@
             "orphan"
         ],
         "golang-contrib-opencensus-exporter-aws": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-contrib-opencensus-exporter-ocagent": [
-            "@go-sig",
             "orphan"
         ],
         "golang-contrib-opencensus-exporter-prometheus": [
             "orphan"
         ],
         "golang-contrib-opencensus-exporter-stackdriver": [
-            "@go-sig",
             "orphan"
         ],
         "golang-contrib-opencensus-integrations-ocsql": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-contrib-opencensus-resource": [
             "@go-sig",
@@ -33583,12 +33509,8 @@
             "orphan"
         ],
         "golang-deepin-go-lib": [
-            "@deepinde-sig",
-            "@go-sig",
-            "cheeselee",
             "orphan",
-            "topazus",
-            "zsun"
+            "topazus"
         ],
         "golang-dmitri-shuralyov-html-belt": [
             "orphan"
@@ -33814,8 +33736,6 @@
             "orphan"
         ],
         "golang-github-aclements-moremath": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-acme-lego": [
@@ -33826,18 +33746,15 @@
             "orphan"
         ],
         "golang-github-acobaugh-osrelease": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-adalogics-fuzz-headers": [
             "orphan"
         ],
         "golang-github-adamslevy-jsonrpc2_14": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-adrg-xdg": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-adrianmo-nmea": [
@@ -33847,14 +33764,10 @@
             "orphan"
         ],
         "golang-github-aead-chacha20": [
-            "@go-sig",
-            "eclipseo",
-            "jchaloup"
+            "orphan"
         ],
         "golang-github-aead-poly1305": [
-            "@go-sig",
-            "eclipseo",
-            "jchaloup"
+            "orphan"
         ],
         "golang-github-afex-hystrix": [
             "@go-sig",
@@ -33883,7 +33796,6 @@
             "orphan"
         ],
         "golang-github-akamai-akamaiopen-edgegrid": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-akamensky-argparse": [
@@ -33921,14 +33833,10 @@
             "orphan"
         ],
         "golang-github-alecaivazis-survey-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-alecthomas-assert": [
-            "@deepinde-sig",
-            "@go-sig",
-            "orphan",
-            "zsun"
+            "orphan"
         ],
         "golang-github-alecthomas-assert-2": [
             "@go-sig",
@@ -33943,10 +33851,7 @@
             "orphan"
         ],
         "golang-github-alecthomas-colour": [
-            "@deepinde-sig",
-            "@go-sig",
-            "qulogic",
-            "zsun"
+            "orphan"
         ],
         "golang-github-alecthomas-kingpin": [
             "orphan"
@@ -33998,11 +33903,9 @@
             "orphan"
         ],
         "golang-github-alibabacloud-debug": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-alibabacloud-tea": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-alicebob-gopher-json": [
@@ -34016,11 +33919,9 @@
             "orphan"
         ],
         "golang-github-aliyun-cli": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-aliyun-credentials": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-aliyun-oss-sdk": [
@@ -34028,7 +33929,6 @@
             "orphan"
         ],
         "golang-github-aliyun-ossutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-allan-simon-singleinstance": [
@@ -34041,7 +33941,6 @@
             "solopasha"
         ],
         "golang-github-alyu-configparser": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-anacrolix-dms": [
@@ -34051,7 +33950,6 @@
             "orphan"
         ],
         "golang-github-anacrolix-log": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-anacrolix-missinggo": [
@@ -34071,7 +33969,6 @@
             "orphan"
         ],
         "golang-github-andreaskoch-fswatch": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-andrew-d-termutil": [
@@ -34103,7 +34000,6 @@
             "orphan"
         ],
         "golang-github-antchfx-htmlquery": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-antchfx-jsonquery": [
@@ -34111,7 +34007,6 @@
             "orphan"
         ],
         "golang-github-antchfx-xmlquery": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-antchfx-xpath": [
@@ -34132,11 +34027,9 @@
             "orphan"
         ],
         "golang-github-apache-arrow15": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-apache-beam-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-apache-openwhisk-client": [
@@ -34222,12 +34115,10 @@
             "orphan"
         ],
         "golang-github-armon-gomdb": [
-            "@go-sig",
-            "eclipseo",
-            "jchaloup"
+            "jchaloup",
+            "orphan"
         ],
         "golang-github-armon-metrics": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-armon-proxyproto": [
@@ -34287,7 +34178,6 @@
             "orphan"
         ],
         "golang-github-avast-retry4": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-aviddiviner-murmur": [
@@ -34312,7 +34202,6 @@
             "orphan"
         ],
         "golang-github-aws-smithy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-awslabs-aws-multi-module-repository-tools": [
@@ -34336,7 +34225,6 @@
             "qulogic"
         ],
         "golang-github-aymanbagabas-osc52": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-amqp": [
@@ -34360,7 +34248,6 @@
             "orphan"
         ],
         "golang-github-azure-pipeline": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk": [
@@ -34368,15 +34255,12 @@
             "orphan"
         ],
         "golang-github-azure-sdk-azcore": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk-azidentity": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk-internal": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk-resourcemanager-dns-armdns": [
@@ -34386,22 +34270,18 @@
             "orphan"
         ],
         "golang-github-azure-sdk-resourcemanager-resourcegraph-armresourcegraph": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk-storage-azblob": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azure-sdk-storage-azfile": [
             "orphan"
         ],
         "golang-github-azure-service-bus": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-azure-storage-blob": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-azuread-microsoft-authentication-library": [
@@ -34429,7 +34309,6 @@
             "orphan"
         ],
         "golang-github-beevik-ntp": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-benbjohnson-clock": [
@@ -34454,79 +34333,60 @@
             "orphan"
         ],
         "golang-github-bep-clock": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-clocks": [
             "@go-sig",
             "mikep"
         ],
         "golang-github-bep-debounce": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-bep-gitmap": [
-            "@go-sig",
             "athoscr",
-            "fale"
+            "orphan"
         ],
         "golang-github-bep-goat": [
-            "@epel-packagers-sig",
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-godartsass": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-godartsass2": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-golibsass": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-bep-gowebp": [
-            "@epel-packagers-sig",
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-helpers": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-imagemeta": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-inflect": [
             "orphan"
         ],
         "golang-github-bep-lazycache": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-logg": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-mclib": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-overlayfs": [
-            "@epel-packagers-sig",
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-simplecobra": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-bep-tmc": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-bep-tocss": [
             "orphan"
@@ -34602,8 +34462,7 @@
             "orphan"
         ],
         "golang-github-blackfireio-osinfo": [
-            "@go-sig",
-            "principis"
+            "orphan"
         ],
         "golang-github-blakesmith-ar": [
             "@go-sig",
@@ -34619,7 +34478,6 @@
             "eclipseo"
         ],
         "golang-github-bmatcuk-doublestar-3": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-bmatcuk-doublestar-4": [
@@ -34662,7 +34520,6 @@
             "orphan"
         ],
         "golang-github-bradenhilton-cityhash": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-bradenhilton-mozillainstallhash": [
@@ -34676,8 +34533,7 @@
             "orphan"
         ],
         "golang-github-bradfitz-iter": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-bradfitz-smtpd": [
             "orphan"
@@ -34691,7 +34547,6 @@
             "orphan"
         ],
         "golang-github-brunnre8-notmuch": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-brunoscheufler-aws-ecs-metadata": [
@@ -34723,8 +34578,7 @@
             "orphan"
         ],
         "golang-github-buger-goterm": [
-            "@go-sig",
-            "mhayden"
+            "orphan"
         ],
         "golang-github-buger-jsonparser": [
             "orphan"
@@ -34742,12 +34596,10 @@
             "orphan"
         ],
         "golang-github-burntsushi-graphics": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-burntsushi-locker": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-burntsushi-toml": [
             "@go-sig",
@@ -34777,11 +34629,9 @@
             "eclipseo"
         ],
         "golang-github-c2h5oh-datasize": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-c4milo-unpackit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cactus-statsd-client": [
@@ -34817,8 +34667,7 @@
             "orphan"
         ],
         "golang-github-caspr-io-yamlpath": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-github-cbroglie-mapstructure": [
             "orphan"
@@ -34836,15 +34685,12 @@
             "orphan"
         ],
         "golang-github-cenkalti-backoff5": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-census-instrumentation-opencensus-proto": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-census-instrumentation-opencensus-proto-0.2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cention-sany-utf7": [
@@ -34870,7 +34716,6 @@
             "eclipseo"
         ],
         "golang-github-chainguard-dev-git-urls": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-chappjc-logrus-prefix": [
@@ -34882,23 +34727,18 @@
             "qulogic"
         ],
         "golang-github-charmbracelet-bubbles": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-charmbracelet-bubbletea": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-charmbracelet-glamour": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-charmbracelet-harmonica": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-charmbracelet-lipgloss": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-chaseadamsio-goorgeous": [
@@ -34921,8 +34761,7 @@
             "orphan"
         ],
         "golang-github-cheggaaa-pb-3": [
-            "@go-sig",
-            "mhayden"
+            "orphan"
         ],
         "golang-github-chewxy-hm": [
             "@go-sig",
@@ -34937,12 +34776,10 @@
             "orphan"
         ],
         "golang-github-chi-cors": [
-            "@go-sig",
-            "yanqiyu"
+            "orphan"
         ],
         "golang-github-chi-render": [
-            "@go-sig",
-            "yanqiyu"
+            "orphan"
         ],
         "golang-github-chifflier-nfqueue": [
             "@go-sig",
@@ -35012,7 +34849,6 @@
             "orphan"
         ],
         "golang-github-civo-civogo": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-clbanning-mxj": [
@@ -35024,26 +34860,22 @@
             "orphan"
         ],
         "golang-github-cli-browser": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cli-crypto": [
             "orphan"
         ],
         "golang-github-cli-gh": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cli-oauth": [
             "orphan"
         ],
         "golang-github-cli-safeexec": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cli-shurcool-graphql": [
-            "@go-sig",
-            "jdoss"
+            "orphan"
         ],
         "golang-github-clickhouse": [
             "@go-sig",
@@ -35097,15 +34929,12 @@
             "eclipseo"
         ],
         "golang-github-cncf-udpa": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cncf-xds": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cnf-structhash": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cockroachdb-apd": [
@@ -35115,9 +34944,8 @@
             "orphan"
         ],
         "golang-github-cockroachdb-cmux": [
-            "@go-sig",
-            "eclipseo",
-            "jchaloup"
+            "jchaloup",
+            "orphan"
         ],
         "golang-github-cockroachdb-cockroach": [
             "orphan"
@@ -35131,7 +34959,6 @@
             "orphan"
         ],
         "golang-github-cockroachdb-errors": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cockroachdb-gostdlib": [
@@ -35153,7 +34980,6 @@
             "orphan"
         ],
         "golang-github-cockroachdb-sentry": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cockroachdb-ttycolor": [
@@ -35196,8 +35022,7 @@
             "orphan"
         ],
         "golang-github-container-storage-interface-spec": [
-            "@go-sig",
-            "alexsaezm"
+            "orphan"
         ],
         "golang-github-containerd": [
             "orphan"
@@ -35219,7 +35044,6 @@
             "orphan"
         ],
         "golang-github-containerd-cni": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-containerd-console": [
@@ -35245,8 +35069,7 @@
             "orphan"
         ],
         "golang-github-containerd-nri": [
-            "@go-sig",
-            "copperi"
+            "orphan"
         ],
         "golang-github-containerd-runc": [
             "@go-sig",
@@ -35263,7 +35086,6 @@
             "orphan"
         ],
         "golang-github-containerd-zfs": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-containernetworking-cni": [
@@ -35320,7 +35142,6 @@
             "orphan"
         ],
         "golang-github-coreos-oidc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-coreos-pkg": [
@@ -35341,11 +35162,9 @@
             "dcavalca"
         ],
         "golang-github-corpix-uarand": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cosiner-argv": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cosmos72-gomacro": [
@@ -35421,15 +35240,12 @@
             "eclipseo"
         ],
         "golang-github-cupcake-rdb": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cyberdelia-metrics-graphite": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-github-cyberdotgent-route3270": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-cyphar-filepath-securejoin": [
@@ -35506,8 +35322,7 @@
             "eclipseo"
         ],
         "golang-github-danwakefield-fnmatch": [
-            "@go-sig",
-            "athoscr"
+            "orphan"
         ],
         "golang-github-data-dog-godog": [
             "orphan"
@@ -35524,8 +35339,7 @@
             "alexsaezm"
         ],
         "golang-github-datadog-golz4": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-datadog-sketches": [
             "orphan"
@@ -35537,7 +35351,6 @@
             "orphan"
         ],
         "golang-github-dave-jennifer": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-davecgh-go-spew": [
@@ -35549,8 +35362,7 @@
             "mikelo2"
         ],
         "golang-github-davecgh-xdr": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-daviddengcn-algs": [
             "@go-sig",
@@ -35561,7 +35373,6 @@
             "qulogic"
         ],
         "golang-github-daviddengcn-colortext": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-daviddengcn-go-colortext": [
@@ -35575,8 +35386,6 @@
             "orphan"
         ],
         "golang-github-dchest-safefile": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-dchest-siphash": [
@@ -35604,8 +35413,6 @@
             "orphan"
         ],
         "golang-github-delve-liner": [
-            "@go-sig",
-            "alexsaezm",
             "orphan"
         ],
         "golang-github-denisbrodbeck-machineid": [
@@ -35645,7 +35452,6 @@
             "orphan"
         ],
         "golang-github-derekparker-trie": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-devigned-tab": [
@@ -35694,7 +35500,6 @@
             "orphan"
         ],
         "golang-github-digitalocean-godo": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -35704,12 +35509,10 @@
             "orphan"
         ],
         "golang-github-direnv-dotenv": [
-            "@go-sig",
-            "logic"
+            "orphan"
         ],
         "golang-github-disintegration-gift": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-disintegration-imaging": [
             "@deepinde-sig",
@@ -35732,16 +35535,12 @@
             "qulogic"
         ],
         "golang-github-djherbis-buffer": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-djherbis-nio": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-djherbis-times": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-dlasky-gotk3-layershell": [
@@ -35753,8 +35552,7 @@
             "athoscr"
         ],
         "golang-github-dlintw-goconf": [
-            "@go-sig",
-            "renich"
+            "orphan"
         ],
         "golang-github-dnaeon-vcr": [
             "@go-sig",
@@ -35762,7 +35560,6 @@
             "orphan"
         ],
         "golang-github-dnsimple": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-docker": [
@@ -35828,15 +35625,12 @@
             "orphan"
         ],
         "golang-github-docker-slim-uilive": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-docker-slim-uiprogress": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-docker-slim-update": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-docker-spdystream": [
@@ -35857,7 +35651,6 @@
             "orphan"
         ],
         "golang-github-dominikbraun-graph": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-dop251-scsu": [
@@ -35867,7 +35660,6 @@
             "orphan"
         ],
         "golang-github-dpotapov-spnego": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-dravenk-webthing": [
@@ -35878,20 +35670,15 @@
             "yanqiyu"
         ],
         "golang-github-dropbox-sdk-unofficial": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-droundy-goopt": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-dsnet-compress": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-dsnet-golib": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-duosecurity-duo-api": [
@@ -35912,7 +35699,6 @@
             "mikelo2"
         ],
         "golang-github-dustinkirkland-petname": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-dustmop-soup": [
@@ -35941,7 +35727,6 @@
             "orphan"
         ],
         "golang-github-ebitengine-purego": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-eclesh-welford": [
@@ -35949,7 +35734,6 @@
             "dcavalca"
         ],
         "golang-github-eclipse-paho-mqtt": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-edoardottt-golazy": [
@@ -35967,8 +35751,7 @@
             "orphan"
         ],
         "golang-github-edwvee-exiffix": [
-            "@go-sig",
-            "solopasha"
+            "orphan"
         ],
         "golang-github-eknkc-amber": [
             "@go-sig",
@@ -35993,8 +35776,7 @@
             "orphan"
         ],
         "golang-github-elithrar-simple-scrypt": [
-            "@go-sig",
-            "saluki"
+            "orphan"
         ],
         "golang-github-elliotchance-orderedmap": [
             "@go-sig",
@@ -36006,22 +35788,18 @@
             "orphan"
         ],
         "golang-github-ema-qdisc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-emersion-imap": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-emersion-imap-idle": [
             "orphan"
         ],
         "golang-github-emersion-imap-sortthread": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-emersion-maildir": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-emersion-mbox": [
@@ -36038,7 +35816,6 @@
             "orphan"
         ],
         "golang-github-emersion-pgpmail": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-emersion-sasl": [
@@ -36112,7 +35889,6 @@
             "alexsaezm"
         ],
         "golang-github-ettle-strcase": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-euank-kmsg-parser": [
@@ -36129,8 +35905,7 @@
             "mikep"
         ],
         "golang-github-evanw-esbuild-0.8.20": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-evilsocket-islazy": [
             "@go-sig",
@@ -36148,7 +35923,6 @@
             "eclipseo"
         ],
         "golang-github-exponent-io-jsonpath": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-facebook-ent": [
@@ -36189,8 +35963,7 @@
             "orphan"
         ],
         "golang-github-facebookgo-subset": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-facebookincubator-contest": [
             "@go-sig",
@@ -36219,15 +35992,12 @@
             "orphan"
         ],
         "golang-github-facette-natsort": [
-            "@go-sig",
-            "skitt"
+            "orphan"
         ],
         "golang-github-fanliao-promise": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-fatih-camelcase": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-fatih-color": [
@@ -36245,8 +36015,7 @@
             "orphan"
         ],
         "golang-github-fatih-structs": [
-            "@go-sig",
-            "logic"
+            "orphan"
         ],
         "golang-github-fd0-termstatus": [
             "@go-sig",
@@ -36261,7 +36030,6 @@
             "alexsaezm"
         ],
         "golang-github-fluent-logger": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-flynn-go-shlex": [
@@ -36273,14 +36041,12 @@
             "jchaloup"
         ],
         "golang-github-flynn-noise": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-github-flynn-shlex": [
             "orphan"
         ],
         "golang-github-fnproject-fdk": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-fogleman-gg": [
@@ -36324,7 +36090,6 @@
             "eclipseo"
         ],
         "golang-github-frostbyte73-core": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-fsnotify": [
@@ -36369,7 +36134,6 @@
             "orphan"
         ],
         "golang-github-gatherstars-com-jwz": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gdamore-encoding": [
@@ -36401,7 +36165,6 @@
             "orphan"
         ],
         "golang-github-gehirninc-crypt": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gengo-grpc-gateway": [
@@ -36409,14 +36172,12 @@
             "orphan"
         ],
         "golang-github-genuinetools-pkg": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-geo": [
             "orphan"
         ],
         "golang-github-geoffgarside-ber": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-getkin-kin-openapi": [
@@ -36430,7 +36191,6 @@
             "orphan"
         ],
         "golang-github-getsentry-sentry": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-geziyor": [
@@ -36465,7 +36225,6 @@
             "orphan"
         ],
         "golang-github-git-5": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-git-billy-5": [
@@ -36484,26 +36243,22 @@
             "orphan"
         ],
         "golang-github-git-lfs-gitobj-2": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-git-lfs-netrc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-git-lfs-ntlm": [
             "orphan"
         ],
         "golang-github-git-lfs-pktline": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-git-lfs-wildmatch": [
             "orphan"
         ],
         "golang-github-git-lfs-wildmatch-2": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-github-ssdb-gossdb": [
             "orphan"
@@ -36521,7 +36276,6 @@
             "orphan"
         ],
         "golang-github-glendc-gopher-json": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gliderlabs-ssh": [
@@ -36583,8 +36337,7 @@
             "athoscr"
         ],
         "golang-github-gobuffalo-flect": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-gobuffalo-here": [
             "@go-sig",
@@ -36627,7 +36380,6 @@
             "jrische"
         ],
         "golang-github-gocolly-colly-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gocomply-scap": [
@@ -36651,8 +36403,7 @@
             "orphan"
         ],
         "golang-github-gofri-ratelimit": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gofrs-flock": [
             "@go-sig",
@@ -36669,7 +36420,6 @@
             "orphan"
         ],
         "golang-github-gogo-googleapis": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gogo-protobuf": [
@@ -36677,7 +36427,6 @@
             "orphan"
         ],
         "golang-github-gogo-status": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gogs-chardet": [
@@ -36685,16 +36434,13 @@
             "orphan"
         ],
         "golang-github-gohugoio-hashstructure": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gohugoio-httpcache": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gohugoio-hugo-goldmark-extensions": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gohugoio-locales": [
             "@epel-packagers-sig",
@@ -36702,9 +36448,7 @@
             "mikep"
         ],
         "golang-github-gohugoio-localescompressed": [
-            "@epel-packagers-sig",
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gohugoio-testmodbuilder": [
             "orphan"
@@ -36723,8 +36467,7 @@
             "orphan"
         ],
         "golang-github-gokillers-libsodium": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-gokyle-twofactor": [
             "@go-sig",
@@ -36814,7 +36557,6 @@
             "orphan"
         ],
         "golang-github-google-cel-spec": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-google-certificate-transparency": [
@@ -36880,7 +36622,6 @@
             "jjelen"
         ],
         "golang-github-google-jsonnet": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-google-martian": [
@@ -36891,8 +36632,7 @@
             "orphan"
         ],
         "golang-github-google-nftables": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-google-pprof": [
             "@go-sig",
@@ -36912,8 +36652,7 @@
             "orphan"
         ],
         "golang-github-google-replayers": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-google-s2a": [
             "@go-sig",
@@ -36938,7 +36677,6 @@
             "orphan"
         ],
         "golang-github-google-trillian": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-google-tspi": [
@@ -36949,7 +36687,6 @@
             "eclipseo"
         ],
         "golang-github-google-wire": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-googleapis-enterprise-certificate-proxy": [
@@ -36957,8 +36694,6 @@
             "orphan"
         ],
         "golang-github-googleapis-gax": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-googleapis-gnostic": [
@@ -36990,11 +36725,9 @@
             "orphan"
         ],
         "golang-github-gophercloud": [
-            "@go-sig",
-            "alexsaezm"
+            "orphan"
         ],
         "golang-github-gophercloud-utils": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-gophercloud2": [
@@ -37052,8 +36785,7 @@
             "orphan"
         ],
         "golang-github-gorp-3": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-gosexy-gettext": [
             "@go-sig",
@@ -37092,8 +36824,6 @@
             "alexsaezm"
         ],
         "golang-github-gregjones-httpcache": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-groupcache": [
@@ -37101,7 +36831,6 @@
             "orphan"
         ],
         "golang-github-grpc-ecosystem-gateway": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-grpc-ecosystem-gateway-2": [
@@ -37138,8 +36867,7 @@
             "orphan"
         ],
         "golang-github-guregu-null": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-h2non-filetype": [
             "orphan"
@@ -37159,9 +36887,7 @@
             "orphan"
         ],
         "golang-github-hairyhenderson-codeowners": [
-            "@epel-packagers-sig",
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-hajimehoshi-mp3": [
             "orphan"
@@ -37170,8 +36896,7 @@
             "orphan"
         ],
         "golang-github-hako-durafmt": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-hamba-avro2": [
             "eclipseo"
@@ -37184,29 +36909,24 @@
             "orphan"
         ],
         "golang-github-haproxytech-client-native": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-haproxytech-config-parser": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-haproxytech-dataplaneapi": [
             "orphan"
         ],
         "golang-github-haproxytech-logger": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-haproxytech-models": [
             "orphan"
         ],
         "golang-github-harrymichal-version": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hashicorp-checkpoint": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hashicorp-cleanhttp": [
@@ -37227,7 +36947,6 @@
             "orphan"
         ],
         "golang-github-hashicorp-envparse": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hashicorp-errwrap": [
@@ -37353,7 +37072,6 @@
             "orphan"
         ],
         "golang-github-hashicorp-raft": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -37362,7 +37080,6 @@
             "orphan"
         ],
         "golang-github-hashicorp-raft-mdb": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -37394,7 +37111,6 @@
             "dcavalca"
         ],
         "golang-github-hashicorp-terraform-exec": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hashicorp-terraform-json": [
@@ -37427,11 +37143,9 @@
             "orphan"
         ],
         "golang-github-hebcal": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hebcal-gematriya": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hebcal-greg": [
@@ -37439,7 +37153,6 @@
             "orphan"
         ],
         "golang-github-hebcal-hdate": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-heistp-irtt": [
@@ -37447,15 +37160,12 @@
             "tohojo"
         ],
         "golang-github-henvic-httpretty": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hetznercloud-hcloud": [
-            "@go-sig",
-            "mhayden"
+            "orphan"
         ],
         "golang-github-hexdigest-gowrap": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hexops-gotextdiff": [
@@ -37471,24 +37181,19 @@
             "fale"
         ],
         "golang-github-hinshun-vt10x": [
-            "@go-sig",
-            "jdoss",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-hirochachacha-smb2": [
             "orphan"
         ],
         "golang-github-hodgesds-perf-utils": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hokaccha-prettyjson": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-hooklift-assert": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-howeyc-fsnotify": [
             "orphan"
@@ -37553,7 +37258,6 @@
             "orphan"
         ],
         "golang-github-iij-doapi": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ijc-gotty": [
@@ -37641,7 +37345,6 @@
             "orphan"
         ],
         "golang-github-infobloxopen-infoblox-client": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-inhies-bytesize": [
@@ -37661,11 +37364,9 @@
             "dcavalca"
         ],
         "golang-github-instrumenta-kubeval": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-integrii-flaggy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-intel-cpuid": [
@@ -37679,8 +37380,7 @@
             "eclipseo"
         ],
         "golang-github-iovisor-gobpf": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-ipfs-bitswap": [
             "orphan"
@@ -37749,7 +37449,6 @@
             "orphan"
         ],
         "golang-github-ipinfo-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ishidawataru-sctp": [
@@ -37811,7 +37510,6 @@
             "orphan"
         ],
         "golang-github-jackc-pgx5": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jackc-puddle": [
@@ -37840,7 +37538,6 @@
             "eclipseo"
         ],
         "golang-github-jacobsa-reqtrace": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jaguilar-vt100": [
@@ -37850,8 +37547,7 @@
             "orphan"
         ],
         "golang-github-jamesruan-rfc1924": [
-            "@go-sig",
-            "solopasha"
+            "orphan"
         ],
         "golang-github-jarcoal-httpmock": [
             "@go-sig",
@@ -37875,7 +37571,6 @@
             "orphan"
         ],
         "golang-github-jbenet-context": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jbenet-goprocess": [
@@ -37934,36 +37629,24 @@
             "orphan"
         ],
         "golang-github-jedisct1-clocksmith": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-jedisct1-dlog": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-jedisct1-dnsstamps": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-jedisct1-hpke-compact": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jedisct1-minisign": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-jedisct1-xsecretbox": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-jeffail-gabs": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jeffail-gabs-2": [
@@ -37989,15 +37672,13 @@
             "orphan"
         ],
         "golang-github-jfrog-gofrog": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jfrogdev-gofrog": [
             "orphan"
         ],
         "golang-github-jhillyerd-enmime": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-jhump-protoreflect": [
             "orphan"
@@ -38006,7 +37687,6 @@
             "orphan"
         ],
         "golang-github-jinzhu-copier": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jinzhu-gorm": [
@@ -38090,8 +37770,7 @@
             "orphan"
         ],
         "golang-github-jouyouyun-hardware": [
-            "@go-sig",
-            "topazus"
+            "orphan"
         ],
         "golang-github-jpillora-ansi": [
             "@go-sig",
@@ -38117,8 +37796,7 @@
             "orphan"
         ],
         "golang-github-jsimonetti-pwscheme": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-github-jsimonetti-rtnetlink": [
             "@go-sig",
@@ -38174,7 +37852,6 @@
             "orphan"
         ],
         "golang-github-jwalton-supportscolor": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-jwilder-encoding": [
@@ -38197,8 +37874,6 @@
             "orphan"
         ],
         "golang-github-k-sone-critbitgo": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-k0kubun-ansi": [
@@ -38235,8 +37910,7 @@
             "orphan"
         ],
         "golang-github-katalix-l2tp": [
-            "@go-sig",
-            "tomparkin"
+            "orphan"
         ],
         "golang-github-kballard-go-shellquote": [
             "jchaloup",
@@ -38255,7 +37929,6 @@
             "orphan"
         ],
         "golang-github-kelvins-sunrisesunset": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-kennygrant-sanitize": [
@@ -38286,7 +37959,6 @@
             "orphan"
         ],
         "golang-github-kisom-goutils": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-kit": [
@@ -38350,19 +38022,16 @@
             "alexsaezm"
         ],
         "golang-github-koofr-httpclient": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-koofr-koofrclient": [
             "orphan"
         ],
         "golang-github-koppacetic-gpsd": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-kovidgoyal-imaging": [
-            "@go-sig",
-            "solopasha"
+            "orphan"
         ],
         "golang-github-kr-binarydist": [
             "@go-sig",
@@ -38383,7 +38052,6 @@
             "jchaloup"
         ],
         "golang-github-kr-pty": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -38418,7 +38086,6 @@
             "mikelo2"
         ],
         "golang-github-kyoh86-xdg": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-kyokomi-emoji": [
@@ -38428,12 +38095,10 @@
             "orphan"
         ],
         "golang-github-labbsr0x-bindman-dns-webhook": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-labbsr0x-goh": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-labstack-echo-4": [
             "@go-sig",
@@ -38444,7 +38109,6 @@
             "orphan"
         ],
         "golang-github-ladicle-tabwriter": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lair-framework-burp": [
@@ -38459,8 +38123,7 @@
             "orphan"
         ],
         "golang-github-lann-builder": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-lann-ps": [
             "@go-sig",
@@ -38490,7 +38153,6 @@
             "qulogic"
         ],
         "golang-github-lestrrat-apache-logformat": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lestrrat-backoff-2": [
@@ -38506,7 +38168,6 @@
             "eclipseo"
         ],
         "golang-github-lestrrat-envload": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lestrrat-httpcc": [
@@ -38526,7 +38187,6 @@
             "eclipseo"
         ],
         "golang-github-lestrrat-strftime": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lestrrat-xstrings": [
@@ -38564,11 +38224,9 @@
             "orphan"
         ],
         "golang-github-libgit2-git2go": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-liggitt-tabwriter": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lightstep-tracer": [
@@ -38582,15 +38240,11 @@
             "orphan"
         ],
         "golang-github-linode-linodego": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-linuxdeepin-dbus-factory": [
-            "@deepinde-sig",
-            "@go-sig",
-            "cheeselee",
-            "topazus",
-            "zsun"
+            "orphan",
+            "topazus"
         ],
         "golang-github-linuxdeepin-gir": [
             "orphan"
@@ -38611,14 +38265,12 @@
             "orphan"
         ],
         "golang-github-lithammer-dedent": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-lithammer-fuzzysearch": [
             "orphan"
         ],
         "golang-github-lofanmi-pinyin": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-logfmt": [
@@ -38725,12 +38377,10 @@
             "orphan"
         ],
         "golang-github-makenowjust-heredoc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-makeworld-the-better-one-dither2": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-malfunkt-iprange": [
             "@go-sig",
@@ -38748,8 +38398,7 @@
             "qulogic"
         ],
         "golang-github-marekm4-color-extractor": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-markbates-errx": [
             "@go-sig",
@@ -38887,7 +38536,6 @@
             "qulogic"
         ],
         "golang-github-mattbaird-jsonpatch": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mattermost-xml-roundtrip-validator": [
@@ -38922,7 +38570,6 @@
             "orphan"
         ],
         "golang-github-mattn-ieproxy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mattn-isatty": [
@@ -38930,11 +38577,9 @@
             "qulogic"
         ],
         "golang-github-mattn-localereader": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mattn-pointer": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mattn-runewidth": [
@@ -38954,7 +38599,6 @@
             "fale"
         ],
         "golang-github-mattn-xmlrpc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mattn-zglob": [
@@ -39021,12 +38665,10 @@
             "dcavalca"
         ],
         "golang-github-mdlayher-vsock": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mdlayher-wifi": [
-            "@go-sig",
-            "copperi"
+            "orphan"
         ],
         "golang-github-mesilliac-pulse-simple": [
             "@go-sig",
@@ -39039,7 +38681,6 @@
             "orphan"
         ],
         "golang-github-mfridman-interpolate": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mgutz-ansi": [
@@ -39047,8 +38688,7 @@
             "logic"
         ],
         "golang-github-mgutz-logxi": [
-            "@go-sig",
-            "logic"
+            "orphan"
         ],
         "golang-github-mholt-acmez": [
             "orphan"
@@ -39069,8 +38709,7 @@
             "orphan"
         ],
         "golang-github-michaelklishin-rabbit-hole": [
-            "@go-sig",
-            "logic"
+            "orphan"
         ],
         "golang-github-michaeltjones-walk": [
             "orphan"
@@ -39081,12 +38720,10 @@
             "orphan"
         ],
         "golang-github-microsoft-applicationinsights": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-microsoft-azure-devops-api": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-microsoft-dev-tunnels": [
             "orphan"
@@ -39121,45 +38758,36 @@
             "orphan"
         ],
         "golang-github-mimuret-iij-dpf": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mindprince-gonvml": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mingrammer-commonregex": [
             "orphan"
         ],
         "golang-github-minio": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-minio-6": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-minio-blake2b-simd": [
             "orphan"
         ],
         "golang-github-minio-highwayhash": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-minio-md5-simd": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-minio-selfupdate": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-minio-sha256-simd": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-miolini-datacounter": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mistifyio-go-zfs": [
@@ -39229,7 +38857,6 @@
             "eclipseo"
         ],
         "golang-github-mitchellh-vnc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mitchellh-wordwrap": [
@@ -39312,8 +38939,6 @@
             "alexsaezm"
         ],
         "golang-github-mozillazg-pinyin": [
-            "@deepinde-sig",
-            "@go-sig",
             "orphan"
         ],
         "golang-github-mr-tron-base58": [
@@ -39343,20 +38968,16 @@
             "dmoerner"
         ],
         "golang-github-msteinert-pam": [
-            "@deepinde-sig",
-            "@go-sig",
-            "zsun"
+            "orphan"
         ],
         "golang-github-mtrmac-gpgme": [
             "jchaloup",
             "orphan"
         ],
         "golang-github-muesli-ansi": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-muesli-cancelreader": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-muesli-combinator": [
@@ -39367,18 +38988,13 @@
             "orphan"
         ],
         "golang-github-muesli-reflow": [
-            "@go-sig",
-            "jdoss",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-muesli-smartcrop": [
-            "@go-sig",
-            "athoscr"
+            "orphan"
         ],
         "golang-github-muesli-termenv": [
-            "@go-sig",
-            "jdoss",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-muhammadmuzzammil1998-jsonc": [
             "orphan"
@@ -39428,41 +39044,33 @@
             "orphan"
         ],
         "golang-github-namedotcom": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-naoina-stringutil": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-naoina-toml": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-natefinch-pie": [
             "orphan"
         ],
         "golang-github-nathan-osman-sunrise": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nathanaelle-syslog5424-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nats-io": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nats-io-gnatsd": [
             "orphan"
         ],
         "golang-github-nats-io-jwt": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nats-io-jwt-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nats-io-nkeys": [
@@ -39474,14 +39082,12 @@
             "orphan"
         ],
         "golang-github-nats-io-stan": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nats-io-streaming": [
             "orphan"
         ],
         "golang-github-nats-io-streaming-server": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nbio-st": [
@@ -39519,8 +39125,7 @@
             "orphan"
         ],
         "golang-github-need-being-tree": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-neelance-astrewrite": [
             "orphan"
@@ -39529,9 +39134,7 @@
             "orphan"
         ],
         "golang-github-netflix-expect": [
-            "@go-sig",
-            "jdoss",
-            "mikelo2"
+            "orphan"
         ],
         "golang-github-networkplumbing-nft": [
             "@go-sig",
@@ -39546,8 +39149,7 @@
             "zsun"
         ],
         "golang-github-nicksnyder-i18n": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-nicksnyder-i18n-2": [
             "@go-sig",
@@ -39583,8 +39185,7 @@
             "orphan"
         ],
         "golang-github-notedit-janus": [
-            "@go-sig",
-            "renich"
+            "orphan"
         ],
         "golang-github-nozzle-throttler": [
             "orphan"
@@ -39594,37 +39195,30 @@
             "orphan"
         ],
         "golang-github-nrdcg-auroradns": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-bunny": [
             "orphan"
         ],
         "golang-github-nrdcg-desec": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-dnspod": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-freemyip": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-goinwx": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-mailinabox": [
             "orphan"
         ],
         "golang-github-nrdcg-namesilo": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-nodion": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nrdcg-porkbun": [
@@ -39643,23 +39237,19 @@
             "orphan"
         ],
         "golang-github-nu7hatch-gouuid": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nuveo-log": [
             "orphan"
         ],
         "golang-github-nvidia-container-toolkit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-nvidia-nvlib": [
-            "@go-sig",
-            "rishi"
+            "orphan"
         ],
         "golang-github-nvidia-nvml": [
-            "@go-sig",
-            "rishi"
+            "orphan"
         ],
         "golang-github-nvveen-gotty": [
             "orphan"
@@ -39712,7 +39302,6 @@
             "orphan"
         ],
         "golang-github-olekukonko-ts": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -39771,8 +39360,7 @@
             "orphan"
         ],
         "golang-github-openapi-runtime": [
-            "@go-sig",
-            "alexsaezm"
+            "orphan"
         ],
         "golang-github-openapi-spec": [
             "@go-sig",
@@ -39800,7 +39388,6 @@
             "orphan"
         ],
         "golang-github-opencontainers-runc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-opencontainers-runtime-spec": [
@@ -39820,7 +39407,6 @@
             "orphan"
         ],
         "golang-github-opendns-vegadns2client": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-openprinting-goipp": [
@@ -39828,8 +39414,7 @@
             "zdohnal"
         ],
         "golang-github-openprinting-ipp-usb": [
-            "@go-sig",
-            "zdohnal"
+            "orphan"
         ],
         "golang-github-openshift-go-json-rest": [
             "orphan"
@@ -39865,15 +39450,12 @@
             "orphan"
         ],
         "golang-github-openzipkin-zipkin": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-oracle-oci-sdk": [
             "orphan"
         ],
         "golang-github-oracle-oci-sdk-24": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-oracle-oci-sdk65": [
@@ -39887,15 +39469,13 @@
             "orphan"
         ],
         "golang-github-oschwald-geoip2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-oschwald-geoip2-golang": [
             "orphan"
         ],
         "golang-github-oschwald-maxminddb": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-oschwald-maxminddb-golang": [
             "orphan"
@@ -39909,15 +39489,12 @@
             "orphan"
         ],
         "golang-github-ovh": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-owenrumney-sarif": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-oxtoacart-bpool": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-package-url": [
@@ -39945,8 +39522,7 @@
             "orphan"
         ],
         "golang-github-path-network-mmproxy": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-patrickmn-cache": [
             "@go-sig",
@@ -39979,8 +39555,7 @@
             "orphan"
         ],
         "golang-github-pborman-uuid": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-pdevine-tensor": [
             "@go-sig",
@@ -40015,8 +39590,6 @@
             "mikep"
         ],
         "golang-github-pengsrc-shared": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-performancecopilot-speed": [
@@ -40058,7 +39631,6 @@
             "jchaloup"
         ],
         "golang-github-peterhellberg-link": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-petermattis-goid": [
@@ -40114,8 +39686,7 @@
             "renich"
         ],
         "golang-github-pion-sdp3": [
-            "@go-sig",
-            "renich"
+            "orphan"
         ],
         "golang-github-piprate-json-gold": [
             "@go-sig",
@@ -40157,8 +39728,7 @@
             "dcavalca"
         ],
         "golang-github-pkg-xattr": [
-            "@go-sig",
-            "saluki"
+            "orphan"
         ],
         "golang-github-planetscale-pargzip": [
             "orphan"
@@ -40208,8 +39778,7 @@
             "eclipseo"
         ],
         "golang-github-powerman-check": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-powerman-deepequal": [
             "@go-sig",
@@ -40239,7 +39808,6 @@
             "orphan"
         ],
         "golang-github-projectdiscovery-blackrock": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-cdncheck": [
@@ -40254,22 +39822,18 @@
             "orphan"
         ],
         "golang-github-projectdiscovery-fdmax": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-fileutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-freeport": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-goconfig": [
             "orphan"
         ],
         "golang-github-projectdiscovery-goflags": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-gologger": [
@@ -40277,7 +39841,6 @@
             "orphan"
         ],
         "golang-github-projectdiscovery-hmap": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-httputil": [
@@ -40297,7 +39860,6 @@
             "mikelo2"
         ],
         "golang-github-projectdiscovery-ratelimit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-rawhttp": [
@@ -40305,7 +39867,6 @@
             "orphan"
         ],
         "golang-github-projectdiscovery-reflectutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-retryabledns": [
@@ -40317,15 +39878,12 @@
             "orphan"
         ],
         "golang-github-projectdiscovery-sliceutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-stringsutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-projectdiscovery-utils": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-prometheus": [
@@ -40363,11 +39921,9 @@
             "orphan"
         ],
         "golang-github-prometheus-community-runit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-prometheus-exporter-toolkit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-prometheus-node-exporter": [
@@ -40434,7 +39990,6 @@
             "orphan"
         ],
         "golang-github-quay-clair-3": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-quay-clair-4": [
@@ -40451,11 +40006,9 @@
             "orphan"
         ],
         "golang-github-quic": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-quic-qpack": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-quic-qtls-go1-20": [
@@ -40487,16 +40040,13 @@
             "orphan"
         ],
         "golang-github-radovskyb-watcher": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rainycape-memcache": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rainycape-unidecode": [
-            "@go-sig",
-            "nathans"
+            "orphan"
         ],
         "golang-github-rakyll-globalconf": [
             "orphan"
@@ -40516,7 +40066,6 @@
             "orphan"
         ],
         "golang-github-rasky-xdr": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ravenox-jsoncommentstrip": [
@@ -40576,12 +40125,10 @@
             "orphan"
         ],
         "golang-github-remeh-sizedwaitgroup": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-remind101-migrate": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-remyoudompheng-bigfft": [
             "@go-sig",
@@ -40592,22 +40139,19 @@
             "orphan"
         ],
         "golang-github-restic-chunker": [
-            "@go-sig",
-            "saluki"
+            "orphan"
         ],
         "golang-github-resty": [
             "@go-sig",
             "orphan"
         ],
         "golang-github-resty2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-retailnext-hllpp": [
             "orphan"
         ],
         "golang-github-revel": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-revel-config": [
@@ -40623,7 +40167,6 @@
             "orphan"
         ],
         "golang-github-rexray-gocsi": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rfjakob-eme": [
@@ -40633,7 +40176,6 @@
             "orphan"
         ],
         "golang-github-rican7-retry": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-richardlehane-mscfb": [
@@ -40660,11 +40202,9 @@
             "jdoss"
         ],
         "golang-github-riywo-loginshell": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rjeczalik-notify": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-roaringbitmap-roaring": [
@@ -40676,15 +40216,13 @@
             "orphan"
         ],
         "golang-github-robfig-cron": [
-            "@go-sig",
-            "mhayden"
+            "mhayden",
+            "orphan"
         ],
         "golang-github-rodaine-hclencoder": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rodaine-table": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-rogpeppe-charset": [
@@ -40700,8 +40238,7 @@
             "dcavalca"
         ],
         "golang-github-rootless-containers-rootlesskit": [
-            "@go-sig",
-            "alexsaezm"
+            "orphan"
         ],
         "golang-github-rs-cors": [
             "@go-sig",
@@ -40722,7 +40259,6 @@
             "orphan"
         ],
         "golang-github-rubyist-tracerx": [
-            "@go-sig",
             "ignatenkobrain",
             "orphan"
         ],
@@ -40746,14 +40282,12 @@
             "orphan"
         ],
         "golang-github-ryanuber-glob": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ryanuber-go-glob": [
             "orphan"
         ],
         "golang-github-ryszard-goskiplist": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sabhiram-gitignore": [
@@ -40761,22 +40295,19 @@
             "eclipseo"
         ],
         "golang-github-sacloud-api-client": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-sacloud-http": [
             "@go-sig",
             "eclipseo"
         ],
         "golang-github-sacloud-iaas-api": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sacloud-libsacloud": [
             "orphan"
         ],
         "golang-github-sacloud-packages": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-safchain-ethtool": [
@@ -40791,7 +40322,6 @@
             "orphan"
         ],
         "golang-github-sahilm-fuzzy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-saintfish-chardet": [
@@ -40799,26 +40329,22 @@
             "orphan"
         ],
         "golang-github-sajari-fuzzy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-samalba-dockerclient": [
             "orphan"
         ],
         "golang-github-samber-lo": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-samuel-go-zookeeper": [
             "orphan"
         ],
         "golang-github-samuel-zookeeper": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sanity-io-litter": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-sap-hdb": [
             "orphan"
@@ -40845,8 +40371,7 @@
             "orphan"
         ],
         "golang-github-schollz-closestmatch": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-github-schollz-croc": [
             "@go-sig",
@@ -40892,7 +40417,6 @@
             "solopasha"
         ],
         "golang-github-seandolphin-bqschema": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sebdah-goldie-1": [
@@ -40955,12 +40479,9 @@
             "orphan"
         ],
         "golang-github-sethvargo-retry": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sevlyar-daemon": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-sgreben-flagvar": [
@@ -40998,8 +40519,7 @@
             "orphan"
         ],
         "golang-github-shogo82148-shuffle": [
-            "@go-sig",
-            "mikep"
+            "orphan"
         ],
         "golang-github-shopify-logrus-bugsnag": [
             "@go-sig",
@@ -41019,7 +40539,6 @@
             "jchaloup"
         ],
         "golang-github-shulhan-bindata": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-shurcooL-sanitized_anchor_name": [
@@ -41054,7 +40573,6 @@
             "orphan"
         ],
         "golang-github-shurcool-graphql": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-shurcool-highlight": [
@@ -41117,7 +40635,6 @@
             "orphan"
         ],
         "golang-github-siddontang": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-siddontang-goredis": [
@@ -41127,7 +40644,6 @@
             "orphan"
         ],
         "golang-github-siddontang-snappy": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sigma-inotify": [
@@ -41141,11 +40657,9 @@
             "orphan"
         ],
         "golang-github-simonpasquier-klog-gokit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-simplesurance-bunny": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sirupsen-logrus": [
@@ -41188,8 +40702,7 @@
             "mikelo2"
         ],
         "golang-github-smartystreets-aws-auth": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-smartystreets-go-aws-auth": [
             "orphan"
@@ -41216,12 +40729,10 @@
             "orphan"
         ],
         "golang-github-softlayer": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-softlayer-xmlrpc": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-soheilhy-cmux": [
             "@go-sig",
@@ -41244,7 +40755,6 @@
             "dcavalca"
         ],
         "golang-github-soundcloud-runit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-sourcegraph-annotate": [
@@ -41269,7 +40779,6 @@
             "orphan"
         ],
         "golang-github-spacemonkeygo-monkit": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-spacemonkeygo-openssl": [
@@ -41298,16 +40807,14 @@
             "orphan"
         ],
         "golang-github-spf13-fsync": [
-            "@go-sig",
             "athoscr",
-            "fale"
+            "orphan"
         ],
         "golang-github-spf13-jWalterWeatherman": [
             "jchaloup",
             "orphan"
         ],
         "golang-github-spf13-jwalterweatherman": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-spf13-nitro": [
@@ -41320,7 +40827,6 @@
             "orphan"
         ],
         "golang-github-spf13-viper": [
-            "@go-sig",
             "jchaloup",
             "orphan"
         ],
@@ -41355,7 +40861,6 @@
             "orphan"
         ],
         "golang-github-ssgelm-cookiejarparser": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ssor-bom": [
@@ -41431,12 +40936,10 @@
             "qulogic"
         ],
         "golang-github-subpop-ini": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-subpop-log": [
-            "@go-sig",
-            "linkdupont"
+            "orphan"
         ],
         "golang-github-substrait-io": [
             "@go-sig",
@@ -41487,7 +40990,6 @@
             "orphan"
         ],
         "golang-github-task-template": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-tchap-go-patricia": [
@@ -41501,23 +41003,18 @@
             "orphan"
         ],
         "golang-github-tdewolff-argp": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-tdewolff-minify": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-tdewolff-parse": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-tdewolff-test": [
-            "@go-sig",
-            "qulogic"
+            "orphan"
         ],
         "golang-github-teambition-rrule": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-temoto-robotstxt": [
@@ -41534,7 +41031,6 @@
             "orphan"
         ],
         "golang-github-tencentcloud-sdk": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-tenox7-wrp": [
@@ -41588,15 +41084,12 @@
             "orphan"
         ],
         "golang-github-thlib-timezone-local": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-thoas-funk": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-thoj-ircevent": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-thomsonreuterseikon-ntlm": [
@@ -41679,7 +41172,6 @@
             "orphan"
         ],
         "golang-github-tonistiigi-actions-cache": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-tonistiigi-archvariant": [
@@ -41687,7 +41179,6 @@
             "alexsaezm"
         ],
         "golang-github-tonistiigi-fsutil": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-tonistiigi-immutable-radix": [
@@ -41716,7 +41207,6 @@
             "orphan"
         ],
         "golang-github-transip-gotransip": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-transparency-dev-merkle": [
@@ -41754,8 +41244,7 @@
             "orphan"
         ],
         "golang-github-twpayne-pinentry": [
-            "@go-sig",
-            "laiot"
+            "orphan"
         ],
         "golang-github-twpayne-polyline": [
             "orphan"
@@ -41811,11 +41300,9 @@
             "orphan"
         ],
         "golang-github-ulikunitz-xz": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-ultradns-sdk": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-unknwon-com": [
@@ -41823,8 +41310,6 @@
             "orphan"
         ],
         "golang-github-unknwon-goconfig": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-urfave-cli": [
@@ -41879,14 +41364,12 @@
             "orphan"
         ],
         "golang-github-vektah-gqlparser-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-viant-afs": [
             "orphan"
         ],
         "golang-github-viant-assertly": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-viant-toolbox": [
@@ -41898,7 +41381,6 @@
             "orphan"
         ],
         "golang-github-vinyldns": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-vinyldns-vinyldns": [
@@ -41921,8 +41403,6 @@
             "orphan"
         ],
         "golang-github-vividcortex-ewma": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-vividcortex-godaemon": [
@@ -41933,9 +41413,7 @@
             "orphan"
         ],
         "golang-github-vividcortex-mysqlerr": [
-            "@go-sig",
-            "nathans",
-            "saluki"
+            "orphan"
         ],
         "golang-github-vivint-infectious": [
             "orphan"
@@ -41973,7 +41451,6 @@
             "orphan"
         ],
         "golang-github-vmware-vmw-guestinfo": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-vtolstov-ioctl": [
@@ -41987,8 +41464,7 @@
             "orphan"
         ],
         "golang-github-vultr-govultr-3": [
-            "@go-sig",
-            "mhayden"
+            "orphan"
         ],
         "golang-github-wasilibs-wazero-helpers": [
             "orphan"
@@ -42023,7 +41499,6 @@
             "orphan"
         ],
         "golang-github-willscott-nfs-client": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-withfig-autocomplete-tools-integrations-cobra": [
@@ -42105,8 +41580,7 @@
             "orphan"
         ],
         "golang-github-xi2-xz": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-xiang90-probing": [
             "@go-sig",
@@ -42117,8 +41591,7 @@
             "orphan"
         ],
         "golang-github-xlab-handysort": [
-            "@go-sig",
-            "saluki"
+            "orphan"
         ],
         "golang-github-xlab-treeprint": [
             "@go-sig",
@@ -42180,11 +41653,9 @@
             "eclipseo"
         ],
         "golang-github-yandex-cloud-genproto": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-yandex-cloud-sdk": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-yashtewari-glob-intersection": [
@@ -42204,19 +41675,16 @@
             "orphan"
         ],
         "golang-github-youpy-riff": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-youpy-wav": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-yudai-gojsondiff": [
             "orphan"
         ],
         "golang-github-yudai-golcs": [
-            "@go-sig",
-            "nathans"
+            "orphan"
         ],
         "golang-github-yuin-goldmark": [
             "@epel-packagers-sig",
@@ -42224,7 +41692,6 @@
             "qulogic"
         ],
         "golang-github-yuin-goldmark-emoji": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-yuin-goldmark-highlighting": [
@@ -42243,8 +41710,6 @@
             "orphan"
         ],
         "golang-github-yunify-qingstor-sdk": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-github-yvasiyarov-go-metrics": [
@@ -42275,14 +41740,12 @@
             "orphan"
         ],
         "golang-github-zaf-g711": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zalando-keyring": [
             "orphan"
         ],
         "golang-github-zcalusic-sysinfo": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zclconf-cty": [
@@ -42294,7 +41757,6 @@
             "orphan"
         ],
         "golang-github-zeebo-admission": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zeebo-assert": [
@@ -42302,22 +41764,18 @@
             "mikelo2"
         ],
         "golang-github-zeebo-blake3": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zeebo-errs": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zeebo-float16": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zeebo-hmux": [
             "orphan"
         ],
         "golang-github-zeebo-incenc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zeebo-pcg": [
@@ -42325,7 +41783,6 @@
             "orphan"
         ],
         "golang-github-zeebo-xxh3": [
-            "@go-sig",
             "orphan"
         ],
         "golang-github-zenazn-goji": [
@@ -42339,8 +41796,7 @@
             "dcavalca"
         ],
         "golang-github-ziutek-telnet": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-github-zmap-rc2": [
             "@go-sig",
@@ -42443,7 +41899,6 @@
             "hedayat"
         ],
         "golang-gitlab-yawning-utls": [
-            "@go-sig",
             "orphan"
         ],
         "golang-go4": [
@@ -42459,7 +41914,6 @@
             "orphan"
         ],
         "golang-goftp-server": [
-            "@go-sig",
             "orphan"
         ],
         "golang-golang-sys": [
@@ -42491,7 +41945,6 @@
             "orphan"
         ],
         "golang-google-grpc": [
-            "@go-sig",
             "orphan"
         ],
         "golang-google-protobuf": [
@@ -42556,7 +42009,6 @@
             "orphan"
         ],
         "golang-gopkg-asn1-ber-1": [
-            "@go-sig",
             "orphan"
         ],
         "golang-gopkg-bufio-1": [
@@ -42604,8 +42056,7 @@
             "orphan"
         ],
         "golang-gopkg-gorp-1": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-gopkg-h2non-gock-1": [
             "@go-sig",
@@ -42628,7 +42079,6 @@
             "qulogic"
         ],
         "golang-gopkg-jcmturner-goidentity-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-gopkg-jcmturner-goidentity-3": [
@@ -42643,7 +42093,6 @@
             "orphan"
         ],
         "golang-gopkg-jcmturner-rpc-0": [
-            "@go-sig",
             "orphan"
         ],
         "golang-gopkg-jcmturner-rpc-1": [
@@ -42693,11 +42142,9 @@
             "mikep"
         ],
         "golang-gopkg-ns1-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-gopkg-olivere-elastic-2": [
-            "@go-sig",
             "orphan"
         ],
         "golang-gopkg-olivere-elastic-5": [
@@ -42711,9 +42158,7 @@
             "jrische"
         ],
         "golang-gopkg-pipe-2": [
-            "@go-sig",
-            "jchaloup",
-            "mikep"
+            "orphan"
         ],
         "golang-gopkg-playground-assert-1": [
             "orphan"
@@ -42760,8 +42205,7 @@
             "orphan"
         ],
         "golang-gopkg-robfig-cron-3": [
-            "@go-sig",
-            "fale"
+            "orphan"
         ],
         "golang-gopkg-russross-blackfriday-1": [
             "@go-sig",
@@ -42937,8 +42381,7 @@
             "orphan"
         ],
         "golang-k8s-apiserver": [
-            "@go-sig",
-            "alexsaezm"
+            "orphan"
         ],
         "golang-k8s-cli-runtime": [
             "orphan"
@@ -42962,14 +42405,12 @@
             "orphan"
         ],
         "golang-k8s-component-helpers": [
-            "@go-sig",
             "orphan"
         ],
         "golang-k8s-controller-manager": [
             "orphan"
         ],
         "golang-k8s-cri-api": [
-            "@go-sig",
             "orphan"
         ],
         "golang-k8s-csi-api": [
@@ -43018,8 +42459,7 @@
             "orphan"
         ],
         "golang-k8s-metrics": [
-            "@go-sig",
-            "dcavalca"
+            "orphan"
         ],
         "golang-k8s-mount-utils": [
             "orphan"
@@ -43078,7 +42518,6 @@
             "orphan"
         ],
         "golang-maunium-mautrix": [
-            "@go-sig",
             "orphan"
         ],
         "golang-modernc-b": [
@@ -43262,8 +42701,6 @@
             "mikep"
         ],
         "golang-opencensus": [
-            "@go-sig",
-            "jchaloup",
             "orphan"
         ],
         "golang-opentelemetry-contrib": [
@@ -43271,12 +42708,9 @@
             "orphan"
         ],
         "golang-opentelemetry-contrib-0.20": [
-            "@go-sig",
             "orphan"
         ],
         "golang-opentelemetry-otel": [
-            "@go-sig",
-            "mikelo2",
             "orphan"
         ],
         "golang-opentelemetry-otel-0.20": [
@@ -43284,11 +42718,9 @@
             "orphan"
         ],
         "golang-opentelemetry-proto": [
-            "@go-sig",
             "orphan"
         ],
         "golang-opentelemetry-proto-0.7": [
-            "@go-sig",
             "orphan"
         ],
         "golang-oras": [
@@ -43319,7 +42751,6 @@
             "topazus"
         ],
         "golang-rsc-binaryregexp": [
-            "@go-sig",
             "orphan"
         ],
         "golang-rsc-letsencrypt": [
@@ -43338,8 +42769,7 @@
             "orphan"
         ],
         "golang-schwanenlied-yawning-bsaes": [
-            "@go-sig",
-            "eclipseo"
+            "orphan"
         ],
         "golang-sigs-k8s-apiserver-network-proxy": [
             "@go-sig",
@@ -43349,7 +42779,6 @@
             "orphan"
         ],
         "golang-sigs-k8s-aws-iam-authenticator": [
-            "@go-sig",
             "orphan"
         ],
         "golang-sigs-k8s-controller-runtime": [
@@ -43396,11 +42825,9 @@
             "orphan"
         ],
         "golang-sr-sircmpwn-getopt": [
-            "@go-sig",
             "orphan"
         ],
         "golang-sr-spc-log": [
-            "@go-sig",
             "orphan"
         ],
         "golang-starlark": [
@@ -43420,8 +42847,7 @@
             "orphan"
         ],
         "golang-tags-cncf-container-device-interface": [
-            "@go-sig",
-            "rishi"
+            "orphan"
         ],
         "golang-tinygo-x-llvm": [
             "@go-sig",
@@ -43436,7 +42862,6 @@
             "orphan"
         ],
         "golang-uber-automaxprocs": [
-            "@go-sig",
             "orphan"
         ],
         "golang-uber-config": [
@@ -43582,7 +43007,6 @@
             "orphan"
         ],
         "golang-xorm-builder": [
-            "@go-sig",
             "orphan"
         ],
         "golang-xorm-core": [
@@ -43901,7 +43325,6 @@
             "orphan"
         ],
         "gotags": [
-            "@go-sig",
             "orphan"
         ],
         "gotcha": [
@@ -45525,7 +44948,6 @@
             "patrikopravil"
         ],
         "gydl": [
-            "atim",
             "orphan"
         ],
         "gyp": [
@@ -46399,7 +45821,6 @@
             "orphan"
         ],
         "howl": [
-            "atim",
             "orphan"
         ],
         "howl-logger": [
@@ -47963,22 +47384,18 @@
             "walters"
         ],
         "ignition-cmake": [
-            "@robotics-sig",
-            "topazus"
+            "orphan"
         ],
         "ignition-fuel-tools": [
             "orphan"
         ],
         "ignition-math": [
-            "@robotics-sig",
             "orphan"
         ],
         "ignition-msgs": [
-            "@robotics-sig",
             "orphan"
         ],
         "ignition-transport": [
-            "@robotics-sig",
             "orphan",
             "raphgro"
         ],
@@ -47993,7 +47410,9 @@
             "limb",
             "nbecker"
         ],
-        "igsc": [],
+        "igsc": [
+            "orphan"
+        ],
         "igt-gpu-tools": [
             "airlied",
             "filiperosset",
@@ -48231,11 +47650,9 @@
             "ppisar"
         ],
         "indi-3rdparty-drivers": [
-            "@astro-sig",
             "orphan"
         ],
         "indi-3rdparty-libraries": [
-            "@astro-sig",
             "orphan"
         ],
         "indi-aagcloudwatcher": [
@@ -48849,7 +48266,6 @@
             "orphan"
         ],
         "irstlm": [
-            "@epel-packagers-sig",
             "orphan"
         ],
         "irtt": [
@@ -49666,19 +49082,11 @@
             "orphan"
         ],
         "java-21-openjdk": [
-            "jandrlik",
-            "jerboaa",
-            "jvanek",
             "kathenas",
-            "pmikova",
-            "zzambers"
+            "orphan"
         ],
         "java-21-openjdk-portable": [
-            "jandrlik",
-            "jerboaa",
-            "jvanek",
-            "pmikova",
-            "zzambers"
+            "orphan"
         ],
         "java-25-openjdk": [
             "jvanek",
@@ -51941,7 +51349,6 @@
             "till"
         ],
         "kate4": [
-            "@kde-sig",
             "orphan"
         ],
         "katello-agent": [
@@ -54089,8 +53496,7 @@
             "orphan"
         ],
         "kiss": [
-            "@kde-sig",
-            "farchord",
+            "orphan",
             "renner"
         ],
         "kiss-fft": [
@@ -54323,8 +53729,7 @@
             "than"
         ],
         "kmplayer": [
-            "moceap",
-            "orphan"
+            "moceap"
         ],
         "kmplot": [
             "@kde-sig",
@@ -54739,8 +54144,7 @@
             "mclasen",
             "orphan",
             "rhughes",
-            "rstrode",
-            "simo"
+            "rstrode"
         ],
         "krbafs": [
             "orphan"
@@ -55135,16 +54539,13 @@
             "orphan"
         ],
         "kubernetes1.30": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "kubernetes1.31": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "kubernetes1.32": [
-            "@go-sig",
-            "buckaroogeek"
+            "orphan"
         ],
         "kubernetes1.33": [
             "@go-sig",
@@ -57376,7 +56777,8 @@
             "zfridric"
         ],
         "libfc14audiodecoder": [
-            "mschwendt"
+            "mschwendt",
+            "orphan"
         ],
         "libfep": [
             "i18n-team",
@@ -64795,6 +64197,9 @@
         "mcp-bodhi": [
             "peter"
         ],
+        "mcp-bugzilla": [
+            "peter"
+        ],
         "mcp-dap-server": [
             "@go-sig",
             "alexsaezm"
@@ -68775,7 +68180,8 @@
             "peter"
         ],
         "mppenc": [
-            "mschwendt"
+            "mschwendt",
+            "orphan"
         ],
         "mpqc": [
             "mtasaka"
@@ -69021,8 +68427,6 @@
             "yselkowitz"
         ],
         "mu": [
-            "@python-packagers-sig",
-            "churchyard",
             "kushal",
             "orphan"
         ],
@@ -69259,7 +68663,7 @@
             "orphan"
         ],
         "mvfst": [
-            "salimma"
+            "orphan"
         ],
         "mx": [
             "orphan"
@@ -70417,7 +69821,8 @@
             "orphan"
         ],
         "newsbeuter": [
-            "mathstuf"
+            "mathstuf",
+            "orphan"
         ],
         "newsboat": [
             "jstanek"
@@ -76766,7 +76171,6 @@
             "orphan"
         ],
         "nwg-dock-hyprland": [
-            "@go-sig",
             "orphan"
         ],
         "nwg-drawer": [
@@ -76998,8 +76402,7 @@
             "orphan"
         ],
         "obserware": [
-            "orphan",
-            "thunderbirdtr"
+            "orphan"
         ],
         "oc-inject": [
             "orphan"
@@ -78566,7 +77969,7 @@
             "fed500"
         ],
         "openarm_can": [
-            "fed500"
+            "orphan"
         ],
         "openas2": [
             "orphan"
@@ -78827,9 +78230,11 @@
             "dcavalca"
         ],
         "openhpi": [
+            "orphan",
             "sharkcz"
         ],
         "openhpi-subagent": [
+            "orphan",
             "sharkcz"
         ],
         "openid-selector": [
@@ -81333,9 +80738,7 @@
             "ppisar"
         ],
         "perl-Alien-cmake3": [
-            "@perl-maint-sig",
-            "jplesnik",
-            "ppisar"
+            "orphan"
         ],
         "perl-Alien-cmake4": [
             "mspacek"
@@ -95880,6 +95283,7 @@
             "ppisar"
         ],
         "perl-re-engine-PCRE": [
+            "orphan",
             "perl-sig",
             "ppisar"
         ],
@@ -96628,7 +96032,8 @@
             "orphan"
         ],
         "php-cssjanus": [
-            "mooninite"
+            "mooninite",
+            "orphan"
         ],
         "php-d11wtq-boris": [
             "orphan"
@@ -101108,7 +100513,6 @@
             "orphan"
         ],
         "player": [
-            "@robotics-sig",
             "kwizart",
             "orphan"
         ],
@@ -101840,10 +101244,9 @@
             "devrim",
             "hhorak",
             "maxamillion",
-            "neil",
+            "orphan",
             "pkubat",
-            "praiskup",
-            "smani"
+            "praiskup"
         ],
         "postgres-decoderbufs": [
             "jvanek",
@@ -102462,9 +101865,7 @@
             "rookderby"
         ],
         "protonvpn-cli": [
-            "@proton-sig",
-            "calexandru2018",
-            "jflory7"
+            "orphan"
         ],
         "protoparser": [
             "java-sig",
@@ -102505,7 +101906,7 @@
             "psklenar"
         ],
         "proxygen": [
-            "salimma"
+            "orphan"
         ],
         "proxyknife": [
             "orphan",
@@ -103833,8 +103234,6 @@
             "nikromen"
         ],
         "python-XStatic-Angular": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-Angular-Bootstrap": [
@@ -103848,13 +103247,9 @@
             "orphan"
         ],
         "python-XStatic-Angular-Gettext": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-Angular-Mock": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-Angular-UUID": [
@@ -103864,8 +103259,6 @@
             "orphan"
         ],
         "python-XStatic-Angular-lrdragndrop": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-Bootstrap-Datepicker": [
@@ -103878,8 +103271,6 @@
             "nikromen"
         ],
         "python-XStatic-D3": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-DataTables": [
@@ -103891,8 +103282,6 @@
             "orphan"
         ],
         "python-XStatic-Font-Awesome": [
-            "@epel-packagers-sig",
-            "@openstack-sig",
             "orphan"
         ],
         "python-XStatic-Hogan": [
@@ -103941,7 +103330,6 @@
             "orphan"
         ],
         "python-XStatic-bootswatch": [
-            "@openstack-sig",
             "mrunge",
             "orphan"
         ],
@@ -104035,7 +103423,6 @@
             "orphan"
         ],
         "python-adafruit-board-toolkit": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-adafruit-platformdetect": [
@@ -104614,8 +104001,7 @@
             "orphan"
         ],
         "python-arpeggio": [
-            "@python-packagers-sig",
-            "jonny"
+            "orphan"
         ],
         "python-arpy": [
             "@python-packagers-sig",
@@ -105827,7 +105213,7 @@
             "davidsch"
         ],
         "python-boututils": [
-            "davidsch"
+            "orphan"
         ],
         "python-bowler": [
             "orphan"
@@ -105872,7 +105258,6 @@
             "limb"
         ],
         "python-bsmschema": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-btchip": [
@@ -105906,6 +105291,9 @@
         ],
         "python-bunch": [
             "orphan"
+        ],
+        "python-busylib": [
+            "thebeanogamer"
         ],
         "python-bytecode": [
             "fed500"
@@ -108913,7 +108301,7 @@
             "orphan"
         ],
         "python-ffc": [
-            "zbyszek"
+            "orphan"
         ],
         "python-ffmpeg-progress-yield": [
             "@multimedia-sig",
@@ -110104,7 +109492,7 @@
             "ankursinha"
         ],
         "python-graphene": [
-            "msuchy"
+            "orphan"
         ],
         "python-graphene-sqlalchemy": [
             "orphan"
@@ -110821,7 +110209,6 @@
             "orphan"
         ],
         "python-intern": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-interrogate": [
@@ -111332,7 +110719,6 @@
             "lbalhar"
         ],
         "python-jupyter-c-kernel": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-jupyter-cache": [
@@ -112497,8 +111883,6 @@
             "jamatos"
         ],
         "python-microfs": [
-            "@python-packagers-sig",
-            "churchyard",
             "orphan"
         ],
         "python-microsoft-security-utilities-secret-masker": [
@@ -113265,7 +112649,6 @@
             "iztokf"
         ],
         "python-niaarm": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-niaarmts": [
@@ -113293,7 +112676,7 @@
             "fedepell"
         ],
         "python-nikola": [
-            "orphan"
+            "kevin"
         ],
         "python-nilearn": [
             "orphan"
@@ -113490,8 +112873,6 @@
             "vpodzime"
         ],
         "python-nudatus": [
-            "@python-packagers-sig",
-            "churchyard",
             "orphan",
             "zbrown"
         ],
@@ -114126,7 +113507,7 @@
             "sergiopr"
         ],
         "python-pandas-flavor": [
-            "pbrobinson"
+            "orphan"
         ],
         "python-pandocfilters": [
             "@python-packagers-sig",
@@ -114220,7 +113601,6 @@
             "qulogic"
         ],
         "python-parver": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-pass-import": [
@@ -114252,7 +113632,6 @@
             "jonathanspw"
         ],
         "python-pastel": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-patatt": [
@@ -114661,7 +114040,7 @@
             "orphan"
         ],
         "python-plotly": [
-            "aekoroglu"
+            "orphan"
         ],
         "python-plotnine": [
             "orphan"
@@ -114875,7 +114254,6 @@
             "eclipseo"
         ],
         "python-probeinterface": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-proboscis": [
@@ -115223,7 +114601,6 @@
             "salimma"
         ],
         "python-pycatch22": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-pycayennelpp": [
@@ -116005,8 +115382,6 @@
             "yselkowitz"
         ],
         "python-pyqtchart": [
-            "@python-packagers-sig",
-            "churchyard",
             "orphan"
         ],
         "python-pyqtgraph": [
@@ -116772,7 +116147,6 @@
             "swt2c"
         ],
         "python-pyvirtualize": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-pyvit": [
@@ -116804,6 +116178,9 @@
             "aekoroglu",
             "ignatenkobrain",
             "sergiopr"
+        ],
+        "python-pyxbe": [
+            "mikep"
         ],
         "python-pyxdameraulevenshtein": [
             "@neuro-sig",
@@ -117005,7 +116382,6 @@
             "orphan"
         ],
         "python-ratinabox": [
-            "@neuro-sig",
             "orphan"
         ],
         "python-rauth": [
@@ -117134,7 +116510,6 @@
             "rcallicotte"
         ],
         "python-renderspec": [
-            "@openstack-sig",
             "orphan"
         ],
         "python-reno": [
@@ -118009,7 +117384,6 @@
             "jpena"
         ],
         "python-shade": [
-            "@openstack-sig",
             "orphan"
         ],
         "python-shadowsocks": [
@@ -120664,7 +120038,6 @@
             "orphan"
         ],
         "python-vevents": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-vhacdx": [
@@ -120774,7 +120147,6 @@
             "orphan"
         ],
         "python-vpoller": [
-            "@python-packagers-sig",
             "orphan"
         ],
         "python-vsc-install": [
@@ -123899,7 +123271,6 @@
             "than"
         ],
         "qtcurve": [
-            "@kde-sig",
             "orphan"
         ],
         "qtcurve-gtk2": [
@@ -124021,7 +123392,6 @@
             "eclipseo"
         ],
         "qtwebkit": [
-            "@kde-sig",
             "kkofler",
             "orphan",
             "patux",
@@ -124295,9 +123665,7 @@
             "dcavalca"
         ],
         "rabbitvcs": [
-            "@epel-packagers-sig",
             "limb",
-            "orion",
             "orphan"
         ],
         "raceintospace": [
@@ -127790,7 +127158,6 @@
         ],
         "rubygem-jekyll": [
             "besser82",
-            "frantisekz",
             "orphan"
         ],
         "rubygem-jekyll-asciidoc": [
@@ -127807,7 +127174,6 @@
         ],
         "rubygem-jekyll-sass-converter": [
             "besser82",
-            "frantisekz",
             "orphan"
         ],
         "rubygem-jekyll-seo-tag": [
@@ -127817,9 +127183,7 @@
             "orphan"
         ],
         "rubygem-jekyll-watch": [
-            "@ruby-packagers-sig",
             "besser82",
-            "frantisekz",
             "orphan"
         ],
         "rubygem-jgrep": [
@@ -128282,7 +127646,6 @@
             "orphan"
         ],
         "rubygem-nifti": [
-            "@neuro-sig",
             "orphan"
         ],
         "rubygem-nio4r": [
@@ -129857,8 +129220,7 @@
             "orphan"
         ],
         "rust-aes0.7": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-aes0.8": [
             "@rust-sig",
@@ -129927,11 +129289,9 @@
             "alebastr"
         ],
         "rust-alga": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-alga_derive": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-aliasable": [
@@ -130024,8 +129384,7 @@
             "orphan"
         ],
         "rust-annotate-snippets0.9": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-ansi-parser": [
             "@rust-sig",
@@ -130066,8 +129425,7 @@
             "decathorpe"
         ],
         "rust-anstream0.3": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-anstream0.6": [
             "@rust-sig",
@@ -130131,7 +129489,6 @@
             "dcavalca"
         ],
         "rust-app-rummage": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-app-store-connect": [
@@ -130151,7 +129508,6 @@
             "wojnilowicz"
         ],
         "rust-append-only-vec": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-appendlist": [
@@ -130239,8 +129595,7 @@
             "decathorpe"
         ],
         "rust-argfile0.2": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-argh": [
             "@rust-sig",
@@ -130290,8 +129645,7 @@
             "decathorpe"
         ],
         "rust-arrayvec0.5": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-arrow": [
             "@rust-sig",
@@ -130401,8 +129755,7 @@
             "orphan"
         ],
         "rust-ashpd0.12": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-ashpd0.13": [
             "@rust-sig",
@@ -130794,7 +130147,6 @@
             "orphan"
         ],
         "rust-atspi-common": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-attohttpc": [
@@ -130809,8 +130161,7 @@
             "music"
         ],
         "rust-atty": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-audiopus_sys": [
             "@rust-sig",
@@ -131195,20 +130546,16 @@
             "orphan"
         ],
         "rust-bindgen0.63": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-bindgen0.68": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-bindgen0.69": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-bindgen0.71": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-binfarce": [
             "orphan"
@@ -131426,11 +130773,9 @@
             "orphan"
         ],
         "rust-bmart": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-bmart-derive": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-bodhi": [
@@ -131898,11 +131243,13 @@
         ],
         "rust-card-backend": [
             "@rust-sig",
-            "decathorpe"
+            "decathorpe",
+            "larvitz"
         ],
         "rust-card-backend-pcsc": [
             "@rust-sig",
-            "decathorpe"
+            "decathorpe",
+            "larvitz"
         ],
         "rust-cargo": [
             "@rust-sig",
@@ -132094,7 +131441,6 @@
             "decathorpe"
         ],
         "rust-cfb": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-cfb-mode": [
@@ -132356,8 +131702,7 @@
             "decathorpe"
         ],
         "rust-clap_mangen0.2": [
-            "@rust-sig",
-            "music"
+            "orphan"
         ],
         "rust-claxon": [
             "orphan"
@@ -132367,11 +131712,9 @@
             "decathorpe"
         ],
         "rust-cli-table": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-cli-table-derive": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-cliclack": [
@@ -132412,7 +131755,6 @@
             "blinxen"
         ],
         "rust-cluFlock": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-cmac": [
@@ -132591,7 +131933,6 @@
             "orphan"
         ],
         "rust-concat-idents": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-concolor": [
@@ -132952,8 +132293,7 @@
             "orphan"
         ],
         "rust-crc24": [
-            "@rust-sig",
-            "larvitz"
+            "orphan"
         ],
         "rust-crc32c": [
             "@rust-sig",
@@ -133264,8 +132604,7 @@
             "orphan"
         ],
         "rust-ctor0.1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-ctor0.2": [
             "@rust-sig",
@@ -133276,8 +132615,7 @@
             "decathorpe"
         ],
         "rust-ctr0.8": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-ctr0.9": [
             "@rust-sig",
@@ -133431,8 +132769,7 @@
             "orphan"
         ],
         "rust-darling0.13": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-darling0.14": [
             "orphan"
@@ -133453,8 +132790,7 @@
             "orphan"
         ],
         "rust-darling_core0.13": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-darling_core0.14": [
             "orphan"
@@ -133475,8 +132811,7 @@
             "orphan"
         ],
         "rust-darling_macro0.13": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-darling_macro0.14": [
             "orphan"
@@ -134534,7 +133869,6 @@
             "orphan"
         ],
         "rust-error-code": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-esaxx-rs": [
@@ -134578,6 +133912,7 @@
             "leo"
         ],
         "rust-evdev": [
+            "@rust-sig",
             "seanyoung"
         ],
         "rust-event-listener": [
@@ -134711,7 +134046,6 @@
             "decathorpe"
         ],
         "rust-fancy-regex0.11": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-fancy-regex0.13": [
@@ -134719,7 +134053,6 @@
             "music"
         ],
         "rust-fancy-regex0.7": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-fast-srgb8": [
@@ -134809,7 +134142,6 @@
             "orphan"
         ],
         "rust-fedora-coreos-pinger": [
-            "@rust-sig",
             "orphan",
             "siosm"
         ],
@@ -134837,8 +134169,7 @@
             "decathorpe"
         ],
         "rust-fern0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-fever_api": [
             "orphan"
@@ -135829,8 +135160,7 @@
             "orphan"
         ],
         "rust-git2_0.19": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-git2_0.20": [
             "@rust-sig",
@@ -136300,20 +135630,16 @@
             "decathorpe"
         ],
         "rust-google-cloud-auth": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-google-cloud-metadata": [
-            "@rust-sig",
-            "ankursinha"
+            "orphan"
         ],
         "rust-google-cloud-storage": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-google-cloud-token": [
-            "@rust-sig",
-            "ankursinha"
+            "orphan"
         ],
         "rust-google-drive3-fork": [
             "orphan"
@@ -136509,8 +135835,7 @@
             "yselkowitz"
         ],
         "rust-gst-plugin-fmp4": [
-            "@rust-sig",
-            "yselkowitz"
+            "orphan"
         ],
         "rust-gst-plugin-gif": [
             "@rust-sig",
@@ -136533,8 +135858,7 @@
             "yselkowitz"
         ],
         "rust-gst-plugin-mp4": [
-            "@rust-sig",
-            "yselkowitz"
+            "orphan"
         ],
         "rust-gst-plugin-reqwest": [
             "@rust-sig",
@@ -137067,7 +136391,6 @@
             "decathorpe"
         ],
         "rust-gzip-header": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-gzp": [
@@ -137200,8 +136523,7 @@
             "decathorpe"
         ],
         "rust-hashlink0.8": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-hashlink0.9": [
             "@rust-sig",
@@ -137307,7 +136629,6 @@
             "decathorpe"
         ],
         "rust-hexf-parse": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-hexyl": [
@@ -137610,7 +136931,6 @@
             "orphan"
         ],
         "rust-iai": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-iana-time-zone": [
@@ -137929,7 +137249,6 @@
             "orphan"
         ],
         "rust-indicatif0.16": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-indoc": [
@@ -138317,8 +137636,7 @@
             "decathorpe"
         ],
         "rust-itertools0.8": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-itertools0.9": [
             "orphan"
@@ -138396,8 +137714,7 @@
             "music"
         ],
         "rust-jiter0.10": [
-            "@rust-sig",
-            "music"
+            "orphan"
         ],
         "rust-jiter0.11": [
             "@rust-sig",
@@ -138620,7 +137937,6 @@
             "jsteffan"
         ],
         "rust-khronos-egl": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-khronos_api": [
@@ -138958,7 +138274,6 @@
             "salimma"
         ],
         "rust-libbpf-cargo0.23": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-libbpf-cargo0.24": [
@@ -138977,7 +138292,6 @@
             "salimma"
         ],
         "rust-libbpf-rs0.23": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-libbpf-rs0.24": [
@@ -139096,8 +138410,7 @@
             "orphan"
         ],
         "rust-libgit2-sys0.17": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-libglycin-gtk4-rebind": [
             "@rust-sig",
@@ -139267,8 +138580,7 @@
             "decathorpe"
         ],
         "rust-libsqlite3-sys0.25": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-libsqlite3-sys0.28": [
             "@rust-sig",
@@ -139354,7 +138666,6 @@
             "salimma"
         ],
         "rust-line-wrap": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-line_drawing": [
@@ -139388,8 +138699,7 @@
             "salimma"
         ],
         "rust-lino": [
-            "@rust-sig",
-            "dcavalca"
+            "orphan"
         ],
         "rust-linreg": [
             "@rust-sig",
@@ -139408,7 +138718,6 @@
             "decathorpe"
         ],
         "rust-linux-raw-sys0.11": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-linux-raw-sys0.3": [
@@ -139420,8 +138729,7 @@
             "decathorpe"
         ],
         "rust-linux-raw-sys0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-linux_proc": [
             "@rust-sig",
@@ -139598,7 +138906,6 @@
             "decathorpe"
         ],
         "rust-lscolors0.13": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-lscolors0.15": [
@@ -139765,7 +139072,6 @@
             "orphan"
         ],
         "rust-match_cfg": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-match_token": [
@@ -139962,8 +139268,7 @@
             "orphan"
         ],
         "rust-memoffset0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-memoffset0.7": [
             "@rust-sig",
@@ -140055,7 +139360,6 @@
             "orphan"
         ],
         "rust-minidom0.12": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-miniflux_api": [
@@ -140349,8 +139653,7 @@
             "orphan"
         ],
         "rust-ncurses": [
-            "@rust-sig",
-            "dcavalca"
+            "orphan"
         ],
         "rust-ncurses5": [
             "@rust-sig",
@@ -140484,15 +139787,12 @@
             "orphan"
         ],
         "rust-nix0.22": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-nix0.23": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-nix0.24": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-nix0.26": [
@@ -141105,7 +140405,8 @@
         ],
         "rust-openpgp-card": [
             "@rust-sig",
-            "decathorpe"
+            "decathorpe",
+            "larvitz"
         ],
         "rust-openpgp-card-ssh-agent": [
             "@rust-sig",
@@ -141192,8 +140493,7 @@
             "decathorpe"
         ],
         "rust-ordered-float4": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-ordered-multimap": [
             "@rust-sig",
@@ -141741,11 +141041,13 @@
         ],
         "rust-pcsc": [
             "@rust-sig",
-            "decathorpe"
+            "decathorpe",
+            "larvitz"
         ],
         "rust-pcsc-sys": [
             "@rust-sig",
-            "decathorpe"
+            "decathorpe",
+            "larvitz"
         ],
         "rust-pear": [
             "@rust-sig",
@@ -142207,7 +141509,6 @@
             "decathorpe"
         ],
         "rust-pmutil": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-pnet_base": [
@@ -142293,8 +141594,7 @@
             "orphan"
         ],
         "rust-pore": [
-            "@rust-sig",
-            "salimma"
+            "orphan"
         ],
         "rust-pori": [
             "@rust-sig",
@@ -142309,8 +141609,7 @@
             "decathorpe"
         ],
         "rust-portable-atomic-util0.1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-portable-atomic0.3": [
             "orphan"
@@ -142378,8 +141677,7 @@
             "atim"
         ],
         "rust-predicates1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-predicates2": [
             "@rust-sig",
@@ -142518,12 +141816,10 @@
             "orphan"
         ],
         "rust-proc-macro-crate1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-proc-macro-crate2": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-proc-macro-error": [
             "@rust-sig",
@@ -142613,14 +141909,12 @@
             "salimma"
         ],
         "rust-procfs0.12": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-procfs0.14": [
             "orphan"
         ],
         "rust-procfs0.15": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-procfs0.8": [
@@ -142650,7 +141944,6 @@
             "jsteffan"
         ],
         "rust-progpool": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-progress-streams": [
@@ -143222,8 +142515,7 @@
             "decathorpe"
         ],
         "rust-pythonize0.27": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-qapi": [
             "@rust-sig",
@@ -143326,7 +142618,6 @@
             "decathorpe"
         ],
         "rust-quick-xml0.17": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-quick-xml0.20": [
@@ -143716,6 +143007,7 @@
             "orion"
         ],
         "rust-rattler_libsolv_c": [
+            "@rust-sig",
             "orion"
         ],
         "rust-rattler_macros": [
@@ -143997,7 +143289,6 @@
             "decathorpe"
         ],
         "rust-rename-item": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-rend": [
@@ -144174,7 +143465,6 @@
             "salimma"
         ],
         "rust-resize": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-resolv-conf": [
@@ -144189,11 +143479,9 @@
             "orphan"
         ],
         "rust-result-like": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-result-like-derive": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-retry": [
@@ -144425,8 +143713,7 @@
             "salimma"
         ],
         "rust-rstest_macros0.23": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rstest_reuse": [
             "@rust-sig",
@@ -144516,8 +143803,7 @@
             "decathorpe"
         ],
         "rust-rusqlite0.28": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-rusqlite0.31": [
             "@rust-sig",
@@ -145067,7 +144353,6 @@
             "salimma"
         ],
         "rust-sd": [
-            "@rust-sig",
             "germano",
             "orphan"
         ],
@@ -145223,8 +144508,7 @@
             "decathorpe"
         ],
         "rust-sequoia-keyring-linter": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-sequoia-keystore": [
             "@rust-sig",
@@ -145275,8 +144559,7 @@
             "decathorpe"
         ],
         "rust-sequoia-openpgp1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-sequoia-policy-config": [
             "@rust-sig",
@@ -145469,7 +144752,6 @@
             "dcavalca"
         ],
         "rust-serde_url_params": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-serde_urlencoded": [
@@ -145487,16 +144769,14 @@
             "pbrobinson"
         ],
         "rust-serde_with1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-serde_with_macros": [
             "@rust-sig",
             "atim"
         ],
         "rust-serde_with_macros1": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-serde_yaml": [
             "@rust-sig",
@@ -145626,8 +144906,7 @@
             "music"
         ],
         "rust-sha1_0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-sha1_smol": [
             "@rust-sig",
@@ -145709,9 +144988,7 @@
             "decathorpe"
         ],
         "rust-shellexpand2": [
-            "@rust-sig",
-            "kalev",
-            "mclasen"
+            "orphan"
         ],
         "rust-shellwords": [
             "@rust-sig",
@@ -146231,7 +145508,6 @@
             "decathorpe"
         ],
         "rust-srpm-macros": [
-            "@rust-sig",
             "ignatenkobrain",
             "orphan"
         ],
@@ -146270,10 +145546,7 @@
             "decathorpe"
         ],
         "rust-ssh-key-dir": [
-            "@coreos-sig",
-            "@rust-sig",
-            "dustymabe",
-            "jlebon",
+            "orphan",
             "siosm",
             "tlbueno"
         ],
@@ -146312,7 +145585,6 @@
             "orphan"
         ],
         "rust-starship": [
-            "@rust-sig",
             "netmask",
             "orphan"
         ],
@@ -146355,8 +145627,7 @@
             "decathorpe"
         ],
         "rust-stderrlog0.5": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-stfu8": [
             "@rust-sig",
@@ -146371,7 +145642,6 @@
             "dcavalca"
         ],
         "rust-stratisd_proc_macros": [
-            "@rust-sig",
             "mulhern",
             "orphan"
         ],
@@ -146684,7 +145954,6 @@
             "blinxen"
         ],
         "rust-syntect4": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-syntex_errors": [
@@ -146979,7 +146248,6 @@
             "decathorpe"
         ],
         "rust-termion1": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-termion2": [
@@ -147044,6 +146312,9 @@
         "rust-test-tag": [
             "@rust-sig",
             "salimma"
+        ],
+        "rust-test-with-derive": [
+            "supakeen"
         ],
         "rust-tester": [
             "@rust-sig",
@@ -147192,9 +146463,7 @@
             "orphan"
         ],
         "rust-time0.1": [
-            "@rust-sig",
-            "decathorpe",
-            "jistone"
+            "orphan"
         ],
         "rust-time0.2": [
             "orphan"
@@ -147207,7 +146476,6 @@
             "orphan"
         ],
         "rust-timer": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-timerfd": [
@@ -147277,7 +146545,6 @@
             "salimma"
         ],
         "rust-tl": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-tls_codec": [
@@ -147527,8 +146794,7 @@
             "decathorpe"
         ],
         "rust-toml_edit0.20": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-toml_edit0.21": [
             "orphan"
@@ -147697,7 +146963,6 @@
             "decathorpe"
         ],
         "rust-tracing_chromium": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-tracing_facade": [
@@ -148022,7 +147287,6 @@
             "mkurz"
         ],
         "rust-triggered": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-trim-in-place": [
@@ -148297,7 +147561,6 @@
             "dcavalca"
         ],
         "rust-udisks2": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-uefi": [
@@ -148518,7 +147781,6 @@
             "orphan"
         ],
         "rust-unidecode": [
-            "@rust-sig",
             "brianmcarey",
             "orphan"
         ],
@@ -148839,8 +148101,7 @@
             "salimma"
         ],
         "rust-uu_hashsum": [
-            "@rust-sig",
-            "salimma"
+            "orphan"
         ],
         "rust-uu_head": [
             "@rust-sig",
@@ -149171,8 +148432,7 @@
             "orphan"
         ],
         "rust-uuid0.8": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-uutests": [
             "@rust-sig",
@@ -149401,7 +148661,6 @@
             "slp"
         ],
         "rust-virtual-terminal": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-virtue": [
@@ -149672,7 +148931,6 @@
             "orphan"
         ],
         "rust-web-ext-native-messaging": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-web-sys": [
@@ -149973,7 +149231,6 @@
             "decathorpe"
         ],
         "rust-xmlparser": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-xmltree": [
@@ -150098,11 +149355,9 @@
             "decathorpe"
         ],
         "rust-zbus-lockstep": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-zbus-lockstep-macros": [
-            "@rust-sig",
             "orphan"
         ],
         "rust-zbus-secret-service-keyring-store": [
@@ -150188,16 +149443,14 @@
             "jcajka"
         ],
         "rust-zerocopy-derive0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-zerocopy-derive0.7": [
             "@rust-sig",
             "decathorpe"
         ],
         "rust-zerocopy0.6": [
-            "@rust-sig",
-            "decathorpe"
+            "orphan"
         ],
         "rust-zerocopy0.7": [
             "@rust-sig",
@@ -151309,7 +150562,6 @@
             "than"
         ],
         "sdformat": [
-            "@robotics-sig",
             "orphan"
         ],
         "sdl-crypto": [
@@ -152090,7 +151342,6 @@
             "orphan"
         ],
         "sicktoolbox": [
-            "@robotics-sig",
             "orphan"
         ],
         "sid": [
@@ -154073,7 +153324,6 @@
             "orphan"
         ],
         "stage": [
-            "@robotics-sig",
             "orphan"
         ],
         "stalld": [
@@ -156237,7 +155487,6 @@
             "orphan"
         ],
         "telepathy-accounts-signon": [
-            "@kde-sig",
             "orphan"
         ],
         "telepathy-butterfly": [
@@ -156248,7 +155497,6 @@
             "orphan"
         ],
         "telepathy-farstream": [
-            "@kde-sig",
             "orphan"
         ],
         "telepathy-feed": [
@@ -156300,7 +155548,6 @@
             "orphan"
         ],
         "telepathy-logger": [
-            "@kde-sig",
             "orphan"
         ],
         "telepathy-logger-qt": [
@@ -157227,7 +156474,7 @@
             "orphan"
         ],
         "tinyobjloader": [
-            "smani"
+            "orphan"
         ],
         "tinyows": [
             "neil"
@@ -161141,7 +160388,7 @@
             "jskarvad"
         ],
         "wdt": [
-            "salimma"
+            "orphan"
         ],
         "wdune": [
             "orphan"
@@ -161757,8 +161004,7 @@
             "orphan"
         ],
         "wlroots0.16": [
-            "@sway-sig",
-            "alebastr"
+            "orphan"
         ],
         "wlroots0.17": [
             "@sway-sig",
@@ -162617,7 +161863,7 @@
             "rishi"
         ],
         "xdg-desktop-portal-hyprland": [
-            "nikromen"
+            "orphan"
         ],
         "xdg-desktop-portal-kde": [
             "@kde-sig",
